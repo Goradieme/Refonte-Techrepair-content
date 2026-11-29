@@ -574,7 +574,7 @@ const ARTICLES = [
     categorie:"ecommerce",
     lecture:  "12 min",
     lien:     "articles/article-cyber-resilience-act-fiches-produits.html",
-    image:    "articles/cyber-resilience-act-fiches-produits-cover.jpg",
+    image:    "articles/cyber-resilience-act-fiches-produits-cover-v2.jpg",
     slug:     "cyber-resilience-act-fiches-produits",
     motCle:   "Cyber Resilience Act",
     metaDesc: "Cyber Resilience Act et e-commerce : date de fin de support, vérifications du distributeur, calendrier 2027, méthode et bloc prêt à copier pour vos fiches."
