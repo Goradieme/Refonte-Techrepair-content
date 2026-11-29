@@ -1,0 +1,40 @@
+{
+  "slug": "cyber-resilience-act-fiches-produits",
+  "categorie": "ecommerce",
+  "date": "2026-11-29",
+  "titre": "Cyber Resilience Act : ce que vos fiches produits devront afficher",
+  "titreSeo": "Cyber Resilience Act : fiches produits et fin de support",
+  "h1": "Cyber Resilience Act : ce que vos fiches produits devront afficher",
+  "filAriane": "Cyber Resilience Act et fiches produits",
+  "motCle": "Cyber Resilience Act",
+  "metaDesc": "Cyber Resilience Act et e-commerce : date de fin de support, vérifications du distributeur, calendrier 2027, méthode et bloc prêt à copier pour vos fiches.",
+  "extrait": "Date de fin de support en mois et en année, marquage CE, identification du fabricant : ce que le Cyber Resilience Act impose aux revendeurs de produits connectés d'ici décembre 2027, avec une méthode en cinq temps et un bloc « Sécurité et mises à jour » prêt à copier.",
+  "image": "articles/cyber-resilience-act-fiches-produits-cover.jpg",
+  "imageAlt": "Cyber Resilience Act : ce que vos fiches produits devront afficher",
+  "sommaireCourt": {
+    "ch1": "1. Page produit",
+    "ch2": "2. Qui est concerné",
+    "ch3": "3. Calendrier",
+    "ch4": "4. Diagnostic",
+    "ch5": "5. Méthode",
+    "ch6": "6. Bloc à copier",
+    "ch7": "7. Faux pas",
+    "ch8": "8. Indicateurs",
+    "ch9": "9. Seul ou accompagné",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : vérifier si ChatGPT, Perplexity et Gemini reprennent vos fiches quand un acheteur compare des produits connectés.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "fiches-produits",
+  "pagesLiees": [
+    "/service-fiches-produits",
+    "/secteur-ecommerce",
+    "/devis"
+  ],
+  "remplacer": true
+}
