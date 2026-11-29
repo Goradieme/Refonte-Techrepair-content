@@ -566,4 +566,17 @@ const ARTICLES = [
     motCle:   "calendrier éditorial RH",
     metaDesc: "Calendrier éditorial RH 2027 pour éditeurs de logiciels RH : temps forts (index égalité, entretiens, transparence salariale), méthode en six étapes et fiche."
   },
+  {
+    titre:    "Cyber Resilience Act : ce que vos fiches produits devront afficher",
+    extrait:  "Date de fin de support en mois et en année, marquage CE, identification du fabricant : ce que le Cyber Resilience Act impose aux revendeurs de produits connectés d'ici décembre 2027, avec une méthode en cinq temps et un bloc « Sécurité et mises à jour » prêt à copier.",
+    auteur:   "Gora Dieme",
+    date:     "2026-11-29",
+    categorie:"ecommerce",
+    lecture:  "12 min",
+    lien:     "articles/article-cyber-resilience-act-fiches-produits.html",
+    image:    "articles/cyber-resilience-act-fiches-produits-cover.jpg",
+    slug:     "cyber-resilience-act-fiches-produits",
+    motCle:   "Cyber Resilience Act",
+    metaDesc: "Cyber Resilience Act et e-commerce : date de fin de support, vérifications du distributeur, calendrier 2027, méthode et bloc prêt à copier pour vos fiches."
+  },
 ];

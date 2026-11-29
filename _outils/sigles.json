@@ -340,6 +340,14 @@
     "NRF": {
       "developpe": "National Retail Federation, la fédération américaine du commerce de détail",
       "cle": "national retail federation"
+    },
+    "ANFR": {
+      "developpe": "Agence nationale des fréquences",
+      "cle": "agence nationale des frequences"
+    },
+    "DGE": {
+      "developpe": "Direction générale des Entreprises",
+      "cle": "direction generale des entreprises"
     }
   },
   "ignorer": [
