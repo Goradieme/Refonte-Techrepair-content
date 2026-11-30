@@ -31,7 +31,16 @@ def lignes_html(s, indent="              "):
     for l in s["lignes"]:
         d = f"<small>{e(l['detail'])}</small>" if l.get("detail") else ""
         out.append(f'{indent}<div class="price-row"><span>{e(l["libelle"])}{d}</span><strong>{e(l["prix"])}</strong></div>')
+        if l.get("avantages"):
+            out.append(avantages_html(l["avantages"], "Vos avantages", indent))
+    if s.get("avantages_abonnement"):
+        out.append(avantages_html(s["avantages_abonnement"]["liste"], s["avantages_abonnement"]["titre"], indent))
     return "\n".join(out)
+
+
+def avantages_html(liste, titre, indent):
+    items = "".join(f"<li>{e(a)}</li>" for a in liste)
+    return f'{indent}<div class="price-perks"><p>{e(titre)}</p><ul>{items}</ul></div>'
 
 
 def box_services(s):

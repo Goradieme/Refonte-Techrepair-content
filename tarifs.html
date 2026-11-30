@@ -120,6 +120,11 @@ section{padding:72px 32px}
 .price-row:last-of-type{border-bottom:none}
 .price-row strong{font-size:15px;font-weight:800;color:var(--blue);white-space:nowrap}
 .price-row small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.price-perks{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:10px;padding:10px 12px;margin:2px 0 10px}
+.price-perks p{font-size:11.5px;font-weight:800;color:#166534;text-transform:uppercase;letter-spacing:.4px;margin:0 0 6px}
+.price-perks ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.price-perks li{font-size:12.5px;color:#14532D;line-height:1.5;padding-left:20px;position:relative}
+.price-perks li::before{content:"✓";position:absolute;left:2px;top:0;font-weight:800;color:#16A34A}
 .price-note{font-size:12px;color:var(--muted);line-height:1.6;margin-top:6px}
 .tarifs-intro{max-width:760px;margin:0 auto 8px;text-align:center;font-size:13.5px;color:var(--muted);line-height:1.7}
 .serv-deliverables{margin-bottom:22px}
@@ -602,12 +607,12 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
   {
    "@type": "Offer",
    "name": "Visibilité dans les IA : Accompagnement mensuel",
-   "price": 1490,
+   "price": 1000,
    "priceCurrency": "EUR",
    "url": "https://www.techrepaircontent.com/tarifs#visibilite",
    "priceSpecification": {
     "@type": "UnitPriceSpecification",
-    "price": 1490,
+    "price": 1000,
     "priceCurrency": "EUR",
     "valueAddedTaxIncluded": false,
     "unitText": "MONTH"
@@ -636,10 +641,10 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
   },
   {
    "@type": "Question",
-   "name": "Pourquoi un abonnement revient-il moins cher que l'article seul ?",
+   "name": "Qu'apporte un abonnement par rapport à l'article seul ?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Un volume régulier nous permet de planifier la recherche et la rédaction à l'avance. L'article revient à 250 € dans l'abonnement de 4 articles par mois et à 200 € dans celui de 10, contre 300 € à l'unité."
+    "text": "Un prix plus bas (250 € l'article à 4 par mois, 200 € à 10, contre 300 € à l'unité), le calendrier éditorial du mois préparé pour vous, un créneau de rédaction réservé avec livraisons à dates fixes et un rapport mensuel de positions et de trafic. À 10 articles par mois s'ajoutent la stratégie en cocon et le maillage interne mis à jour chaque mois. Tous les abonnements sont sans engagement."
    }
   },
   {
@@ -766,7 +771,9 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
         <div class="price-row"><span>Article de 1 500 à 2 000 mots</span><strong>300 € HT</strong></div>
         <div class="price-row"><span>Article pilier de 3 000 à 5 000 mots</span><strong>790 € HT</strong></div>
         <div class="price-row"><span>Abonnement 4 articles par mois<small>soit 250 € l&#x27;article</small></span><strong>1 000 € HT/mois</strong></div>
+        <div class="price-perks"><p>Vos avantages</p><ul><li>250 € l&#x27;article au lieu de 300 €, soit 200 € d&#x27;économie par mois</li><li>Calendrier éditorial et mots-clés du mois préparés pour vous</li><li>Créneau de rédaction réservé, livraisons à dates fixes</li><li>Rapport mensuel de positions et de trafic</li><li>Sans engagement, volume modifiable chaque mois</li></ul></div>
         <div class="price-row"><span>Abonnement 10 articles par mois<small>soit 200 € l&#x27;article</small></span><strong>2 000 € HT/mois</strong></div>
+        <div class="price-perks"><p>Vos avantages</p><ul><li>200 € l&#x27;article au lieu de 300 €, soit 1 000 € d&#x27;économie par mois</li><li>Stratégie en cocon : articles piliers et articles satellites</li><li>Maillage interne mis à jour chaque mois</li><li>Calendrier éditorial, créneau réservé et rapport mensuel</li><li>Sans engagement, volume modifiable chaque mois</li></ul></div>
         <div class="price-row"><span>Révision au-delà de celle incluse</span><strong>55 € HT/heure</strong></div>
         <p class="price-note">Prix hors taxes. Sans engagement de durée.</p>
       </div>
@@ -799,7 +806,8 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
       <p class="tarif-resume">Une production plus soutenue grâce à l&#x27;IA, chaque texte relu, vérifié et repris à la main.</p>
       <div class="serv-prices">
         <div class="price-row"><span>Mise en place<small>audit, charte éditoriale, consignes calibrées sur votre ton</small></span><strong>1 000 € HT</strong></div>
-        <div class="price-row"><span>Production de 10 articles par mois<small>chacun relu et repris à la main · −15 % sur le premier mois, soit 1 700 € HT</small></span><strong>2 000 € HT/mois</strong></div>
+        <div class="price-row"><span>Production de 10 articles par mois<small>chacun relu et repris à la main</small></span><strong>2 000 € HT/mois</strong></div>
+        <div class="price-perks"><p>Vos avantages</p><ul><li>200 € l&#x27;article, chacun relu, sourcé et repris à la main</li><li>Charte éditoriale et ton de marque appliqués à chaque texte</li><li>−15 % le premier mois, soit 1 700 € HT</li><li>Calendrier éditorial et rapport mensuel inclus</li><li>Sans engagement, volume modifiable chaque mois</li></ul></div>
         <p class="price-note">Prix hors taxes. La mise en place est facturée une seule fois.</p>
       </div>
       <div class="tarif-actions"><a class="btn-primary" href="/devis">Commander</a><a class="btn-outline" href="/service-strategie-ia">Voir le service →</a></div>
@@ -812,6 +820,7 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
         <div class="price-row"><span>Agent support client<small>mise en place, puis 149 € HT par mois</small></span><strong>1 900 € HT</strong></div>
         <div class="price-row"><span>Agent métier connecté<small>mise en place, puis 190 € HT par mois</small></span><strong>2 900 € HT</strong></div>
         <div class="price-row"><span>Système multi-agents<small>mise en place, puis 390 € HT par mois</small></span><strong>6 900 € HT</strong></div>
+        <div class="price-perks"><p>Ce que couvre l&#x27;abonnement mensuel</p><ul><li>Hébergement et maintenance technique de l&#x27;agent</li><li>Usage de l&#x27;IA compris, sans facture variable</li><li>Suivi régulier des réponses de l&#x27;agent</li></ul></div>
         <p class="price-note">Prix hors taxes, à partir de, pour un périmètre simple. Le tarif final est fixé après un diagnostic gratuit.</p>
       </div>
       <div class="tarif-actions"><a class="btn-primary" href="/devis">Commander</a><a class="btn-outline" href="/agents-ia">Voir le service →</a></div>
@@ -822,7 +831,8 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
       <div class="serv-prices">
         <div class="price-row"><span>Test de visibilité<small>10 questions de votre marché, comparaison avec 3 concurrents</small></span><strong>Gratuit</strong></div>
         <div class="price-row"><span>Audit GEO complet<small>30 questions, 5 IA testées, livré en 10 jours ouvrés</small></span><strong>990 € HT</strong></div>
-        <div class="price-row"><span>Accompagnement mensuel<small>audit complet offert pour 6 mois, 4 contenus optimisés par mois</small></span><strong>1 490 € HT/mois</strong></div>
+        <div class="price-row"><span>Accompagnement mensuel<small>4 contenus optimisés par mois</small></span><strong>1 000 € HT/mois</strong></div>
+        <div class="price-perks"><p>Vos avantages</p><ul><li>Audit GEO complet offert dès 6 mois d&#x27;accompagnement (valeur 990 € HT)</li><li>4 contenus optimisés SEO et IA par mois, soit 250 € le contenu</li><li>Réécriture de vos pages clés</li><li>Rapport mensuel de vos citations dans les IA</li></ul></div>
         <p class="price-note">Prix hors taxes.</p>
       </div>
       <div class="tarif-actions"><a class="btn-primary" href="/devis">Commander</a><a class="btn-outline" href="/visibilite-ia">Voir le service →</a></div>
@@ -853,8 +863,8 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
         <div class="faq-a"><div class="faq-a-inner">Oui. Tous les prix de cette page sont hors taxes. La TVA s&#x27;ajoute selon votre situation au moment de la facturation.</div></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">Pourquoi un abonnement revient-il moins cher que l&#x27;article seul ?<span class="faq-arrow">▼</span></button>
-        <div class="faq-a"><div class="faq-a-inner">Un volume régulier nous permet de planifier la recherche et la rédaction à l&#x27;avance. L&#x27;article revient à 250 € dans l&#x27;abonnement de 4 articles par mois et à 200 € dans celui de 10, contre 300 € à l&#x27;unité.</div></div>
+        <button class="faq-q">Qu&#x27;apporte un abonnement par rapport à l&#x27;article seul ?<span class="faq-arrow">▼</span></button>
+        <div class="faq-a"><div class="faq-a-inner">Un prix plus bas (250 € l&#x27;article à 4 par mois, 200 € à 10, contre 300 € à l&#x27;unité), le calendrier éditorial du mois préparé pour vous, un créneau de rédaction réservé avec livraisons à dates fixes et un rapport mensuel de positions et de trafic. À 10 articles par mois s&#x27;ajoutent la stratégie en cocon et le maillage interne mis à jour chaque mois. Tous les abonnements sont sans engagement.</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-q">Une révision est-elle comprise dans le prix ?<span class="faq-arrow">▼</span></button>
