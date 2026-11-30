@@ -587,7 +587,7 @@ const ARTICLES = [
     categorie:"saas",
     lecture:  "12 min",
     lien:     "articles/article-audit-visibilite-ia-saas.html",
-    image:    "articles/audit-visibilite-ia-saas-cover.jpg",
+    image:    "articles/audit-visibilite-ia-saas-cover-v2.jpg",
     slug:     "audit-visibilite-ia-saas",
     motCle:   "audit visibilité IA",
     metaDesc: "Audit visibilité IA d'un SaaS en une après-midi : 12 questions à poser à ChatGPT, Perplexity et Google, feuille de notation et indicateurs à suivre."
