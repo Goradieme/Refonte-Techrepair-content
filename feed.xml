@@ -5,8 +5,16 @@
     <link>https://www.techrepaircontent.com/blog</link>
     <description>Rédaction SEO et technique pour le SaaS, la tech et l'e-commerce.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:02:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 02:59:56 GMT</lastBuildDate>
     <atom:link href="https://www.techrepaircontent.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Audit visibilité IA : votre SaaS est-il recommandé par ChatGPT ?</title>
+      <link>https://www.techrepaircontent.com/articles/article-audit-visibilite-ia-saas.html</link>
+      <guid isPermaLink="true">https://www.techrepaircontent.com/articles/article-audit-visibilite-ia-saas.html</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 GMT</pubDate>
+      <description>Votre logiciel apparaît-il quand un acheteur demande à ChatGPT quel outil choisir, et ce qui est dit de lui est-il exact ? Une grille de douze questions, une feuille de notation et cinq indicateurs pour mener l&#x27;audit en une après-midi.</description>
+      <enclosure url="https://www.techrepaircontent.com/articles/audit-visibilite-ia-saas-cover.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Cyber Resilience Act : ce que vos fiches produits devront afficher</title>
       <link>https://www.techrepaircontent.com/articles/article-cyber-resilience-act-fiches-produits.html</link>

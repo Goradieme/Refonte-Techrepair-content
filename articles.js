@@ -579,4 +579,17 @@ const ARTICLES = [
     motCle:   "Cyber Resilience Act",
     metaDesc: "Cyber Resilience Act et e-commerce : date de fin de support, vérifications du distributeur, calendrier 2027, méthode et bloc prêt à copier pour vos fiches."
   },
+  {
+    titre:    "Audit visibilité IA : votre SaaS est-il recommandé par ChatGPT ?",
+    extrait:  "Votre logiciel apparaît-il quand un acheteur demande à ChatGPT quel outil choisir, et ce qui est dit de lui est-il exact ? Une grille de douze questions, une feuille de notation et cinq indicateurs pour mener l'audit en une après-midi.",
+    auteur:   "Gora Dieme",
+    date:     "2026-11-30",
+    categorie:"saas",
+    lecture:  "12 min",
+    lien:     "articles/article-audit-visibilite-ia-saas.html",
+    image:    "articles/audit-visibilite-ia-saas-cover.jpg",
+    slug:     "audit-visibilite-ia-saas",
+    motCle:   "audit visibilité IA",
+    metaDesc: "Audit visibilité IA d'un SaaS en une après-midi : 12 questions à poser à ChatGPT, Perplexity et Google, feuille de notation et indicateurs à suivre."
+  },
 ];
