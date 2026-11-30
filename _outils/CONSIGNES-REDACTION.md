@@ -532,3 +532,13 @@ les encadrés et la conclusion des 5 derniers articles, puis s'en écarter :
 ## Catégories
 
 `seo`, `saas`, `ecommerce`, `cyber`, `fintech`, `rh` (voir `CAT_CONFIG` dans `blog.html`).
+
+## Prix (règle de Goradieme du 30/11/2026)
+
+Les prix sont publics. Leur source unique est `_outils/tarifs.json` : on n'écrit jamais un prix
+à la main dans une page. Pour changer un prix, modifier ce fichier puis lancer
+`python3 _outils/tarifs.py` : la page /tarifs, les encadrés de la page Services, la ligne de prix
+de chaque page de service et la FAQ sont réécrits. `python3 _outils/tarifs.py --verifier` contrôle
+que tout est à jour (les pages Agents IA et Visibilité IA, qui gardent leur propre mise en page,
+doivent afficher les mêmes montants). Un article qui cite un prix de TechRepair Content renvoie
+vers /tarifs plutôt que de recopier le montant.
