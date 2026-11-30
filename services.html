@@ -120,6 +120,11 @@ section{padding:72px 32px}
 .price-row:last-of-type{border-bottom:none}
 .price-row strong{font-size:15px;font-weight:800;color:var(--blue);white-space:nowrap}
 .price-row small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.price-perks{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:10px;padding:10px 12px;margin:2px 0 10px}
+.price-perks p{font-size:11.5px;font-weight:800;color:#166534;text-transform:uppercase;letter-spacing:.4px;margin:0 0 6px}
+.price-perks ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.price-perks li{font-size:12.5px;color:#14532D;line-height:1.5;padding-left:20px;position:relative}
+.price-perks li::before{content:"✓";position:absolute;left:2px;top:0;font-weight:800;color:#16A34A}
 .price-note{font-size:12px;color:var(--muted);line-height:1.6;margin-top:6px}
 .tarifs-intro{max-width:760px;margin:0 auto 8px;text-align:center;font-size:13.5px;color:var(--muted);line-height:1.7}
 .serv-deliverables{margin-bottom:22px}
@@ -433,7 +438,9 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
               <div class="price-row"><span>Article de 1 500 à 2 000 mots</span><strong>300 € HT</strong></div>
               <div class="price-row"><span>Article pilier de 3 000 à 5 000 mots</span><strong>790 € HT</strong></div>
               <div class="price-row"><span>Abonnement 4 articles par mois<small>soit 250 € l&#x27;article</small></span><strong>1 000 € HT/mois</strong></div>
+              <div class="price-perks"><p>Vos avantages</p><ul><li>250 € l&#x27;article au lieu de 300 €, soit 200 € d&#x27;économie par mois</li><li>Calendrier éditorial et mots-clés du mois préparés pour vous</li><li>Créneau de rédaction réservé, livraisons à dates fixes</li><li>Rapport mensuel de positions et de trafic</li><li>Sans engagement, volume modifiable chaque mois</li></ul></div>
               <div class="price-row"><span>Abonnement 10 articles par mois<small>soit 200 € l&#x27;article</small></span><strong>2 000 € HT/mois</strong></div>
+              <div class="price-perks"><p>Vos avantages</p><ul><li>200 € l&#x27;article au lieu de 300 €, soit 1 000 € d&#x27;économie par mois</li><li>Stratégie en cocon : articles piliers et articles satellites</li><li>Maillage interne mis à jour chaque mois</li><li>Calendrier éditorial, créneau réservé et rapport mensuel</li><li>Sans engagement, volume modifiable chaque mois</li></ul></div>
               <div class="price-row"><span>Révision au-delà de celle incluse</span><strong>55 € HT/heure</strong></div>
             <p class="price-note">Prix hors taxes. Sans engagement de durée. <a href="/tarifs#articles">Tous nos tarifs</a></p>
           </div>
@@ -691,7 +698,8 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
           <div class="serv-prices" aria-label="Tarifs">
             <h4>Tarifs</h4>
               <div class="price-row"><span>Mise en place<small>audit, charte éditoriale, consignes calibrées sur votre ton</small></span><strong>1 000 € HT</strong></div>
-              <div class="price-row"><span>Production de 10 articles par mois<small>chacun relu et repris à la main · −15 % sur le premier mois, soit 1 700 € HT</small></span><strong>2 000 € HT/mois</strong></div>
+              <div class="price-row"><span>Production de 10 articles par mois<small>chacun relu et repris à la main</small></span><strong>2 000 € HT/mois</strong></div>
+              <div class="price-perks"><p>Vos avantages</p><ul><li>200 € l&#x27;article, chacun relu, sourcé et repris à la main</li><li>Charte éditoriale et ton de marque appliqués à chaque texte</li><li>−15 % le premier mois, soit 1 700 € HT</li><li>Calendrier éditorial et rapport mensuel inclus</li><li>Sans engagement, volume modifiable chaque mois</li></ul></div>
             <p class="price-note">Prix hors taxes. La mise en place est facturée une seule fois. <a href="/tarifs#ia">Tous nos tarifs</a></p>
           </div>
           <!-- /tarifs:box-ia -->
@@ -780,7 +788,7 @@ footer h3{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
       <div class="faq-item">
         <button class="faq-q">Proposez-vous des contrats sur le long terme ?<span class="faq-arrow">▼</span></button>
         <div class="faq-a"><div class="faq-a-inner"><!-- tarifs:faq-contrats -->
-Oui : 1 000 € HT par mois pour 4 articles, ou 2 000 € HT par mois pour 10 articles, soit 200 € l&#x27;article. Les missions longues bénéficient également d&#x27;un suivi de performance dédié et d&#x27;un rapport mensuel.
+Oui : 1 000 € HT par mois pour 4 articles (250 € l&#x27;article au lieu de 300 €) ou 2 000 € HT pour 10 (200 € l&#x27;article). L&#x27;abonnement inclut le calendrier éditorial du mois, un créneau de rédaction réservé avec livraisons à dates fixes et un rapport mensuel de positions et de trafic. Il est sans engagement : vous changez de volume ou arrêtez d&#x27;un mois sur l&#x27;autre.
 <!-- /tarifs:faq-contrats --></div></div>
       </div>
       <div class="faq-item">

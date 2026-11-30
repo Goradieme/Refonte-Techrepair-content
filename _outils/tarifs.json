@@ -10,14 +10,55 @@
    "ancre_services": "articles",
    "resume": "Articles de fond rédigés en interne, structurés pour se positionner sur Google et être cités par les IA.",
    "lignes": [
-    {"libelle": "Article de 1 500 à 2 000 mots", "detail": "", "prix": "300 € HT", "valeur": 300},
-    {"libelle": "Article pilier de 3 000 à 5 000 mots", "detail": "", "prix": "790 € HT", "valeur": 790},
-    {"libelle": "Abonnement 4 articles par mois", "detail": "soit 250 € l'article", "prix": "1 000 € HT/mois", "valeur": 1000, "mensuel": true},
-    {"libelle": "Abonnement 10 articles par mois", "detail": "soit 200 € l'article", "prix": "2 000 € HT/mois", "valeur": 2000, "mensuel": true},
-    {"libelle": "Révision au-delà de celle incluse", "detail": "", "prix": "55 € HT/heure", "valeur": 55}
+    {
+     "libelle": "Article de 1 500 à 2 000 mots",
+     "detail": "",
+     "prix": "300 € HT",
+     "valeur": 300
+    },
+    {
+     "libelle": "Article pilier de 3 000 à 5 000 mots",
+     "detail": "",
+     "prix": "790 € HT",
+     "valeur": 790
+    },
+    {
+     "libelle": "Abonnement 4 articles par mois",
+     "detail": "soit 250 € l'article",
+     "prix": "1 000 € HT/mois",
+     "valeur": 1000,
+     "mensuel": true,
+     "avantages": [
+      "250 € l'article au lieu de 300 €, soit 200 € d'économie par mois",
+      "Calendrier éditorial et mots-clés du mois préparés pour vous",
+      "Créneau de rédaction réservé, livraisons à dates fixes",
+      "Rapport mensuel de positions et de trafic",
+      "Sans engagement, volume modifiable chaque mois"
+     ]
+    },
+    {
+     "libelle": "Abonnement 10 articles par mois",
+     "detail": "soit 200 € l'article",
+     "prix": "2 000 € HT/mois",
+     "valeur": 2000,
+     "mensuel": true,
+     "avantages": [
+      "200 € l'article au lieu de 300 €, soit 1 000 € d'économie par mois",
+      "Stratégie en cocon : articles piliers et articles satellites",
+      "Maillage interne mis à jour chaque mois",
+      "Calendrier éditorial, créneau réservé et rapport mensuel",
+      "Sans engagement, volume modifiable chaque mois"
+     ]
+    },
+    {
+     "libelle": "Révision au-delà de celle incluse",
+     "detail": "",
+     "prix": "55 € HT/heure",
+     "valeur": 55
+    }
    ],
    "note": "Prix hors taxes. Sans engagement de durée.",
-   "cta": "300 € HT l'article, 1 000 € HT par mois pour 4 articles, 2 000 € HT pour 10"
+   "cta": "300 € HT l'article, 1 000 € HT par mois pour 4 articles, 2 000 € HT pour 10 (jusqu'à 1 000 € d'économie par mois)"
   },
   {
    "id": "fiches",
@@ -27,9 +68,23 @@
    "ancre_services": "fiches",
    "resume": "Fiches qui répondent aux objections de l'acheteur, avec données structurées pour les résultats enrichis.",
    "lignes": [
-    {"libelle": "Fiche standard", "detail": "150 à 300 mots : titre, accroche, description", "prix": "35 € HT", "valeur": 35},
-    {"libelle": "Fiche technique enrichie", "detail": "400 à 600 mots, FAQ, données structurées Product", "prix": "75 € HT", "valeur": 75},
-    {"libelle": "Remise sur volume", "detail": "dès 50 fiches", "prix": "−15 %"}
+    {
+     "libelle": "Fiche standard",
+     "detail": "150 à 300 mots : titre, accroche, description",
+     "prix": "35 € HT",
+     "valeur": 35
+    },
+    {
+     "libelle": "Fiche technique enrichie",
+     "detail": "400 à 600 mots, FAQ, données structurées Product",
+     "prix": "75 € HT",
+     "valeur": 75
+    },
+    {
+     "libelle": "Remise sur volume",
+     "detail": "dès 50 fiches",
+     "prix": "−15 %"
+    }
    ],
    "note": "Prix hors taxes, par fiche, à partir de 10 fiches.",
    "cta": "À partir de 35 € HT la fiche, dès 10 fiches"
@@ -42,9 +97,24 @@
    "ancre_services": "livres-blancs",
    "resume": "Contenus de fond qui captent des contacts qualifiés et aident vos prospects à décider.",
    "lignes": [
-    {"libelle": "Étude de cas", "detail": "1 000 à 1 500 mots, entretien client compris", "prix": "500 € HT", "valeur": 500},
-    {"libelle": "Livre blanc", "detail": "12 à 20 pages", "prix": "1 000 € HT", "valeur": 1000},
-    {"libelle": "Pack livre blanc", "detail": "document, page de téléchargement, 3 e-mails de relance, résumé et 3 posts LinkedIn", "prix": "2 000 € HT", "valeur": 2000}
+    {
+     "libelle": "Étude de cas",
+     "detail": "1 000 à 1 500 mots, entretien client compris",
+     "prix": "500 € HT",
+     "valeur": 500
+    },
+    {
+     "libelle": "Livre blanc",
+     "detail": "12 à 20 pages",
+     "prix": "1 000 € HT",
+     "valeur": 1000
+    },
+    {
+     "libelle": "Pack livre blanc",
+     "detail": "document, page de téléchargement, 3 e-mails de relance, résumé et 3 posts LinkedIn",
+     "prix": "2 000 € HT",
+     "valeur": 2000
+    }
    ],
    "note": "Prix hors taxes.",
    "cta": "Étude de cas 500 € HT · livre blanc 1 000 € HT · pack complet 2 000 € HT"
@@ -57,8 +127,26 @@
    "ancre_services": "ia",
    "resume": "Une production plus soutenue grâce à l'IA, chaque texte relu, vérifié et repris à la main.",
    "lignes": [
-    {"libelle": "Mise en place", "detail": "audit, charte éditoriale, consignes calibrées sur votre ton", "prix": "1 000 € HT", "valeur": 1000},
-    {"libelle": "Production de 10 articles par mois", "detail": "chacun relu et repris à la main · −15 % sur le premier mois, soit 1 700 € HT", "prix": "2 000 € HT/mois", "valeur": 2000, "mensuel": true}
+    {
+     "libelle": "Mise en place",
+     "detail": "audit, charte éditoriale, consignes calibrées sur votre ton",
+     "prix": "1 000 € HT",
+     "valeur": 1000
+    },
+    {
+     "libelle": "Production de 10 articles par mois",
+     "detail": "chacun relu et repris à la main",
+     "prix": "2 000 € HT/mois",
+     "valeur": 2000,
+     "mensuel": true,
+     "avantages": [
+      "200 € l'article, chacun relu, sourcé et repris à la main",
+      "Charte éditoriale et ton de marque appliqués à chaque texte",
+      "−15 % le premier mois, soit 1 700 € HT",
+      "Calendrier éditorial et rapport mensuel inclus",
+      "Sans engagement, volume modifiable chaque mois"
+     ]
+    }
    ],
    "note": "Prix hors taxes. La mise en place est facturée une seule fois.",
    "cta": "1 000 € HT de mise en place, puis 2 000 € HT par mois pour 10 articles (−15 % le premier mois)"
@@ -70,13 +158,50 @@
    "page": "/agents-ia",
    "resume": "Des agents qui répondent, qualifient ou publient à votre place, avec validation humaine des actions sensibles.",
    "lignes": [
-    {"libelle": "Assistant FAQ", "detail": "mise en place, puis 49 € HT par mois", "prix": "990 € HT", "valeur": 990},
-    {"libelle": "Agent support client", "detail": "mise en place, puis 149 € HT par mois", "prix": "1 900 € HT", "valeur": 1900},
-    {"libelle": "Agent métier connecté", "detail": "mise en place, puis 190 € HT par mois", "prix": "2 900 € HT", "valeur": 2900},
-    {"libelle": "Système multi-agents", "detail": "mise en place, puis 390 € HT par mois", "prix": "6 900 € HT", "valeur": 6900}
+    {
+     "libelle": "Assistant FAQ",
+     "detail": "mise en place, puis 49 € HT par mois",
+     "prix": "990 € HT",
+     "valeur": 990
+    },
+    {
+     "libelle": "Agent support client",
+     "detail": "mise en place, puis 149 € HT par mois",
+     "prix": "1 900 € HT",
+     "valeur": 1900
+    },
+    {
+     "libelle": "Agent métier connecté",
+     "detail": "mise en place, puis 190 € HT par mois",
+     "prix": "2 900 € HT",
+     "valeur": 2900
+    },
+    {
+     "libelle": "Système multi-agents",
+     "detail": "mise en place, puis 390 € HT par mois",
+     "prix": "6 900 € HT",
+     "valeur": 6900
+    }
    ],
    "note": "Prix hors taxes, à partir de, pour un périmètre simple. Le tarif final est fixé après un diagnostic gratuit.",
-   "verifier": ["990 € HT", "49 € HT", "1 900 € HT", "149 € HT", "2 900 € HT", "190 € HT", "6 900 € HT", "390 € HT"]
+   "verifier": [
+    "990 € HT",
+    "49 € HT",
+    "1 900 € HT",
+    "149 € HT",
+    "2 900 € HT",
+    "190 € HT",
+    "6 900 € HT",
+    "390 € HT"
+   ],
+   "avantages_abonnement": {
+    "titre": "Ce que couvre l'abonnement mensuel",
+    "liste": [
+     "Hébergement et maintenance technique de l'agent",
+     "Usage de l'IA compris, sans facture variable",
+     "Suivi régulier des réponses de l'agent"
+    ]
+   }
   },
   {
    "id": "visibilite",
@@ -85,22 +210,62 @@
    "page": "/visibilite-ia",
    "resume": "Savoir si ChatGPT, Perplexity ou Gemini recommandent votre entreprise, puis agir pour y figurer.",
    "lignes": [
-    {"libelle": "Test de visibilité", "detail": "10 questions de votre marché, comparaison avec 3 concurrents", "prix": "Gratuit", "valeur": 0},
-    {"libelle": "Audit GEO complet", "detail": "30 questions, 5 IA testées, livré en 10 jours ouvrés", "prix": "990 € HT", "valeur": 990},
-    {"libelle": "Accompagnement mensuel", "detail": "audit complet offert pour 6 mois, 4 contenus optimisés par mois", "prix": "1 490 € HT/mois", "valeur": 1490, "mensuel": true}
+    {
+     "libelle": "Test de visibilité",
+     "detail": "10 questions de votre marché, comparaison avec 3 concurrents",
+     "prix": "Gratuit",
+     "valeur": 0
+    },
+    {
+     "libelle": "Audit GEO complet",
+     "detail": "30 questions, 5 IA testées, livré en 10 jours ouvrés",
+     "prix": "990 € HT",
+     "valeur": 990
+    },
+    {
+     "libelle": "Accompagnement mensuel",
+     "detail": "4 contenus optimisés par mois",
+     "prix": "1 000 € HT/mois",
+     "valeur": 1000,
+     "mensuel": true,
+     "avantages": [
+      "Audit GEO complet offert dès 6 mois d'accompagnement (valeur 990 € HT)",
+      "4 contenus optimisés SEO et IA par mois, soit 250 € le contenu",
+      "Réécriture de vos pages clés",
+      "Rapport mensuel de vos citations dans les IA"
+     ]
+    }
    ],
    "note": "Prix hors taxes.",
-   "verifier": ["990 € HT", "1 490 € HT"]
+   "verifier": [
+    "990 € HT",
+    "1 000 € HT"
+   ]
   }
  ],
- "faq_site": "Nos prix sont publics et réunis sur la page Tarifs, hors taxes : article SEO de 1 500 à 2 000 mots 300 €, article pilier 790 €, abonnement de 4 articles par mois 1 000 € ou de 10 articles par mois 2 000 €, fiche produit dès 35 €, étude de cas 500 €, livre blanc 1 000 € (2 000 € en pack avec page de téléchargement, e-mails et posts LinkedIn), contenu IA augmenté 1 000 € de mise en place puis 2 000 € par mois pour 10 articles (−15 % le premier mois). Un projet hors norme fait l'objet d'un devis gratuit.",
- "services_faq_contrats": "Oui : 1 000 € HT par mois pour 4 articles, ou 2 000 € HT par mois pour 10 articles, soit 200 € l'article. Les missions longues bénéficient également d'un suivi de performance dédié et d'un rapport mensuel.",
+ "faq_site": "Nos prix sont publics et réunis sur la page Tarifs, hors taxes : article SEO de 1 500 à 2 000 mots 300 €, article pilier 790 €, abonnement de 4 articles par mois 1 000 € ou de 10 articles par mois 2 000 € (calendrier éditorial, créneau réservé et rapport mensuel inclus, sans engagement), fiche produit dès 35 €, étude de cas 500 €, livre blanc 1 000 € (2 000 € en pack avec page de téléchargement, e-mails et posts LinkedIn), contenu IA augmenté 1 000 € de mise en place puis 2 000 € par mois pour 10 articles (−15 % le premier mois). Un projet hors norme fait l'objet d'un devis gratuit.",
+ "services_faq_contrats": "Oui : 1 000 € HT par mois pour 4 articles (250 € l'article au lieu de 300 €) ou 2 000 € HT pour 10 (200 € l'article). L'abonnement inclut le calendrier éditorial du mois, un créneau de rédaction réservé avec livraisons à dates fixes et un rapport mensuel de positions et de trafic. Il est sans engagement : vous changez de volume ou arrêtez d'un mois sur l'autre.",
  "services_faq_revision": "Une révision complète est incluse dans chaque prestation sous 48h. Les révisions supplémentaires sont facturées 55 € HT de l'heure. Nous visons zéro aller-retour grâce à des briefs détaillés.",
  "faq_tarifs": [
-  {"q": "Les prix affichés sont-ils hors taxes ?", "r": "Oui. Tous les prix de cette page sont hors taxes. La TVA s'ajoute selon votre situation au moment de la facturation."},
-  {"q": "Pourquoi un abonnement revient-il moins cher que l'article seul ?", "r": "Un volume régulier nous permet de planifier la recherche et la rédaction à l'avance. L'article revient à 250 € dans l'abonnement de 4 articles par mois et à 200 € dans celui de 10, contre 300 € à l'unité."},
-  {"q": "Une révision est-elle comprise dans le prix ?", "r": "Oui. Chaque contenu inclut une révision complète sous 48 heures. Les révisions supplémentaires sont facturées 55 € HT de l'heure."},
-  {"q": "Y a-t-il un engagement de durée ?", "r": "Non. Les abonnements sont sans engagement : vous pouvez arrêter ou changer de volume d'un mois sur l'autre."},
-  {"q": "Que se passe-t-il pour un projet hors norme ?", "r": "Pour un très gros volume, un format inhabituel ou un délai serré, nous établissons un devis gratuit, envoyé sous 24 heures."}
+  {
+   "q": "Les prix affichés sont-ils hors taxes ?",
+   "r": "Oui. Tous les prix de cette page sont hors taxes. La TVA s'ajoute selon votre situation au moment de la facturation."
+  },
+  {
+   "q": "Qu'apporte un abonnement par rapport à l'article seul ?",
+   "r": "Un prix plus bas (250 € l'article à 4 par mois, 200 € à 10, contre 300 € à l'unité), le calendrier éditorial du mois préparé pour vous, un créneau de rédaction réservé avec livraisons à dates fixes et un rapport mensuel de positions et de trafic. À 10 articles par mois s'ajoutent la stratégie en cocon et le maillage interne mis à jour chaque mois. Tous les abonnements sont sans engagement."
+  },
+  {
+   "q": "Une révision est-elle comprise dans le prix ?",
+   "r": "Oui. Chaque contenu inclut une révision complète sous 48 heures. Les révisions supplémentaires sont facturées 55 € HT de l'heure."
+  },
+  {
+   "q": "Y a-t-il un engagement de durée ?",
+   "r": "Non. Les abonnements sont sans engagement : vous pouvez arrêter ou changer de volume d'un mois sur l'autre."
+  },
+  {
+   "q": "Que se passe-t-il pour un projet hors norme ?",
+   "r": "Pour un très gros volume, un format inhabituel ou un délai serré, nous établissons un devis gratuit, envoyé sous 24 heures."
+  }
  ]
 }

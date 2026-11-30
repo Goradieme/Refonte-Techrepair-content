@@ -149,6 +149,9 @@ body{margin:0}
 @media (max-width:560px){.aia-trust{grid-template-columns:1fr;gap:24px}}
 
 /* ===== Tarifs ===== */
+.aia-perks{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:10px 18px;font-size:15px}
+.aia-perks li{display:flex;gap:8px;align-items:center;color:var(--text)}
+.aia-perks li::before{content:"✓";font-weight:800;color:#16A34A}
 .aia-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
 .aia-plan{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(24px, 3vw, 36px);display:flex;flex-direction:column;gap:14px}
 .aia-plan h3{font-size:22px;display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -501,7 +504,12 @@ html{scroll-padding-top:76px}
     <div class="head">
       <span class="label">Tarifs</span>
       <h2>Quatre niveaux, du plus simple au plus complet</h2>
-      <p>Une mise en place, puis un abonnement mensuel qui couvre l'hébergement, l'usage de l'IA et le suivi.</p>
+      <p>Une mise en place, puis un abonnement mensuel. Vos avantages avec l'abonnement :</p>
+      <ul class="aia-perks">
+        <li>Hébergement et maintenance technique de l'agent</li>
+        <li>Usage de l'IA compris, sans facture variable</li>
+        <li>Suivi régulier des réponses de l'agent</li>
+      </ul>
     </div>
     <div class="aia-tiers" role="list">
       <article role="listitem" class="aia-tier">
