@@ -195,6 +195,7 @@ const CSS = (A, AC) => `${POLICES}
   .sommaire li .t{font-size:11pt;font-weight:700;color:var(--navy);line-height:1.35;padding-right:6mm}
   .sommaire li .p{text-align:right;font-size:10pt;font-weight:700;color:var(--navy)}
   .sommaire li.annexe .n{color:#94A3B8;font-size:10pt}
+  .sommaire.compact li{padding:2.4mm 0}
   .sommaire li.annexe .t{font-weight:600;color:#475569;font-size:10pt}
 
   /* Introduction (synthèse) */
@@ -358,7 +359,7 @@ function document_(m, corps, c, A, AC, pages) {
       <div><b>TechRepair Content</b>, livre blanc N° ${c.numero}, édition ${esc(c.edition)}. © ${m.date.slice(0, 4)} TechRepair Content. Citation libre avec mention de la source et lien vers techrepaircontent.com.</div>
     </div>
   </section>
-  <section class="sommaire"><div class="eyebrow">Livre blanc N° ${c.numero}</div><h2>Sommaire</h2><ol>${lignes}</ol></section>
+  <section class="sommaire${chapitres.length > 9 ? ' compact' : ''}"><div class="eyebrow">Livre blanc N° ${c.numero}</div><h2>Sommaire</h2><ol>${lignes}</ol></section>
   <section class="intro corps" data-marque="intro"><div class="eyebrow">Introduction</div><h2>L'essentiel</h2>${intro}</section>
   ${ouvertures}
   ${annexes.map(a => `<section class="section-annexe corps" data-marque="${a.id}"><div class="eyebrow">Annexe</div><h2>${a.titre}</h2>${a.html}</section>`).join('')}

@@ -4,21 +4,21 @@
   "categorie": "saas",
   "service": "agents-ia",
   "couleur": "orange",
-  "titre": "Agents IA pour le marketing B2B : cas d'usage, coûts réels et mise en place",
+  "titre": "Agents IA pour le marketing B2B : méthode, cas vérifiés et coûts réels",
   "titreCouverture": "Agents IA : le guide du marketing B2B",
   "titreCourt": "Le guide B2B des agents IA marketing",
-  "sousTitre": "Choisir les tâches à confier à un agent, chiffrer son coût réel, respecter le cadre de 2026 et déployer un premier agent en six semaines : méthode et outils pour le SaaS, la fintech et la cybersécurité.",
+  "sousTitre": "Choisir la bonne architecture, évaluer un agent avant de lui faire confiance, le protéger des attaques, chiffrer son coût réel et respecter le cadre de 2026 : méthode, cas publics vérifiés et outils pour le SaaS, la fintech et la cybersécurité.",
   "titreSeo": "Agent IA marketing : cas d'usage, coûts et mise en place",
-  "metaDesc": "Livre blanc gratuit sur l'agent IA marketing en B2B : six cas d'usage, coûts réels, rentabilité, règles CNIL et AI Act, plan de déploiement en six semaines.",
+  "metaDesc": "Livre blanc gratuit sur l'agent IA marketing en B2B : cas vérifiés, méthode d'évaluation, sécurité, coût complet, règles CNIL et AI Act, plan en six semaines.",
   "motCle": "agent IA marketing",
-  "resume": "Les agents IA prennent en charge les tâches répétitives du marketing B2B : relance des leads, veille, déclinaison de contenus. Ce livre blanc donne la méthode pour choisir les bons cas d'usage, chiffrer leur coût réel, respecter le cadre juridique de 2026 et mettre un premier agent en production en six semaines.",
+  "resume": "Plus de 40 % des projets d'IA agentique seront abandonnés d'ici fin 2027 selon Gartner. Ce livre blanc s'appuie sur des cas publics vérifiés (Salesforce, Klarna, HubSpot, Air Canada) et des méthodes d'ingénierie éprouvées pour choisir la bonne tâche, évaluer l'agent, le sécuriser, chiffrer son coût réel et le déployer en six semaines.",
   "apprendre": [
-    "Distinguer un agent IA d'une automatisation et d'un assistant, et choisir la bonne architecture",
-    "Chiffrer le temps que vos tâches répétitives coûtent aujourd'hui à l'équipe marketing",
-    "Noter vos tâches sur une grille de six critères pour retenir le premier agent le plus rentable",
-    "Calculer le coût complet d'un agent, supervision comprise, et son délai de rentabilité",
-    "Appliquer les règles de la CNIL sur la prospection B2B et l'obligation de transparence de l'AI Act",
-    "Déployer un premier agent en six semaines avec une fiche de cadrage et des seuils de décision"
+    "Choisir entre chaîne de traitement et agent autonome grâce aux six motifs d'architecture décrits par Anthropic",
+    "Comprendre pourquoi la majorité des projets échouent, chiffres de Gartner, du MIT et de McKinsey à l'appui",
+    "Tirer les leçons de quatre cas publics vérifiés : Salesforce, Klarna, HubSpot et Air Canada",
+    "Évaluer un agent avec un jeu de cas de référence, un modèle juge calibré et un groupe témoin",
+    "Protéger un agent contre l'injection de requête et l'agentivité excessive (OWASP 2026)",
+    "Calculer le coût complet, jetons et supervision compris, et le délai de rentabilité d'un agent"
   ],
   "pourQui": [
     "Responsables marketing, growth et marketing produit d'éditeurs SaaS B2B",
@@ -26,10 +26,10 @@
     "Équipes marketing de deux à dix personnes qui veulent automatiser sans perdre la main"
   ],
   "pointsCles": [
-    "18 % des entreprises françaises de 10 salariés ou plus utilisaient l'IA en 2025, contre 10 % en 2024 (Insee), et 40 % des grandes organisations déploient des agents à grande échelle (McKinsey, 2026).",
-    "Un bon premier agent traite une tâche fréquente et réversible, encadrée par des règles écrites et appuyée sur des données accessibles : la grille de sélection sur 18 points permet de le choisir.",
-    "Le coût réel comprend la mise en place, les outils, l'usage du modèle, la maintenance et le temps de supervision, à intégrer dans le calcul du délai de rentabilité.",
-    "La prospection B2B par e-mail reste possible sans consentement préalable si elle concerne la profession du destinataire (CNIL), et l'AI Act impose depuis le 2 août 2026 de signaler un échange avec une IA."
+    "Gartner prévoit l'abandon de plus de 40 % des projets d'IA agentique d'ici fin 2027, et le MIT estime que 5 % seulement des outils d'IA sur mesure atteignent la production : les échecs tiennent à la méthode plus qu'à la technologie.",
+    "Les cas de Salesforce, Klarna, HubSpot et Air Canada montrent des gains réels sur les tâches bien encadrées et des déconvenues dès que les données, la validation humaine ou la responsabilité sont négligées.",
+    "Un agent se mesure avant d'agir : jeu de 30 à 50 cas de référence, grille de notation, tests à chaque changement et groupe témoin pour prouver le gain.",
+    "Le coût du modèle se compte en centimes par demande ; la rentabilité se joue sur le temps de supervision, et l'entreprise répond de ce que dit son agent (AI Act, article 50, depuis le 2 août 2026)."
   ],
   "ctaTitre": "Identifier le premier agent rentable pour votre équipe",
   "ctaTexte": "Décrivez la tâche qui pèse le plus sur votre équipe marketing : un diagnostic gratuit de 30 minutes permet de choisir l'agent à déployer en premier et d'en chiffrer le coût, sans engagement.",
