@@ -5,8 +5,16 @@
     <link>https://www.techrepaircontent.com/blog</link>
     <description>Rédaction SEO et technique pour le SaaS, la tech et l'e-commerce.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 30 Nov 2026 02:59:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:10:38 GMT</lastBuildDate>
     <atom:link href="https://www.techrepaircontent.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Livre blanc : Agents IA pour le marketing B2B : cas d&#x27;usage, coûts réels et mise en place</title>
+      <link>https://www.techrepaircontent.com/livres-blancs/agents-ia-marketing-b2b.html</link>
+      <guid isPermaLink="true">https://www.techrepaircontent.com/livres-blancs/agents-ia-marketing-b2b.html</guid>
+      <pubDate>Tue, 01 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Les agents IA prennent en charge les tâches répétitives du marketing B2B : relance des leads, veille, déclinaison de contenus. Ce livre blanc donne la méthode pour choisir les bons cas d&#x27;usage, chiffrer leur coût réel, respecter le cadre juridique de 2026 et mettre un premier agent en production en six semaines.</description>
+      <enclosure url="https://www.techrepaircontent.com/livres-blancs/agents-ia-marketing-b2b-og.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Audit visibilité IA : votre SaaS est-il recommandé par ChatGPT ?</title>
       <link>https://www.techrepaircontent.com/articles/article-audit-visibilite-ia-saas.html</link>

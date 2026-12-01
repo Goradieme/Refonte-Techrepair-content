@@ -27,14 +27,30 @@
  },
  {
   "mois": "2026-12",
-  "statut": "a_faire",
+  "statut": "publie",
   "categorie": "saas",
   "service": "agents-ia",
   "couleur": "orange",
   "slug": "agents-ia-marketing-b2b",
   "titre": "Agents IA pour le marketing B2B : cas d'usage, coûts réels et mise en place",
   "motCle": "agent IA marketing",
-  "probleme": "Les équipes marketing B2B perdent des heures sur la relance des leads, la veille et la production de contenus répétitifs."
+  "probleme": "Les équipes marketing B2B perdent des heures sur la relance des leads, la veille et la production de contenus répétitifs.",
+  "date": "2026-12-01",
+  "donneesMotCle": {
+   "volume": 50,
+   "sd": 27,
+   "cpc": 4.99,
+   "source": "Ubersuggest FR, 01/12/2026",
+   "intention": "commerciale",
+   "associes": "agent ia marketing digital, agent ia prospection b2b, agent ia n8n (Google Suggest, sans volume mesuré) ; marketing cybersécurité 0 (SD 17), écarté"
+  },
+  "questionsReelles": [
+   "combien coûte un agent IA (pages concurrentes les mieux classées, recherche web du 01/12/2026)",
+   "créer un agent ia de prospection / agent ia prospection b2b (Google Suggest)",
+   "agent ia n8n (Google Suggest)",
+   "différence entre agent IA et automatisation (pages concurrentes HubSpot et ClickUp)",
+   "agent ia marketing digital (Google Suggest)"
+  ]
  },
  {
   "mois": "2027-01",
