@@ -379,7 +379,6 @@ def main(chemin):
             sp.write_text(t.replace(bloc, nouveau), encoding="utf-8")
 
     # --- sitemap.xml : régénéré à partir des pages publiées ----------------------
-    import subprocess
     subprocess.run([sys.executable, str(RACINE / "_outils" / "sitemap.py")], check=True)
 
     # --- feed.xml ----------------------------------------------------------------

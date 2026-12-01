@@ -1,0 +1,11 @@
+{
+  "objet": "Agents IA : quelles tâches marketing leur confier ?",
+  "preheader": "Le livre blanc de décembre : six cas d'usage, le coût réel d'un agent et un plan de déploiement en six semaines.",
+  "edito": "Selon l'Insee, 18 % des entreprises françaises de 10 salariés ou plus utilisaient l'IA en 2025, presque deux fois plus qu'en 2024. Les agents IA, qui agissent directement dans vos outils, arrivent maintenant dans les équipes marketing B2B : relance des demandes de démo, veille, déclinaison de contenus.\n\nNotre livre blanc de décembre aide à choisir les bonnes tâches avant de choisir un outil : une grille de sélection sur 18 points, le calcul du coût réel d'un agent (supervision comprise), les règles de la CNIL et de l'AI Act à respecter en 2026, et un plan type pour mettre un premier agent en production en six semaines.",
+  "livreBlanc": "agents-ia-marketing-b2b",
+  "articles": ["audit-visibilite-ia-saas", "livre-blanc-marketing-b2b", "conformite-dora-dossier-fournisseur", "redaction-technique-cybersecurite", "taux-de-retour-e-commerce", "calendrier-editorial-rh-2027"],
+  "conseil": {
+    "titre": "Chronométrez vos tâches répétitives pendant deux semaines",
+    "texte": "Ouvrez un tableur avec quatre colonnes : la tâche, le temps passé, le nombre de répétitions et la personne qui l'exécute. Pendant deux semaines, notez chaque relance, chaque export, chaque déclinaison de contenu. Multipliez ensuite par le coût horaire chargé : vous saurez quelles tâches pèsent vraiment sur l'équipe et lesquelles méritent d'être confiées à un agent en 2027."
+  }
+}

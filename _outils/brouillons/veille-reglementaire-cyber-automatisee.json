@@ -24,9 +24,9 @@
     "sources": "Sources"
   },
   "ctaLateral": {
-    "titre": "Le guide B2B de la visibilité IA",
-    "texte": "Livre blanc gratuit : savoir ce que ChatGPT, Perplexity et Gemini répondent quand un RSSI cherche une solution comme la vôtre, puis devenir une source qu'ils citent.",
-    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "titre": "Le guide B2B des agents IA marketing",
+    "texte": "Livre blanc gratuit : choisir les tâches à confier à un agent, chiffrer son coût réel, respecter les règles de 2026 et déployer un premier agent en six semaines.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
     "bouton": "Télécharger le livre blanc"
   },
   "service": "agents-ia",

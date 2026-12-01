@@ -24,10 +24,10 @@
     "sources": "Sources"
   },
   "ctaLateral": {
-    "titre": "Plus aucun lead oublié",
-    "texte": "Un agent IA relié à votre CRM détecte les signaux, rédige les relances et vous laisse valider avant envoi.",
-    "lien": "/agents-ia",
-    "bouton": "Voir l'agent de relance"
+    "titre": "Le guide B2B des agents IA marketing",
+    "texte": "Livre blanc gratuit : choisir les tâches à confier à un agent, chiffrer son coût réel, respecter les règles de 2026 et déployer un premier agent en six semaines.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
   },
   "remplacer": true
 }
