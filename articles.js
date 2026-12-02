@@ -592,4 +592,17 @@ const ARTICLES = [
     motCle:   "audit visibilité IA",
     metaDesc: "Audit visibilité IA d'un SaaS en une après-midi : 12 questions à poser à ChatGPT, Perplexity et Google, feuille de notation et indicateurs à suivre."
   },
+  {
+    titre:    "Publicité crédit consommation : auditer vos contenus après la réforme du 20 novembre 2026",
+    extrait:  "Nouvelle mention « Attention ! Un crédit coûte de l'argent », paiement fractionné dans le champ, facilité d'obtention interdite : une méthode en trois semaines, une grille d'audit et un exemple réécrit pour remettre les contenus d'une fintech en règle sans perdre leur trafic.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-02",
+    categorie:"fintech",
+    lecture:  "12 min",
+    lien:     "articles/article-publicite-credit-consommation-2026.html",
+    image:    "articles/publicite-credit-consommation-2026-cover.jpg",
+    slug:     "publicite-credit-consommation-2026",
+    motCle:   "publicité crédit consommation",
+    metaDesc: "Publicité crédit consommation : nouvelle mention depuis le 20 novembre 2026, paiement fractionné inclus. Grille d'audit, page réécrite et méthode en 3 semaines."
+  },
 ];

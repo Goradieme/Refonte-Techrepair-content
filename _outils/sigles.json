@@ -348,6 +348,26 @@
     "DGE": {
       "developpe": "Direction générale des Entreprises",
       "cle": "direction generale des entreprises"
+    },
+    "TAEG": {
+      "developpe": "taux annuel effectif global, le coût total du crédit exprimé en pourcentage annuel",
+      "cle": "taux annuel effectif global"
+    },
+    "FIPEN": {
+      "developpe": "fiche d'information précontractuelle européenne normalisée",
+      "cle": "fiche d.information precontractuelle"
+    },
+    "LOA": {
+      "developpe": "location avec option d'achat",
+      "cle": "location avec option d.achat"
+    },
+    "BNPL": {
+      "developpe": "Buy Now, Pay Later, « achetez maintenant, payez plus tard »",
+      "cle": "buy now, pay later|achetez maintenant"
+    },
+    "OIB": {
+      "developpe": "Observatoire de l'inclusion bancaire",
+      "cle": "observatoire de l.inclusion bancaire"
     }
   },
   "ignorer": [
