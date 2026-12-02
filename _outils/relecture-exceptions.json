@@ -1,8 +1,13 @@
 {
  "_note": "Faux positifs de _outils/relecture.py. N'ajouter ici que des formes correctes signalées à tort. mots = mots admis par l'orthographe (minuscules) ; regles_desactivees = identifiants de règles ou catégories LanguageTool à ignorer ; passages_admis = extraits exacts à ne plus signaler. regles_a_verifier = règles LanguageTool signalées sans bloquer (style ou trop de faux positifs).",
  "mots": [
+  "Agentivité",
+  "Gartner",
+  "Klarna",
+  "agentic",
   "agentique",
   "agentiques",
+  "agentivité",
   "agere",
   "ahrefs",
   "analytics",
@@ -45,6 +50,7 @@
   "cookie",
   "cookies",
   "copilot",
+  "credere",
   "crm",
   "cyber",
   "cyberattaque",
@@ -140,6 +146,7 @@
   "playbooks",
   "podcast",
   "podcasts",
+  "poka-yoke",
   "prestashop",
   "product-led",
   "programmatic",
@@ -172,6 +179,7 @@
   "scale-ups",
   "schema.org",
   "scoring",
+  "selectra",
   "semrush",
   "shopify",
   "sirh",
@@ -203,13 +211,7 @@
   "workflows",
   "ymyl",
   "zapier",
-  "zero-click",
-  "agentivité",
-  "Agentivité",
-  "Klarna",
-  "Gartner",
-  "poka-yoke",
-  "agentic"
+  "zero-click"
  ],
  "regles_desactivees": [
   "FRENCH_WHITESPACE",
