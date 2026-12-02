@@ -600,7 +600,7 @@ const ARTICLES = [
     categorie:"fintech",
     lecture:  "12 min",
     lien:     "articles/article-publicite-credit-consommation-2026.html",
-    image:    "articles/publicite-credit-consommation-2026-cover.jpg",
+    image:    "articles/publicite-credit-consommation-2026-cover-v2.jpg",
     slug:     "publicite-credit-consommation-2026",
     motCle:   "publicité crédit consommation",
     metaDesc: "Publicité crédit consommation : nouvelle mention depuis le 20 novembre 2026, paiement fractionné inclus. Grille d'audit, page réécrite et méthode en 3 semaines."
