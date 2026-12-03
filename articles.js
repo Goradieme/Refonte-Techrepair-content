@@ -613,7 +613,7 @@ const ARTICLES = [
     categorie:"seo",
     lecture:  "12 min",
     lien:     "articles/article-lead-magnet-b2b.html",
-    image:    "articles/lead-magnet-b2b-cover.jpg",
+    image:    "articles/lead-magnet-b2b-cover-v2.jpg",
     slug:     "lead-magnet-b2b",
     motCle:   "lead magnet B2B",
     metaDesc: "Lead magnet B2B : huit formats comparés par étape d'achat, méthode en six étapes, fiche de conception remplie et page de téléchargement conforme à la CNIL."
