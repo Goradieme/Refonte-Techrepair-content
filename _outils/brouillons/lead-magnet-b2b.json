@@ -1,0 +1,40 @@
+{
+  "slug": "lead-magnet-b2b",
+  "categorie": "seo",
+  "date": "2026-12-03",
+  "titre": "Lead magnet B2B : choisir le format qui attire des acheteurs, pas des curieux",
+  "titreSeo": "Lead magnet B2B : 8 formats et la grille pour choisir",
+  "h1": "Lead magnet B2B : choisir le format qui attire des acheteurs, pas des curieux",
+  "filAriane": "Lead magnet B2B",
+  "motCle": "lead magnet B2B",
+  "metaDesc": "Lead magnet B2B : huit formats comparés par étape d'achat, méthode en six étapes, fiche de conception remplie et page de téléchargement conforme à la CNIL.",
+  "extrait": "Checklist, modèle, calculateur, livre blanc ou diagnostic : comment choisir le lead magnet qui attire des acheteurs SaaS, fintech ou cyber plutôt que des curieux, le concevoir en six étapes et mesurer les rendez-vous qu'il amène.",
+  "image": "articles/lead-magnet-b2b-cover.jpg",
+  "imageAlt": "Lead magnet B2B : choisir le format qui attire des acheteurs",
+  "sommaireCourt": {
+    "ch1": "1. Le constat",
+    "ch2": "2. Diagnostic",
+    "ch3": "3. Huit formats",
+    "ch4": "4. Six étapes",
+    "ch5": "5. Fiche remplie",
+    "ch6": "6. Page de téléchargement",
+    "ch7": "7. Cinq erreurs",
+    "ch8": "8. Diffusion et mesure",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Agents IA pour le marketing B2B",
+    "texte": "Livre blanc gratuit : méthode, cas vérifiés et coûts réels pour automatiser la relance des contacts qui téléchargent vos ressources.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "livres-blancs",
+  "pagesLiees": [
+    "/service-livres-blancs",
+    "/secteur-saas",
+    "/devis"
+  ],
+  "remplacer": true
+}
