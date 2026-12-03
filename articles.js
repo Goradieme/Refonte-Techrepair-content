@@ -605,4 +605,17 @@ const ARTICLES = [
     motCle:   "publicité crédit consommation",
     metaDesc: "Publicité crédit consommation : nouvelle mention depuis le 20 novembre 2026, paiement fractionné inclus. Grille d'audit, page réécrite et méthode en 3 semaines."
   },
+  {
+    titre:    "Lead magnet B2B : choisir le format qui attire des acheteurs, pas des curieux",
+    extrait:  "Checklist, modèle, calculateur, livre blanc ou diagnostic : comment choisir le lead magnet qui attire des acheteurs SaaS, fintech ou cyber plutôt que des curieux, le concevoir en six étapes et mesurer les rendez-vous qu'il amène.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-03",
+    categorie:"seo",
+    lecture:  "12 min",
+    lien:     "articles/article-lead-magnet-b2b.html",
+    image:    "articles/lead-magnet-b2b-cover.jpg",
+    slug:     "lead-magnet-b2b",
+    motCle:   "lead magnet B2B",
+    metaDesc: "Lead magnet B2B : huit formats comparés par étape d'achat, méthode en six étapes, fiche de conception remplie et page de téléchargement conforme à la CNIL."
+  },
 ];
