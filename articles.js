@@ -618,4 +618,17 @@ const ARTICLES = [
     motCle:   "lead magnet B2B",
     metaDesc: "Lead magnet B2B : huit formats comparés par étape d'achat, méthode en six étapes, fiche de conception remplie et page de téléchargement conforme à la CNIL."
   },
+  {
+    titre:    "GPSR e-commerce : les mentions obligatoires de vos fiches produits",
+    extrait:  "Fabricant, personne responsable, identification avec photo, avertissements : ce que le règlement européen sur la sécurité générale des produits impose à chaque offre en ligne, avec un audit du catalogue, une méthode en six étapes et un bloc « Fabricant et sécurité » commenté.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-04",
+    categorie:"ecommerce",
+    lecture:  "12 min",
+    lien:     "articles/article-gpsr-e-commerce-fiches-produits.html",
+    image:    "articles/gpsr-e-commerce-fiches-produits-cover.jpg",
+    slug:     "gpsr-e-commerce-fiches-produits",
+    motCle:   "GPSR e-commerce",
+    metaDesc: "GPSR e-commerce : les quatre mentions de l'article 19, qui doit les afficher, un audit du catalogue, six étapes et un bloc fiche produit prêt à copier."
+  },
 ];

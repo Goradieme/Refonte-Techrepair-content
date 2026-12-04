@@ -1,0 +1,40 @@
+{
+  "slug": "gpsr-e-commerce-fiches-produits",
+  "categorie": "ecommerce",
+  "date": "2026-12-04",
+  "titre": "GPSR e-commerce : les mentions obligatoires de vos fiches produits",
+  "titreSeo": "GPSR e-commerce : mentions obligatoires et modèle de fiche",
+  "h1": "GPSR e-commerce : les mentions obligatoires de vos fiches produits",
+  "filAriane": "GPSR et fiches produits",
+  "motCle": "GPSR e-commerce",
+  "metaDesc": "GPSR e-commerce : les quatre mentions de l'article 19, qui doit les afficher, un audit du catalogue, six étapes et un bloc fiche produit prêt à copier.",
+  "extrait": "Fabricant, personne responsable, identification avec photo, avertissements : ce que le règlement européen sur la sécurité générale des produits impose à chaque offre en ligne, avec un audit du catalogue, une méthode en six étapes et un bloc « Fabricant et sécurité » commenté.",
+  "image": "articles/gpsr-e-commerce-fiches-produits-cover.jpg",
+  "imageAlt": "GPSR e-commerce : les mentions obligatoires de vos fiches produits",
+  "sommaireCourt": {
+    "ch1": "1. L'enjeu",
+    "ch2": "2. Les mentions",
+    "ch3": "3. Qui affiche quoi",
+    "ch4": "4. Diagnostic",
+    "ch5": "5. Six étapes",
+    "ch6": "6. Bloc modèle",
+    "ch7": "7. Raccourcis",
+    "ch8": "8. Suivi",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : vérifier si ChatGPT, Perplexity et Gemini reprennent vos fiches produits quand un acheteur compare des références.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "fiches-produits",
+  "pagesLiees": [
+    "/service-fiches-produits",
+    "/secteur-ecommerce",
+    "/devis"
+  ],
+  "remplacer": true
+}

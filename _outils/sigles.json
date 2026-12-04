@@ -368,6 +368,10 @@
     "OIB": {
       "developpe": "Observatoire de l'inclusion bancaire",
       "cle": "observatoire de l.inclusion bancaire"
+    },
+    "GPSR": {
+      "developpe": "General Product Safety Regulation, le règlement européen sur la sécurité générale des produits",
+      "cle": "securite generale des produits"
     }
   },
   "ignorer": [
