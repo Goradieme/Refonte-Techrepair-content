@@ -626,7 +626,7 @@ const ARTICLES = [
     categorie:"ecommerce",
     lecture:  "12 min",
     lien:     "articles/article-gpsr-e-commerce-fiches-produits.html",
-    image:    "articles/gpsr-e-commerce-fiches-produits-cover.jpg",
+    image:    "articles/gpsr-e-commerce-fiches-produits-cover-v2.jpg",
     slug:     "gpsr-e-commerce-fiches-produits",
     motCle:   "GPSR e-commerce",
     metaDesc: "GPSR e-commerce : les quatre mentions de l'article 19, qui doit les afficher, un audit du catalogue, six étapes et un bloc fiche produit prêt à copier."
