@@ -372,6 +372,10 @@
     "GPSR": {
       "developpe": "General Product Safety Regulation, le règlement européen sur la sécurité générale des produits",
       "cle": "securite generale des produits"
+    },
+    "DSN": {
+      "developpe": "déclaration sociale nominative",
+      "cle": "declaration sociale nominative"
     }
   },
   "ignorer": [
