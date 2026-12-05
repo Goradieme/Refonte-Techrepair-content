@@ -639,7 +639,7 @@ const ARTICLES = [
     categorie:"rh",
     lecture:  "12 min",
     lien:     "articles/article-temoignage-client-b2b-logiciel-rh.html",
-    image:    "articles/temoignage-client-b2b-logiciel-rh-cover.jpg",
+    image:    "articles/temoignage-client-b2b-logiciel-rh-cover-v2.jpg",
     slug:     "temoignage-client-b2b-logiciel-rh",
     motCle:   "témoignage client B2B",
     metaDesc: "Témoignage client B2B pour éditeur de logiciel RH : quand et comment demander, modèle d'e-mail, questionnaire en douze questions, autorisation écrite et mesure."
