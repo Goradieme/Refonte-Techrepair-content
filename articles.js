@@ -631,4 +631,17 @@ const ARTICLES = [
     motCle:   "GPSR e-commerce",
     metaDesc: "GPSR e-commerce : les quatre mentions de l'article 19, qui doit les afficher, un audit du catalogue, six étapes et un bloc fiche produit prêt à copier."
   },
+  {
+    titre:    "Témoignage client B2B : obtenir le oui d'un DRH et en faire une preuve qui vend",
+    extrait:  "Les DRH satisfaits refusent souvent de témoigner. Moment, demande graduée, questionnaire en douze questions, formats et autorisation écrite : la méthode pour obtenir des témoignages clients qui font avancer les démonstrations.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-05",
+    categorie:"rh",
+    lecture:  "12 min",
+    lien:     "articles/article-temoignage-client-b2b-logiciel-rh.html",
+    image:    "articles/temoignage-client-b2b-logiciel-rh-cover.jpg",
+    slug:     "temoignage-client-b2b-logiciel-rh",
+    motCle:   "témoignage client B2B",
+    metaDesc: "Témoignage client B2B pour éditeur de logiciel RH : quand et comment demander, modèle d'e-mail, questionnaire en douze questions, autorisation écrite et mesure."
+  },
 ];
