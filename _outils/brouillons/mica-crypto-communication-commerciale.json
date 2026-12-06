@@ -1,0 +1,40 @@
+{
+  "slug": "mica-crypto-communication-commerciale",
+  "categorie": "fintech",
+  "date": "2026-12-06",
+  "titre": "MiCA crypto : les règles de communication commerciale pour vos contenus marketing",
+  "titreSeo": "MiCA crypto : les règles pour vos contenus marketing",
+  "h1": "MiCA crypto : les règles de communication commerciale pour vos contenus marketing",
+  "filAriane": "MiCA crypto et communication",
+  "motCle": "MiCA crypto",
+  "metaDesc": "MiCA crypto : depuis le 1er juillet 2026, seuls les PSCA autorisés communiquent en France. Règles, influenceurs, checklist et méthode en cinq étapes.",
+  "extrait": "Fin de la transition au 1er juillet 2026, mentions de l'article 7, influenceurs, contenus éditoriaux ou promotionnels : la méthode en cinq étapes, la checklist avant publication et un exemple réécrit pour produire des contenus crypto conformes sans bloquer l'acquisition.",
+  "image": "articles/mica-crypto-communication-commerciale-cover.jpg",
+  "imageAlt": "MiCA crypto : les règles de communication commerciale pour vos contenus",
+  "sommaireCourt": {
+    "ch1": "1. Exigences de MiCA",
+    "ch2": "2. Qui peut communiquer",
+    "ch3": "3. Quel contenu, quelle règle",
+    "ch4": "4. Influenceurs",
+    "ch5": "5. Cinq étapes",
+    "ch6": "6. Checklist",
+    "ch7": "7. Cinq erreurs",
+    "ch8": "8. Indicateurs",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : vérifier ce que ChatGPT, Perplexity et Gemini disent de votre plateforme crypto quand un client compare les prestataires autorisés.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "articles-seo",
+  "pagesLiees": [
+    "/service-articles-seo",
+    "/secteur-fintech",
+    "/devis"
+  ],
+  "remplacer": true
+}

@@ -644,4 +644,17 @@ const ARTICLES = [
     motCle:   "témoignage client B2B",
     metaDesc: "Témoignage client B2B pour éditeur de logiciel RH : quand et comment demander, modèle d'e-mail, questionnaire en douze questions, autorisation écrite et mesure."
   },
+  {
+    titre:    "MiCA crypto : les règles de communication commerciale pour vos contenus marketing",
+    extrait:  "Fin de la transition au 1er juillet 2026, mentions de l'article 7, influenceurs, contenus éditoriaux ou promotionnels : la méthode en cinq étapes, la checklist avant publication et un exemple réécrit pour produire des contenus crypto conformes sans bloquer l'acquisition.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-06",
+    categorie:"fintech",
+    lecture:  "12 min",
+    lien:     "articles/article-mica-crypto-communication-commerciale.html",
+    image:    "articles/mica-crypto-communication-commerciale-cover.jpg",
+    slug:     "mica-crypto-communication-commerciale",
+    motCle:   "MiCA crypto",
+    metaDesc: "MiCA crypto : depuis le 1er juillet 2026, seuls les PSCA autorisés communiquent en France. Règles, influenceurs, checklist et méthode en cinq étapes."
+  },
 ];
