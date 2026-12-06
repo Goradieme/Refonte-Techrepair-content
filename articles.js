@@ -652,7 +652,7 @@ const ARTICLES = [
     categorie:"fintech",
     lecture:  "12 min",
     lien:     "articles/article-mica-crypto-communication-commerciale.html",
-    image:    "articles/mica-crypto-communication-commerciale-cover.jpg",
+    image:    "articles/mica-crypto-communication-commerciale-cover-v2.jpg",
     slug:     "mica-crypto-communication-commerciale",
     motCle:   "MiCA crypto",
     metaDesc: "MiCA crypto : depuis le 1er juillet 2026, seuls les PSCA autorisés communiquent en France. Règles, influenceurs, checklist et méthode en cinq étapes."
