@@ -376,6 +376,26 @@
     "DSN": {
       "developpe": "déclaration sociale nominative",
       "cle": "declaration sociale nominative"
+    },
+    "MiCA": {
+      "developpe": "Markets in Crypto-Assets, le règlement européen sur les marchés de crypto-actifs",
+      "cle": "markets in crypto|marches de crypto"
+    },
+    "PSCA": {
+      "developpe": "prestataire de services sur crypto-actifs",
+      "cle": "prestataires? de services sur crypto"
+    },
+    "PSAN": {
+      "developpe": "prestataire de services sur actifs numériques",
+      "cle": "prestataires? de services sur actifs numeriques"
+    },
+    "ARPP": {
+      "developpe": "Autorité de régulation professionnelle de la publicité",
+      "cle": "regulation professionnelle de la publicite"
+    },
+    "ESMA": {
+      "developpe": "Autorité européenne des marchés financiers",
+      "cle": "autorite europeenne des marches financiers"
     }
   },
   "ignorer": [
