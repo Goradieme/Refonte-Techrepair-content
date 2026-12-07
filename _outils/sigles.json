@@ -396,6 +396,14 @@
     "ESMA": {
       "developpe": "Autorité européenne des marchés financiers",
       "cle": "autorite europeenne des marches financiers"
+    },
+    "EBA": {
+      "developpe": "Autorité bancaire européenne",
+      "cle": "autorite bancaire europeenne"
+    },
+    "EIOPA": {
+      "developpe": "Autorité européenne des assurances et des pensions professionnelles",
+      "cle": "autorite europeenne des assurances"
     }
   },
   "ignorer": [

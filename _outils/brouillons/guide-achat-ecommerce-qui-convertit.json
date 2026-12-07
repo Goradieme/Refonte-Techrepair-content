@@ -3,11 +3,11 @@
   "categorie": "ecommerce",
   "date": "2026-11-09",
   "titre": "Guide d'achat e-commerce : la structure qui fait passer à l'acte",
-  "titreSeo": "Guide d'achat e-commerce : exemple et plan type",
+  "titreSeo": "Guide d'achat e-commerce : vente guidée, exemple, plan",
   "h1": "Guide d'achat e-commerce : la structure qui fait passer à l'acte",
   "filAriane": "Guide d'achat e-commerce",
   "motCle": "guide d'achat e-commerce",
-  "metaDesc": "Guide d'achat e-commerce : quelles catégories en ont besoin, méthode en sept étapes, plan type en huit blocs avec exemple réécrit et indicateurs de vente.",
+  "metaDesc": "Guide d'achat e-commerce et vente guidée : catégories à couvrir, méthode en sept étapes, plan type en huit blocs, exemple réécrit et indicateurs de vente.",
   "extrait": "Le guide d'achat reçoit l'acheteur qui hésite entre trois modèles. Barème pour choisir les catégories, méthode en sept étapes, plan type en huit blocs, exemple réécrit et indicateurs qui prouvent qu'il fait vendre.",
   "image": "articles/guide-achat-ecommerce-qui-convertit-cover-v3-carte.jpg",
   "imageAlt": "Guide d'achat e-commerce : la structure qui fait passer à l'acte",
@@ -30,5 +30,6 @@
     "bouton": "Télécharger le livre blanc"
   },
   "service": "fiches-produits",
-  "remplacer": true
+  "remplacer": true,
+  "dateModification": "2026-12-07"
 }

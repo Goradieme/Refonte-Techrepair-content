@@ -3,11 +3,11 @@
   "categorie": "ecommerce",
   "date": "2026-11-07",
   "titre": "Fiche produit SEO : optimiser vos produits techniques sans recopier le fabricant",
-  "titreSeo": "Fiche produit SEO : optimiser un catalogue technique",
+  "titreSeo": "Fiche produit technique SEO : modèle et exemple réécrit",
   "h1": "Fiche produit SEO : optimiser vos produits techniques sans recopier le fabricant",
   "filAriane": "Fiche produit SEO et produits techniques",
   "motCle": "fiche produit SEO",
-  "metaDesc": "Fiche produit SEO pour produits techniques : diagnostic du texte fabricant, priorités, méthode en six étapes, gabarit en sept blocs et exemple réécrit.",
+  "metaDesc": "Fiche produit SEO pour produits techniques : modèle en sept blocs, exemple réécrit et six étapes pour remplacer le texte du fabricant et mieux se classer.",
   "extrait": "Le texte du fabricant ne vous pénalise pas, il vous efface. Diagnostic en quatre contrôles, priorisation du catalogue, gabarit de fiche en sept blocs, exemple avant / après et indicateurs à suivre.",
   "image": "articles/fiche-produit-seo-produits-techniques-cover-v2-carte.jpg",
   "imageAlt": "Fiche produit SEO : optimiser vos produits techniques sans recopier le fabricant",
@@ -31,5 +31,6 @@
     "bouton": "Télécharger le livre blanc"
   },
   "service": "fiches-produits",
-  "remplacer": true
+  "remplacer": true,
+  "dateModification": "2026-12-07"
 }

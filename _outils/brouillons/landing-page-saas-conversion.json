@@ -3,11 +3,11 @@
   "categorie": "saas",
   "date": "2026-11-05",
   "titre": "Landing page SaaS : la structure qui transforme les visites en démos",
-  "titreSeo": "Landing page SaaS : structure, exemple et taux de conversion",
+  "titreSeo": "Landing page SaaS : taux de conversion, structure, exemple",
   "h1": "Landing page SaaS : la structure qui transforme les visites en démos",
   "filAriane": "Landing page SaaS",
   "motCle": "landing page saas",
-  "metaDesc": "Landing page SaaS : diagnostic en 45 minutes, structure en neuf blocs, choix entre essai et démo, gabarit, exemple avant / après et taux de conversion à viser.",
+  "metaDesc": "Taux de conversion d'une landing page SaaS : 3,8 % en médiane (Unbounce). Diagnostic en 45 minutes, structure en neuf blocs, gabarit et exemple avant / après.",
   "extrait": "Moins de quatre visiteurs sur cent convertissent sur une page SaaS médiane. Diagnostiquez la vôtre en 45 minutes, reconstruisez-la en neuf blocs et mesurez-la en démos qualifiées.",
   "image": "articles/landing-page-saas-conversion-cover-v2-carte.jpg",
   "imageAlt": "Landing page SaaS : la structure qui transforme les visites en démos",
@@ -31,5 +31,6 @@
     "bouton": "Télécharger le livre blanc"
   },
   "service": "articles-seo",
-  "remplacer": true
+  "remplacer": true,
+  "dateModification": "2026-12-07"
 }
