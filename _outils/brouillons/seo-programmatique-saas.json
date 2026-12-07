@@ -1,0 +1,40 @@
+{
+  "slug": "seo-programmatique-saas",
+  "categorie": "saas",
+  "date": "2026-12-07",
+  "titre": "SEO programmatique SaaS : des centaines de pages utiles sans tomber dans le spam",
+  "titreSeo": "SEO programmatique SaaS : méthode et garde-fous (2026)",
+  "h1": "SEO programmatique SaaS : des centaines de pages utiles sans tomber dans le spam",
+  "filAriane": "SEO programmatique SaaS",
+  "motCle": "SEO programmatique SaaS",
+  "metaDesc": "SEO programmatique SaaS : quelles pages générer, la méthode en six étapes, une grille de validation et les règles anti-spam de Google à respecter.",
+  "extrait": "Intégrations, cas d'usage, modèles : comment un éditeur SaaS B2B génère des pages en série qui servent chacune un acheteur, sans tomber sous les règles de Google contre le contenu à grande échelle. Méthode en six étapes, exemple avant / après et grille de validation.",
+  "image": "articles/seo-programmatique-saas-cover.jpg",
+  "imageAlt": "SEO programmatique SaaS : des pages en série utiles, sans spam",
+  "sommaireCourt": {
+    "ch1": "1. Le problème",
+    "ch2": "2. Règles de Google",
+    "ch3": "3. Six familles de pages",
+    "ch4": "4. Trois questions",
+    "ch5": "5. Six étapes",
+    "ch6": "6. Avant / après et grille",
+    "ch7": "7. Cinq dérives",
+    "ch8": "8. Indicateurs",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide des agents IA en marketing B2B",
+    "texte": "Livre blanc gratuit : cas d'usage, coûts et mise en place des agents IA qui automatisent une partie de votre production de contenus.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "strategie-ia",
+  "pagesLiees": [
+    "/service-strategie-ia",
+    "/secteur-saas",
+    "/devis"
+  ],
+  "remplacer": true
+}

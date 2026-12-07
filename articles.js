@@ -657,4 +657,17 @@ const ARTICLES = [
     motCle:   "MiCA crypto",
     metaDesc: "MiCA crypto : depuis le 1er juillet 2026, seuls les PSCA autorisés communiquent en France. Règles, influenceurs, checklist et méthode en cinq étapes."
   },
+  {
+    titre:    "SEO programmatique SaaS : des centaines de pages utiles sans tomber dans le spam",
+    extrait:  "Intégrations, cas d'usage, modèles : comment un éditeur SaaS B2B génère des pages en série qui servent chacune un acheteur, sans tomber sous les règles de Google contre le contenu à grande échelle. Méthode en six étapes, exemple avant / après et grille de validation.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-07",
+    categorie:"saas",
+    lecture:  "12 min",
+    lien:     "articles/article-seo-programmatique-saas.html",
+    image:    "articles/seo-programmatique-saas-cover.jpg",
+    slug:     "seo-programmatique-saas",
+    motCle:   "SEO programmatique SaaS",
+    metaDesc: "SEO programmatique SaaS : quelles pages générer, la méthode en six étapes, une grille de validation et les règles anti-spam de Google à respecter."
+  },
 ];
