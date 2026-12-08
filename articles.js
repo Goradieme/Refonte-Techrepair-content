@@ -670,4 +670,17 @@ const ARTICLES = [
     motCle:   "SEO programmatique SaaS",
     metaDesc: "SEO programmatique SaaS : quelles pages générer, la méthode en six étapes, une grille de validation et les règles anti-spam de Google à respecter."
   },
+  {
+    titre:    "SEO cybersécurité : se faire trouver par les PME qui cherchent un prestataire",
+    extrait:  "Audit, test d'intrusion, SOC managé : comment un prestataire cybersécurité se fait trouver sur Google par les PME qui cherchent de l'aide. Les quatre familles de recherches, le plan en six étapes, un plan type de page d'offre et une accroche réécrite.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-08",
+    categorie:"cyber",
+    lecture:  "12 min",
+    lien:     "articles/article-seo-cybersecurite-prestataire.html",
+    image:    "articles/seo-cybersecurite-prestataire-cover.jpg",
+    slug:     "seo-cybersecurite-prestataire",
+    motCle:   "SEO cybersécurité",
+    metaDesc: "SEO cybersécurité : ce que tapent les PME qui cherchent un prestataire, une page par offre, le local sans pages clonées et un plan type de page d'audit."
+  },
 ];
