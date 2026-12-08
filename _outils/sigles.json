@@ -404,6 +404,18 @@
     "EIOPA": {
       "developpe": "Autorité européenne des assurances et des pensions professionnelles",
       "cle": "autorite europeenne des assurances"
+    },
+    "MDR": {
+      "developpe": "détection et réponse managées",
+      "cle": "detection et reponse managees"
+    },
+    "PASSI": {
+      "developpe": "qualification des prestataires d'audit délivrée par l'ANSSI",
+      "cle": "prestataires? d.audit"
+    },
+    "AFNOR": {
+      "developpe": "Association française de normalisation",
+      "cle": "association francaise de normalisation"
     }
   },
   "ignorer": [
@@ -516,6 +528,7 @@
     "CERT",
     "SRI",
     "SAP",
-    "ADP"
+    "ADP",
+    "ESET"
   ]
 }

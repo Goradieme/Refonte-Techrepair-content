@@ -1,0 +1,39 @@
+{
+  "slug": "seo-cybersecurite-prestataire",
+  "categorie": "cyber",
+  "date": "2026-12-08",
+  "titre": "SEO cybersécurité : se faire trouver par les PME qui cherchent un prestataire",
+  "titreSeo": "SEO cybersécurité : être trouvé par les PME (méthode 2026)",
+  "h1": "SEO cybersécurité : se faire trouver par les PME qui cherchent un prestataire",
+  "filAriane": "SEO cybersécurité",
+  "motCle": "SEO cybersécurité",
+  "metaDesc": "SEO cybersécurité : ce que tapent les PME qui cherchent un prestataire, une page par offre, le local sans pages clonées et un plan type de page d'audit.",
+  "extrait": "Audit, test d'intrusion, SOC managé : comment un prestataire cybersécurité se fait trouver sur Google par les PME qui cherchent de l'aide. Les quatre familles de recherches, le plan en six étapes, un plan type de page d'offre et une accroche réécrite.",
+  "image": "articles/seo-cybersecurite-prestataire-cover.jpg",
+  "imageAlt": "SEO cybersécurité : se faire trouver par les PME qui cherchent un prestataire",
+  "sommaireCourt": {
+    "ch1": "1. Le décalage",
+    "ch2": "2. Ce que tapent les PME",
+    "ch3": "3. Le test d'une heure",
+    "ch4": "4. Six étapes",
+    "ch5": "5. Plan type et accroche",
+    "ch6": "6. Cinq habitudes",
+    "ch7": "7. Indicateurs",
+    "ch8": "8. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide de la visibilité dans les IA",
+    "texte": "Livre blanc gratuit : comment une entreprise B2B mesure et améliore sa présence dans les réponses de ChatGPT, Perplexity et Gemini, en plus de Google.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "articles-seo",
+  "pagesLiees": [
+    "/service-articles-seo",
+    "/secteur-cybersecurite",
+    "/devis"
+  ],
+  "remplacer": true
+}
