@@ -665,7 +665,7 @@ const ARTICLES = [
     categorie:"saas",
     lecture:  "12 min",
     lien:     "articles/article-seo-programmatique-saas.html",
-    image:    "articles/seo-programmatique-saas-cover.jpg",
+    image:    "articles/seo-programmatique-saas-cover-v2.jpg",
     slug:     "seo-programmatique-saas",
     motCle:   "SEO programmatique SaaS",
     metaDesc: "SEO programmatique SaaS : quelles pages générer, la méthode en six étapes, une grille de validation et les règles anti-spam de Google à respecter."
