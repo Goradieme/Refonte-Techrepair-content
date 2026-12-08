@@ -678,7 +678,7 @@ const ARTICLES = [
     categorie:"cyber",
     lecture:  "12 min",
     lien:     "articles/article-seo-cybersecurite-prestataire.html",
-    image:    "articles/seo-cybersecurite-prestataire-cover.jpg",
+    image:    "articles/seo-cybersecurite-prestataire-cover-v2.jpg",
     slug:     "seo-cybersecurite-prestataire",
     motCle:   "SEO cybersécurité",
     metaDesc: "SEO cybersécurité : ce que tapent les PME qui cherchent un prestataire, une page par offre, le local sans pages clonées et un plan type de page d'audit."
