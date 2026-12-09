@@ -683,4 +683,17 @@ const ARTICLES = [
     motCle:   "SEO cybersécurité",
     metaDesc: "SEO cybersécurité : ce que tapent les PME qui cherchent un prestataire, une page par offre, le local sans pages clonées et un plan type de page d'audit."
   },
+  {
+    titre:    "Livre blanc fintech : du plan à la validation conformité, sans perdre le lecteur",
+    extrait:  "Comment une fintech B2B publie un livre blanc qui convainc un DAF et passe la validation conformité : lecteurs et preuves attendues, règles selon l'activité, sept étapes, plan type, grille de relecture en sept points et exemple avant / après.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-09",
+    categorie:"fintech",
+    lecture:  "12 min",
+    lien:     "articles/article-livre-blanc-fintech.html",
+    image:    "articles/livre-blanc-fintech-cover.jpg",
+    slug:     "livre-blanc-fintech",
+    motCle:   "livre blanc fintech",
+    metaDesc: "Livre blanc fintech : ce que vérifient un DAF et une conformité bancaire, les règles AMF, MiCA et CNIL, un plan type en sept parties et une grille de relecture."
+  },
 ];
