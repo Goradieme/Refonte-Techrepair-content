@@ -1,0 +1,40 @@
+{
+  "slug": "livre-blanc-fintech",
+  "categorie": "fintech",
+  "date": "2026-12-09",
+  "titre": "Livre blanc fintech : du plan à la validation conformité, sans perdre le lecteur",
+  "titreSeo": "Livre blanc fintech : plan type et validation conformité",
+  "h1": "Livre blanc fintech : du plan à la validation conformité, sans perdre le lecteur",
+  "filAriane": "Livre blanc fintech",
+  "motCle": "livre blanc fintech",
+  "metaDesc": "Livre blanc fintech : ce que vérifient un DAF et une conformité bancaire, les règles AMF, MiCA et CNIL, un plan type en sept parties et une grille de relecture.",
+  "extrait": "Comment une fintech B2B publie un livre blanc qui convainc un DAF et passe la validation conformité : lecteurs et preuves attendues, règles selon l'activité, sept étapes, plan type, grille de relecture en sept points et exemple avant / après.",
+  "image": "articles/livre-blanc-fintech-cover.jpg",
+  "imageAlt": "Livre blanc fintech : du plan à la validation conformité",
+  "sommaireCourt": {
+    "ch1": "1. Le problème",
+    "ch2": "2. Les lecteurs",
+    "ch3": "3. Tester le sujet",
+    "ch4": "4. Les règles",
+    "ch5": "5. Sept étapes",
+    "ch6": "6. Plan type et grille",
+    "ch7": "7. Faux pas",
+    "ch8": "8. Mesurer",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide de la visibilité dans les IA",
+    "texte": "Livre blanc gratuit : comment une entreprise B2B mesure et améliore sa présence dans les réponses de ChatGPT, Perplexity et Gemini, en plus de Google.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "livres-blancs",
+  "pagesLiees": [
+    "/service-livres-blancs",
+    "/secteur-fintech",
+    "/devis"
+  ],
+  "remplacer": true
+}
