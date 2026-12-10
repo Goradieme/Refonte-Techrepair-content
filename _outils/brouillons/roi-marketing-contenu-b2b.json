@@ -1,0 +1,39 @@
+{
+  "slug": "roi-marketing-contenu-b2b",
+  "categorie": "seo",
+  "date": "2026-12-10",
+  "titre": "ROI du marketing de contenu B2B : le mesurer sans se raconter d'histoires",
+  "titreSeo": "ROI marketing de contenu B2B : formule et tableau de bord",
+  "h1": "ROI du marketing de contenu B2B : le mesurer sans se raconter d'histoires",
+  "filAriane": "ROI du marketing de contenu B2B",
+  "motCle": "ROI marketing de contenu B2B",
+  "metaDesc": "ROI du marketing de contenu B2B : formule du coût complet, trois niveaux de preuve dans le CRM, tableau de bord mensuel prêt à copier et délais réalistes.",
+  "extrait": "Comment calculer un ROI du contenu B2B qu'une direction financière accepte : formule sur la marge et le coût complet, trois niveaux de preuve, six étapes d'installation, tableau de bord mensuel, note avant / après et paliers d'observation.",
+  "image": "articles/roi-marketing-contenu-b2b-cover.jpg",
+  "imageAlt": "ROI du marketing de contenu B2B : formule, preuves et tableau de bord",
+  "sommaireCourt": {
+    "ch1": "1. Le problème",
+    "ch2": "2. Diagnostic",
+    "ch3": "3. La formule",
+    "ch4": "4. Six étapes",
+    "ch5": "5. Tableau de bord",
+    "ch6": "6. Erreurs",
+    "ch7": "7. Délais",
+    "ch8": "8. Seul ou épaulé",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Agents IA pour le marketing B2B",
+    "texte": "Livre blanc gratuit : choisir la bonne tâche à confier à un agent, chiffrer son coût réel et mesurer ce qu'il rapporte.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "articles-seo",
+  "pagesLiees": [
+    "/service-articles-seo",
+    "/secteur-saas",
+    "/devis"
+  ],
+  "remplacer": true
+}
