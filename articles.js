@@ -696,4 +696,17 @@ const ARTICLES = [
     motCle:   "livre blanc fintech",
     metaDesc: "Livre blanc fintech : ce que vérifient un DAF et une conformité bancaire, les règles AMF, MiCA et CNIL, un plan type en sept parties et une grille de relecture."
   },
+  {
+    titre:    "ROI du marketing de contenu B2B : le mesurer sans se raconter d'histoires",
+    extrait:  "Comment calculer un ROI du contenu B2B qu'une direction financière accepte : formule sur la marge et le coût complet, trois niveaux de preuve, six étapes d'installation, tableau de bord mensuel, note avant / après et paliers d'observation.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-10",
+    categorie:"seo",
+    lecture:  "12 min",
+    lien:     "articles/article-roi-marketing-contenu-b2b.html",
+    image:    "articles/roi-marketing-contenu-b2b-cover.jpg",
+    slug:     "roi-marketing-contenu-b2b",
+    motCle:   "ROI marketing de contenu B2B",
+    metaDesc: "ROI du marketing de contenu B2B : formule du coût complet, trois niveaux de preuve dans le CRM, tableau de bord mensuel prêt à copier et délais réalistes."
+  },
 ];
