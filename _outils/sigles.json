@@ -416,6 +416,10 @@
     "AFNOR": {
       "developpe": "Association française de normalisation",
       "cle": "association francaise de normalisation"
+    },
+    "VA": {
+      "developpe": "voltampères",
+      "cle": "voltamperes?"
     }
   },
   "ignorer": [

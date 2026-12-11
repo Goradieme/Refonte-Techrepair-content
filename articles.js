@@ -709,4 +709,17 @@ const ARTICLES = [
     motCle:   "ROI marketing de contenu B2B",
     metaDesc: "ROI du marketing de contenu B2B : formule du coût complet, trois niveaux de preuve dans le CRM, tableau de bord mensuel prêt à copier et délais réalistes."
   },
+  {
+    titre:    "Rédaction de fiches produits SEO : brief, budget et contrôle d'un catalogue",
+    extrait:  "Faire écrire des centaines de fiches produits sans perdre la qualité : tri du catalogue en trois lots, comparatif équipe, indépendant, agence ou IA, formule du coût complet, six étapes, brief type, grille de recette et exemple réécrit.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-11",
+    categorie:"ecommerce",
+    lecture:  "12 min",
+    lien:     "articles/article-redaction-fiches-produits-seo.html",
+    image:    "articles/redaction-fiches-produits-seo-cover.jpg",
+    slug:     "redaction-fiches-produits-seo",
+    motCle:   "rédaction de fiches produits SEO",
+    metaDesc: "Rédaction de fiches produits SEO : trier le catalogue en trois lots, choisir qui écrit, calculer le coût réel par fiche, brief type et grille de recette."
+  },
 ];

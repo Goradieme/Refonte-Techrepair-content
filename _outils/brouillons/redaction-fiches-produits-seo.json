@@ -1,0 +1,40 @@
+{
+  "slug": "redaction-fiches-produits-seo",
+  "categorie": "ecommerce",
+  "date": "2026-12-11",
+  "titre": "Rédaction de fiches produits SEO : brief, budget et contrôle d'un catalogue",
+  "titreSeo": "Rédaction de fiches produits SEO : brief, coût, contrôle",
+  "h1": "Rédaction de fiches produits SEO : brief, budget et contrôle d'un catalogue",
+  "filAriane": "Rédaction de fiches produits SEO",
+  "motCle": "rédaction de fiches produits SEO",
+  "metaDesc": "Rédaction de fiches produits SEO : trier le catalogue en trois lots, choisir qui écrit, calculer le coût réel par fiche, brief type et grille de recette.",
+  "extrait": "Faire écrire des centaines de fiches produits sans perdre la qualité : tri du catalogue en trois lots, comparatif équipe, indépendant, agence ou IA, formule du coût complet, six étapes, brief type, grille de recette et exemple réécrit.",
+  "image": "articles/redaction-fiches-produits-seo-cover.jpg",
+  "imageAlt": "Rédaction de fiches produits SEO : brief, budget et contrôle qualité d'un catalogue",
+  "sommaireCourt": {
+    "ch1": "1. Le coût",
+    "ch2": "2. Les lots",
+    "ch3": "3. Qui écrit",
+    "ch4": "4. Le budget",
+    "ch5": "5. Six étapes",
+    "ch6": "6. Brief et grille",
+    "ch7": "7. Erreurs",
+    "ch8": "8. Mesure",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : vérifier si ChatGPT, Perplexity et Gemini reprennent vos fiches produits quand un acheteur compare des références.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "fiches-produits",
+  "pagesLiees": [
+    "/service-fiches-produits",
+    "/secteur-ecommerce",
+    "/devis"
+  ],
+  "remplacer": true
+}
