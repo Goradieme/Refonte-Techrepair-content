@@ -691,7 +691,7 @@ const ARTICLES = [
     categorie:"fintech",
     lecture:  "12 min",
     lien:     "articles/article-livre-blanc-fintech.html",
-    image:    "articles/livre-blanc-fintech-cover.jpg",
+    image:    "articles/livre-blanc-fintech-cover-v2.jpg",
     slug:     "livre-blanc-fintech",
     motCle:   "livre blanc fintech",
     metaDesc: "Livre blanc fintech : ce que vérifient un DAF et une conformité bancaire, les règles AMF, MiCA et CNIL, un plan type en sept parties et une grille de relecture."
