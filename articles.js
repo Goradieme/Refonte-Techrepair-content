@@ -722,4 +722,17 @@ const ARTICLES = [
     motCle:   "rédaction de fiches produits SEO",
     metaDesc: "Rédaction de fiches produits SEO : trier le catalogue en trois lots, choisir qui écrit, calculer le coût réel par fiche, brief type et grille de recette."
   },
+  {
+    titre:    "Mise à jour des contenus RH : réviser un site d'éditeur de paie pour 2027",
+    extrait:  "Smic relevé au 1er décembre, plafond de la sécurité sociale à 4 075 € en janvier : repérer les pages périmées, décider page par page, corriger en six étapes avec un registre des valeurs, une checklist et un paragraphe corrigé.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-12",
+    categorie:"rh",
+    lecture:  "12 min",
+    lien:     "articles/article-mise-a-jour-contenus-rh-2027.html",
+    image:    "articles/mise-a-jour-contenus-rh-2027-cover.jpg",
+    slug:     "mise-a-jour-contenus-rh-2027",
+    motCle:   "mise à jour des contenus RH",
+    metaDesc: "Mise à jour des contenus RH : repérer les pages périmées par le Smic et le plafond 2027, trier, corriger, dater et mesurer, avec registre et checklist."
+  },
 ];
