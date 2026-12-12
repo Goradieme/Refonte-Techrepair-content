@@ -420,6 +420,10 @@
     "VA": {
       "developpe": "voltampères",
       "cle": "voltamperes?"
+    },
+    "PMSS": {
+      "developpe": "plafond mensuel de la sécurité sociale",
+      "cle": "plafond mensuel de la securite sociale"
     }
   },
   "ignorer": [

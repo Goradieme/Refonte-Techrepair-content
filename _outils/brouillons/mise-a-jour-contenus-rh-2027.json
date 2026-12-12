@@ -1,0 +1,40 @@
+{
+  "slug": "mise-a-jour-contenus-rh-2027",
+  "categorie": "rh",
+  "date": "2026-12-12",
+  "titre": "Mise à jour des contenus RH : réviser un site d'éditeur de paie pour 2027",
+  "titreSeo": "Mise à jour des contenus RH : la méthode pour 2027",
+  "h1": "Mise à jour des contenus RH : réviser un site d'éditeur de paie pour 2027",
+  "filAriane": "Mise à jour des contenus RH",
+  "motCle": "mise à jour des contenus RH",
+  "metaDesc": "Mise à jour des contenus RH : repérer les pages périmées par le Smic et le plafond 2027, trier, corriger, dater et mesurer, avec registre et checklist.",
+  "extrait": "Smic relevé au 1er décembre, plafond de la sécurité sociale à 4 075 € en janvier : repérer les pages périmées, décider page par page, corriger en six étapes avec un registre des valeurs, une checklist et un paragraphe corrigé.",
+  "image": "articles/mise-a-jour-contenus-rh-2027-cover.jpg",
+  "imageAlt": "Mise à jour des contenus RH : réviser le site d'un éditeur de paie pour 2027",
+  "sommaireCourt": {
+    "ch1": "1. Barème faux",
+    "ch2": "2. Pourquoi actualiser",
+    "ch3": "3. Repérer",
+    "ch4": "4. Décider",
+    "ch5": "5. Six étapes",
+    "ch6": "6. Registre et checklist",
+    "ch7": "7. La date",
+    "ch8": "8. Mesure",
+    "ch9": "9. Qui s'en charge",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : vérifier si ChatGPT, Perplexity et Gemini citent vos guides de paie quand un DRH compare les logiciels.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "articles-seo",
+  "pagesLiees": [
+    "/service-articles-seo",
+    "/secteur-rh-tech",
+    "/devis"
+  ],
+  "remplacer": true
+}
