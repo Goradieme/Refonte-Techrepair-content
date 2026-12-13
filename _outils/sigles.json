@@ -424,6 +424,18 @@
     "PMSS": {
       "developpe": "plafond mensuel de la sécurité sociale",
       "cle": "plafond mensuel de la securite sociale"
+    },
+    "EAA": {
+      "developpe": "European Accessibility Act, l'acte européen sur l'accessibilité",
+      "cle": "european accessibility act|acte europeen sur l.accessibilite"
+    },
+    "RGAA": {
+      "developpe": "référentiel général d'amélioration de l'accessibilité",
+      "cle": "referentiel general d.amelioration de l.accessibilite"
+    },
+    "WCAG": {
+      "developpe": "Web Content Accessibility Guidelines, les règles internationales d'accessibilité des contenus web",
+      "cle": "web content accessibility guidelines"
     }
   },
   "ignorer": [
@@ -537,6 +549,8 @@
     "SRI",
     "SAP",
     "ADP",
-    "ESET"
+    "ESET",
+    "WAVE",
+    "NVDA"
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "slug": "accessibilite-e-commerce-fiches-produits",
+  "categorie": "ecommerce",
+  "date": "2026-12-13",
+  "titre": "Accessibilité e-commerce : rendre vos fiches produits conformes à l'European Accessibility Act",
+  "titreSeo": "Accessibilité e-commerce : vos fiches produits face à l'EAA",
+  "h1": "Accessibilité e-commerce : rendre vos fiches produits conformes à l'European Accessibility Act",
+  "filAriane": "Accessibilité e-commerce",
+  "motCle": "accessibilité e-commerce",
+  "metaDesc": "Accessibilité e-commerce : ce que l'EAA impose aux fiches produits depuis juin 2025, un test de 45 minutes, une correction en quatre vagues et une grille.",
+  "extrait": "Depuis le 28 juin 2025, les sites marchands doivent être utilisables par tous et décrire l'accessibilité des produits vendus. Périmètre, sanctions, test sur dix fiches, correction du catalogue en quatre vagues, grille de dix points et fiche réécrite.",
+  "image": "articles/accessibilite-e-commerce-fiches-produits-cover.jpg",
+  "imageAlt": "Accessibilité e-commerce : rendre les fiches produits conformes à l'European Accessibility Act",
+  "sommaireCourt": {
+    "ch1": "1. La loi",
+    "ch2": "2. Les contrôles",
+    "ch3": "3. Le test",
+    "ch4": "4. Sept éléments",
+    "ch5": "5. Quatre vagues",
+    "ch6": "6. Grille et exemple",
+    "ch7": "7. Fausses bonnes idées",
+    "ch8": "8. Preuves",
+    "ch9": "9. Qui fait quoi",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : vérifier si ChatGPT, Perplexity et Gemini reprennent vos fiches produits quand un acheteur compare des références.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "fiches-produits",
+  "pagesLiees": [
+    "/service-fiches-produits",
+    "/secteur-ecommerce",
+    "/devis"
+  ],
+  "remplacer": true
+}
