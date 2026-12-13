@@ -735,4 +735,17 @@ const ARTICLES = [
     motCle:   "mise à jour des contenus RH",
     metaDesc: "Mise à jour des contenus RH : repérer les pages périmées par le Smic et le plafond 2027, trier, corriger, dater et mesurer, avec registre et checklist."
   },
+  {
+    titre:    "Accessibilité e-commerce : rendre vos fiches produits conformes à l'European Accessibility Act",
+    extrait:  "Depuis le 28 juin 2025, les sites marchands doivent être utilisables par tous et décrire l'accessibilité des produits vendus. Périmètre, sanctions, test sur dix fiches, correction du catalogue en quatre vagues, grille de dix points et fiche réécrite.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-13",
+    categorie:"ecommerce",
+    lecture:  "12 min",
+    lien:     "articles/article-accessibilite-e-commerce-fiches-produits.html",
+    image:    "articles/accessibilite-e-commerce-fiches-produits-cover.jpg",
+    slug:     "accessibilite-e-commerce-fiches-produits",
+    motCle:   "accessibilité e-commerce",
+    metaDesc: "Accessibilité e-commerce : ce que l'EAA impose aux fiches produits depuis juin 2025, un test de 45 minutes, une correction en quatre vagues et une grille."
+  },
 ];
