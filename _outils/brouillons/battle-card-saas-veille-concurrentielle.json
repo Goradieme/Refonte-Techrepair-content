@@ -1,0 +1,39 @@
+{
+  "slug": "battle-card-saas-veille-concurrentielle",
+  "categorie": "saas",
+  "date": "2026-12-14",
+  "titre": "Battle card SaaS : garder vos fiches concurrents à jour grâce à une veille automatisée",
+  "titreSeo": "Battle card SaaS : un modèle et une veille automatisée",
+  "h1": "Battle card SaaS : garder vos fiches concurrents à jour grâce à une veille automatisée",
+  "filAriane": "Battle card SaaS",
+  "motCle": "battle card SaaS",
+  "metaDesc": "Battle card SaaS : un audit d'une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre.",
+  "extrait": "Les commerciaux affrontent un concurrent dans 68 % des affaires, avec des fiches souvent périmées. Audit en une heure, modèle de battle card en huit blocs, veille automatisée en six étapes, limites légales de la comparaison et indicateurs de réussite.",
+  "image": "articles/battle-card-saas-veille-concurrentielle-cover.jpg",
+  "imageAlt": "Battle card SaaS : fiches concurrents tenues à jour par une veille concurrentielle automatisée",
+  "sommaireCourt": {
+    "ch1": "1. Le coût",
+    "ch2": "2. L'audit",
+    "ch3": "3. Huit blocs",
+    "ch4": "4. Six étapes",
+    "ch5": "5. Le modèle",
+    "ch6": "6. La loi",
+    "ch7": "7. Indicateurs",
+    "ch8": "8. Seul ou délégué",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B des agents IA marketing",
+    "texte": "Livre blanc gratuit : les tâches marketing qu'un agent IA peut prendre en charge, dont la veille concurrentielle, et comment les cadrer.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "agents-ia",
+  "pagesLiees": [
+    "/agents-ia",
+    "/secteur-saas",
+    "/devis"
+  ],
+  "remplacer": true
+}

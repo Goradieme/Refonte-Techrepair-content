@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Battle card SaaS : un modèle et une veille automatisée</title>
+<meta name="description" content="Battle card SaaS : un audit d&#x27;une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre."/>
+<meta name="author" content="Gora Dieme"/>
+<link rel="canonical" href="https://www.techrepaircontent.com/articles/article-battle-card-saas-veille-concurrentielle.html"/>
+<meta property="og:title" content="Battle card SaaS : garder vos fiches concurrents à jour grâce à une veille automatisée"/>
+<meta property="og:description" content="Battle card SaaS : un audit d&#x27;une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.techrepaircontent.com/articles/article-battle-card-saas-veille-concurrentielle.html"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:site_name" content="TechRepair Content"/>
+<meta property="og:image" content="https://www.techrepaircontent.com/articles/battle-card-saas-veille-concurrentielle-cover.jpg"/>
+<meta property="article:published_time" content="2026-12-14"/>
+<meta name="twitter:card" content="summary_large_image"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#1A56DB;--blue-dark:#1342b0;--blue-light:#EFF6FF;
+  --navy:#0F1B3D;--text:#1e293b;--muted:#64748b;
+  --border:#e2e8f0;--green:#10b981;--orange:#f97316;--purple:#7c3aed;
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--text);background:#fff;font-size:15px;line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:200;background:#fff;border-bottom:1px solid var(--border);padding:0 32px;display:flex;align-items:center;gap:20px;height:62px;}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-box{width:36px;height:36px;background:var(--blue);border-radius:7px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;letter-spacing:-.5px}
+.logo-text{font-size:13px;font-weight:700;line-height:1.2;color:var(--navy)}
+.logo-text span{display:block;color:var(--muted);font-weight:500;font-size:11px}
+.nav-links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.nav-links a{font-size:13.5px;font-weight:500;color:var(--muted);transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--blue)}
+.nav-links a.active{border-bottom:2px solid var(--blue);padding-bottom:1px}
+.btn-nav{background:var(--blue);color:#fff;border:none;border-radius:8px;padding:9px 18px;font-weight:700;font-size:13.5px;cursor:pointer;white-space:nowrap;font-family:inherit}
+@media(max-width:600px){nav{padding:0 16px}.nav-links a:not(:last-child){display:none}}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:62px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);padding:16px 24px;flex-direction:column;gap:4px;z-index:199;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:15px;font-weight:600;color:var(--muted);padding:10px 0;border-bottom:1px solid var(--border);transition:color .2s}
+.mobile-menu a:last-of-type{border-bottom:none}
+.mobile-menu a:hover,.mobile-menu a.active{color:var(--blue)}
+.mobile-menu .btn-nav-mobile{margin-top:10px;background:var(--blue);color:#fff;border:none;border-radius:8px;padding:12px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;width:100%}
+@media(max-width:768px){.hamburger{display:flex}.nav-links{display:none}}
+
+.breadcrumb{max-width:1100px;margin:0 auto;padding:18px 32px 0;font-size:12.5px;color:var(--muted)}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--blue)}
+
+.article-hero{max-width:1100px;margin:0 auto;padding:24px 32px 0}
+.ah-badge{display:inline-flex;align-items:center;gap:5px;background:#F5F3FF;color:var(--purple);font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;margin-bottom:16px}
+.article-hero h1{font-size:34px;font-weight:800;line-height:1.2;color:var(--navy);max-width:820px;margin-bottom:16px}
+.ah-meta{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted);margin-bottom:24px;flex-wrap:wrap}
+.ah-dot{width:4px;height:4px;border-radius:50%;background:var(--border)}
+.ah-cover{width:100%;border-radius:20px;overflow:hidden;margin-bottom:8px;border:1px solid var(--border)}
+.ah-cover img{width:100%;height:auto;display:block}
+
+.layout{max-width:1100px;margin:0 auto;padding:40px 32px 56px;display:grid;grid-template-columns:1fr 300px;gap:44px;align-items:start}
+.content h2{font-size:24px;font-weight:800;color:var(--navy);margin:40px 0 14px;line-height:1.3}
+.content h3{font-size:18px;font-weight:800;color:var(--navy);margin:28px 0 10px;line-height:1.3}
+.content p{margin-bottom:14px;color:var(--text);font-size:15px;line-height:1.75}
+.content ul,.content ol{margin:0 0 16px 20px;color:var(--text)}
+.content li{margin-bottom:7px;line-height:1.7}
+.content strong{color:var(--navy)}
+.content em{color:var(--muted)}
+.content hr{border:none;border-top:1px solid var(--border);margin:36px 0}
+.intro-lead{font-size:16.5px;color:var(--muted);line-height:1.8;margin-bottom:20px}
+.toc-box{background:var(--blue-light);border:1px solid #c3d6f8;border-radius:16px;padding:22px 24px;margin:24px 0 36px}
+.toc-box h3{margin:0 0 12px;font-size:14px;color:var(--navy)}
+.toc-box ol{margin:0 0 0 18px}
+.toc-box li{font-size:13.5px;margin-bottom:6px}
+.toc-box a{color:var(--blue-dark);font-weight:600}
+.toc-box a:hover{text-decoration:underline}
+.callout{background:#f8fafc;border-left:3px solid var(--blue);border-radius:8px;padding:16px 20px;margin:18px 0;font-size:14px}
+.callout strong{display:block;margin-bottom:4px;color:var(--navy)}
+.benefit{font-size:13.5px;color:var(--muted);font-style:italic;margin:-6px 0 16px}
+table{width:100%;border-collapse:collapse;margin:18px 0 22px;font-size:13.5px}
+th,td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8fafc;color:var(--navy);font-weight:700}
+.case-card{border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin-bottom:18px;background:#fafbfc}
+.case-card h3{margin-top:0}
+.faq-item{border-bottom:1px solid var(--border);padding:16px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item p.question{font-weight:800;color:var(--navy);margin-bottom:6px;font-size:15px}
+.conclusion-box{background:linear-gradient(135deg,var(--navy),#1e3a6e);border-radius:18px;padding:32px;margin-top:32px;color:#fff}
+.conclusion-box p{color:#cbd5e1}
+.conclusion-box strong{color:#fff}
+.conclusion-box .final-cta{display:inline-block;margin-top:14px;background:var(--blue);color:#fff;border-radius:8px;padding:12px 22px;font-weight:700;font-size:14px}
+
+.sidebar{display:flex;flex-direction:column;gap:20px;position:sticky;top:80px}
+.sidebar-card{background:#f8fafc;border:1px solid var(--border);border-radius:16px;padding:20px}
+.sidebar-card h3{font-size:12.5px;font-weight:800;color:var(--navy);margin-bottom:14px;text-transform:uppercase;letter-spacing:.4px}
+.mini-toc{display:flex;flex-direction:column;gap:9px}
+.mini-toc a{font-size:12.5px;color:var(--muted);line-height:1.5}
+.mini-toc a:hover{color:var(--blue)}
+.author-card{display:flex;gap:10px;align-items:center}
+.author-avatar{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.author-name{font-size:13px;font-weight:700;color:var(--navy)}
+.author-role{font-size:11.5px;color:var(--muted)}
+.guide-card{background:linear-gradient(135deg,#f0f5ff,#dce9ff);border-color:#c3d6f8}
+.guide-card p{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:14px}
+.guide-btn{display:block;text-align:center;background:var(--blue);color:#fff;border-radius:8px;padding:11px;font-size:13px;font-weight:700;transition:background .2s}
+.guide-btn:hover{background:var(--blue-dark)}
+
+.nl-band{background:var(--blue);padding:48px 32px}
+.nl-band-inner{max-width:700px;margin:0 auto;text-align:center}
+.nl-band h2{font-size:26px;font-weight:800;color:#fff;margin-bottom:10px}
+.nl-band p{color:rgba(255,255,255,.8);font-size:14px;margin-bottom:24px}
+.nl-band-form{display:flex;gap:10px;max-width:440px;margin:0 auto;flex-wrap:wrap}
+.nl-band-input{flex:1;border:none;border-radius:8px;padding:12px 16px;font-size:14px;font-family:inherit;outline:none;min-width:200px}
+.nl-band-btn{background:var(--navy);color:#fff;border:none;border-radius:8px;padding:12px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap}
+.nl-band-note{font-size:11.5px;color:rgba(255,255,255,.6);margin-top:10px}
+
+.cta-band{background:var(--navy);padding:60px 32px}
+.cta-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+.cta-band h2{font-size:28px;font-weight:800;color:#fff;margin-bottom:9px}
+.cta-band>div>p{color:#94a3b8;font-size:13.5px;margin-bottom:24px;max-width:380px}
+.cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-white{background:#fff;color:var(--navy);border-radius:8px;padding:11px 20px;font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:none;font-family:inherit}
+.btn-ghost-cta{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3);border-radius:8px;padding:11px 20px;font-weight:700;font-size:13.5px;cursor:pointer;font-family:inherit}
+.btn-ghost-cta:hover{border-color:#fff}
+.cta-checks{display:flex;flex-direction:column;gap:11px;flex-shrink:0}
+.cta-check{display:flex;align-items:center;gap:9px;color:#cbd5e1;font-size:13px}
+.cta-ci{color:var(--green);font-weight:700}
+
+footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding:44px 32px 26px}
+.footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:32px}
+.footer-brand p{color:#64748b;font-size:12px;margin-top:8px;max-width:185px;line-height:1.7}
+footer h4{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:13px}
+.flinks{list-style:none}
+.flinks li{margin-bottom:8px}
+.flinks a{color:#64748b;font-size:12px;transition:color .2s}
+.flinks a:hover{color:#fff}
+.fsocial{display:flex;gap:7px;margin-top:11px}
+.fsoc{width:29px;height:29px;border-radius:6px;background:rgba(255,255,255,.07);display:grid;place-items:center;font-size:11px;color:#94a3b8;transition:background .2s}
+.fsoc:hover{background:var(--blue);color:#fff}.ffollow{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:7px 13px 7px 7px;border-radius:8px;background:#0A66C2;color:#fff;font-size:13px;font-weight:600;text-decoration:none;transition:background .2s}.ffollow:hover{background:#004182;color:#fff}.ffollow-in{width:20px;height:20px;border-radius:4px;background:#fff;color:#0A66C2;display:grid;place-items:center;font-size:11px;font-weight:800}
+.footer-bottom{max-width:1100px;margin:24px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-between;color:#475569;font-size:11px;flex-wrap:wrap;gap:8px}
+
+@media(max-width:960px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:16px}.cta-inner{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.article-hero h1{font-size:26px}.sidebar{grid-template-columns:1fr}.nl-band-form{flex-direction:column}.footer-inner{grid-template-columns:1fr}}
+
+.btn-demo{position:relative;background:var(--blue);color:#fff;border:none;border-radius:8px;padding:9px 16px;font-weight:800;font-size:13.5px;white-space:nowrap;font-family:inherit;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn-demo:hover{background:var(--blue-dark);transform:translateY(-1px)}
+.btn-demo .star{color:#fff;font-size:14px;line-height:1;font-weight:800}
+.btn-demo-badge{position:absolute;top:-9px;right:-8px;background:#F59E0B;color:#fff;font-size:8.5px;font-weight:800;padding:2px 6px;border-radius:999px;letter-spacing:.3px;box-shadow:0 2px 6px rgba(245,158,11,.45);animation:demoPulse 2.2s ease-in-out infinite}
+@keyframes demoPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.nav-tools{position:relative;display:inline-block}
+.nav-tools .chevron{font-size:10px;margin-left:2px;transition:transform .15s}
+.nav-tools:hover .chevron{transform:rotate(180deg)}
+.nav-tools-menu{display:none;position:absolute;top:calc(100% + 8px);right:0;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 32px rgba(15,27,61,.15);min-width:220px;padding:6px;z-index:260}
+.nav-tools:hover .nav-tools-menu,.nav-tools:focus-within .nav-tools-menu{display:block}
+.nav-tools-menu a{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--navy);text-decoration:none;white-space:nowrap}
+.nav-tools-menu a:hover{background:var(--blue-light);color:var(--blue)}
+.nav-tools-menu a .ico{font-size:15px}
+.btn-demo-mobile{position:relative;margin-top:10px;background:var(--blue);color:#fff;border-radius:8px;padding:12px;font-weight:800;font-size:14px;font-family:inherit;width:100%;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;border-bottom:none!important}
+.btn-demo-mobile .star{color:#fff;font-size:15px;font-weight:800}
+.mobile-menu a.btn-demo-mobile{color:#fff}
+.btn-demo-mobile .btn-demo-badge{top:-9px;right:14px;animation:none}
+
+/* ══ Liens vers les sources citées ══ */
+a.src{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;transition:color .2s}
+a.src:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+/* ══ Mise en forme éditoriale (gabarit 2026) ══ */
+.ah-cover{max-width:960px;box-shadow:0 18px 50px rgba(15,27,61,.18);border:none}
+.key-points{border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:0 0 14px 14px;padding:20px 24px 8px;margin:6px 0 30px;background:#fff}
+.key-points h3{margin:0 0 12px!important;font-size:12px!important;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-dark)!important}
+.key-points .bloc-titre{margin:0 0 12px!important;font-size:12px!important;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-dark)!important;line-height:1.3}
+.toc-box .bloc-titre{margin:0 0 12px!important;font-size:14px!important;font-weight:800;color:var(--navy)!important;line-height:1.3}
+.key-points ul{margin-left:18px}
+.key-points li{margin-bottom:10px}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:20px 0 24px}
+.stat{border-left:3px solid var(--blue);padding:4px 0 4px 14px}
+.stat b{display:block;font-size:30px;font-weight:800;color:var(--navy);line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+.content table th{font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+.content table tr:nth-child(even) td{background:#fafbfd}
+.sources{font-size:13px;color:var(--muted);margin-left:20px}
+.sources li{margin-bottom:6px;line-height:1.6}
+.sources a{color:var(--blue-dark);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.content table{display:block;overflow-x:auto}.stat b{font-size:26px}}
+.content p a:not(.final-cta),.content li a,.content td a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.content p a:not(.final-cta):hover,.content li a:hover,.content td a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Battle card SaaS : garder vos fiches concurrents à jour grâce à une veille automatisée",
+      "description": "Battle card SaaS : un audit d'une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "author": {
+        "@type": "Person",
+        "name": "Gora Dieme",
+        "jobTitle": "Fondateur de TechRepair Content, expert SEO tech B2B",
+        "url": "https://www.techrepaircontent.com/apropos",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "TechRepair Content",
+          "url": "https://www.techrepaircontent.com/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechRepair Content",
+        "url": "https://www.techrepaircontent.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.techrepaircontent.com/articles/article-battle-card-saas-veille-concurrentielle.html"
+      },
+      "inLanguage": "fr-FR",
+      "keywords": "battle card SaaS",
+      "articleSection": "SaaS B2B",
+      "wordCount": 2494,
+      "image": "https://www.techrepaircontent.com/articles/battle-card-saas-veille-concurrentielle-cover.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce qu'une battle card commerciale, en français ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C'est une fiche concurrent destinée aux commerciaux. Elle résume en une ou deux pages le profil d'un concurrent, les situations où l'on gagne et où l'on perd face à lui, les objections attendues et les preuves à montrer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment faire sa veille concurrentielle quand on est une petite équipe ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Limitez-vous aux trois concurrents les plus fréquents, listez une dizaine de pages pour chacun et activez des alertes de modification gratuites. Réservez trente minutes chaque lundi pour vérifier les changements et mettre à jour les fiches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qui s'occupe de la veille concurrentielle dans un éditeur SaaS ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le plus souvent, le responsable du marketing produit, qui détient le positionnement et rédige les fiches. Les commerciaux apportent les informations de terrain et la direction commerciale valide les arguments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "À quelle fréquence mettre à jour une battle card ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les prix, les paliers et les fonctions se vérifient chaque semaine, car le prospect les contrôle facilement. Les objections se revoient chaque mois et le profil du concurrent chaque trimestre."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.techrepaircontent.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.techrepaircontent.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Battle card SaaS",
+          "item": "https://www.techrepaircontent.com/articles/article-battle-card-saas-veille-concurrentielle.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-box">TRD</div>
+    <div class="logo-text">TechRepair<span>Content</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="/">Accueil</a>
+    <a href="/services">Services</a>
+    <a href="/tarifs">Tarifs</a>
+    <a href="/secteurs">Secteurs</a>
+    <a href="/apropos">À propos</a>
+    <a href="/blog" class="active">Blog</a>
+    <div class="nav-tools">
+      <button class="btn-demo" type="button"><span class="star">★</span>Outils IA<span class="btn-demo-badge">Nouveau</span><span class="chevron">▾</span></button>
+      <div class="nav-tools-menu">
+        <a href="/agents-ia"><span class="ico">⚙️</span> Agents IA sur mesure</a>
+        <a href="/visibilite-ia"><span class="ico">💬</span> Visibilité dans les IA</a>
+        <a href="/calculateur-temps-perdu"><span class="ico">⏱️</span> Calculateur de temps perdu</a>
+        <a href="https://demo.techrepaircontent.com"><span class="ico">🤖</span> Démo avec Ted</a>
+        <a href="/audit-ia-gratuit"><span class="ico">🔍</span> Audit IA gratuit</a>
+      </div>
+    </div>
+    <button class="btn-nav" onclick="window.location='/devis'">Obtenir un devis</button>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/">Accueil</a>
+  <a href="/services">Services</a>
+  <a href="/tarifs">Tarifs</a>
+  <a href="/secteurs">Secteurs</a>
+  <a href="/apropos">À propos</a>
+  <a href="/blog" class="active">Blog</a>
+  <a href="https://demo.techrepaircontent.com" class="btn-demo-mobile"><span class="star">★</span>Démo avec Ted<span class="btn-demo-badge">Nouveau</span></a>
+  <a href="/audit-ia-gratuit" class="btn-demo-mobile"><span class="star">★</span>Audit IA gratuit</a>
+  <button class="btn-nav-mobile" onclick="window.location='/devis'">Obtenir un devis</button>
+</div>
+
+<div class="breadcrumb">
+  <a href="/">Accueil</a> / <a href="/blog">Blog</a> / <span style="color:var(--navy)">Battle card SaaS</span>
+</div>
+
+<div class="article-hero">
+  <span class="ah-badge" style="background:#EFF6FF;color:var(--blue-dark)">☁️ SaaS B2B</span>
+  <h1>Battle card SaaS : garder vos fiches concurrents à jour grâce à une veille automatisée</h1>
+  <div class="ah-meta">
+    <span>✍️ <a href="/apropos" rel="author" style="color:inherit;text-decoration:none">Gora Dieme</a></span>
+    <div class="ah-dot"></div>
+    <span>Publié le 14 décembre 2026</span>
+    <div class="ah-dot"></div>
+    <span>⏱ 12 min de lecture</span>
+  </div>
+  <div class="ah-cover"><img src="battle-card-saas-veille-concurrentielle-cover.jpg" alt="Battle card SaaS : fiches concurrents tenues à jour par une veille concurrentielle automatisée" width="1200" height="630" loading="eager"/></div>
+</div>
+
+<div class="layout">
+  <main class="content">
+
+<p class="intro-lead">Une <strong>battle card SaaS</strong> est une fiche courte, d'une ou deux pages, qui donne à un commercial tout ce qu'il doit savoir pour gagner une vente face à un concurrent précis&nbsp;: à qui il a affaire, où son offre est plus forte, quelles objections attendre et quelles preuves montrer. L'expression anglaise signifie littéralement «&nbsp;carte de combat&nbsp;»&nbsp;; on parle aussi de fiche concurrent ou de fiche de bataille. Chez un éditeur SaaS (logiciel en ligne vendu par abonnement), elle se nourrit d'une veille concurrentielle, c'est-à-dire la surveillance organisée des offres, des prix et des messages des autres acteurs du marché. Or ce marché bouge chaque semaine&nbsp;: une page de tarifs revue, une fonction livrée, un nouvel argumentaire sur un site concurrent suffisent à rendre une fiche fausse.</p>
+
+    <p>Le responsable du marketing produit le constate vite&nbsp;: la fiche rédigée au lancement dort dans un dossier partagé, les commerciaux improvisent, et personne ne vérifie chaque lundi ce que les concurrents ont changé. Le problème n'est pas d'écrire la fiche, mais de la garder juste. Il est possible d'auditer vos fiches en une heure, de les reconstruire sur un modèle en huit blocs, puis de les tenir à jour grâce à une veille concurrentielle automatique en six étapes, dans les limites légales de la comparaison et avec des indicateurs qui mesurent l'effet sur le chiffre d'affaires.</p>
+
+    <div class="key-points">
+      <p class="bloc-titre">Points clés</p>
+      <ul>
+        <li><strong>La concurrence est présente dans la plupart des ventes&nbsp;:</strong> les commerciaux affrontent un concurrent dans 68&nbsp;% des affaires (Crayon, 2025).</li>
+        <li><strong>Une fiche juste se mesure à sa fraîcheur&nbsp;:</strong> une donnée datée, une source et un responsable pour chaque bloc, revus chaque semaine pour les prix et les fonctions.</li>
+        <li><strong>L'automatisation porte sur la collecte, pas sur le jugement&nbsp;:</strong> un agent repère et résume les changements, un humain décide de ce qui entre dans la fiche.</li>
+        <li><strong>Ce que dit la fiche doit pouvoir être dit en public&nbsp;:</strong> une comparaison objective, vérifiable et sans dénigrement protège l'éditeur si le document circule.</li>
+      </ul>
+    </div>
+
+    <div class="toc-box">
+      <p class="bloc-titre">📋 Sommaire</p>
+      <ol>
+        <li><a href="#ch1">Pourquoi les fiches concurrents se périment en un trimestre</a></li>
+        <li><a href="#ch2">Vos battle cards servent-elles encore&nbsp;? L'audit d'une heure</a></li>
+        <li><a href="#ch3">Que doit contenir une battle card SaaS&nbsp;?</a></li>
+        <li><a href="#ch4">Comment automatiser la veille concurrentielle en six étapes</a></li>
+        <li><a href="#ch5">Le modèle à copier et une fiche réécrite</a></li>
+        <li><a href="#ch6">Ce que la loi permet d'écrire sur un concurrent</a></li>
+        <li><a href="#ch7">Quels indicateurs suivre après la mise en place&nbsp;?</a></li>
+        <li><a href="#ch8">Tenir la veille seul ou la déléguer à un agent</a></li>
+      </ol>
+    </div>
+
+    <h2 id="ch1">1. Pourquoi les fiches concurrents se périment en un trimestre</h2>
+
+    <p>Une fiche concurrent se périme parce que le marché change plus vite que l'équipe ne la relit. Prix, paliers d'abonnement et intégrations évoluent à chaque version, et chaque écart entre la fiche et la réalité se paie en crédibilité face au client.</p>
+
+    <p>Les études des éditeurs spécialisés donnent l'ordre de grandeur. Le rapport 2025 de Crayon sur la veille concurrentielle indique que les commerciaux affrontent un concurrent dans 68&nbsp;% des affaires, et que les équipes interrogées notent en moyenne leur aptitude à vendre face à la concurrence à 3,8 sur 10. Pour les <a href="/secteur-saas">éditeurs de logiciels SaaS</a>, cela signifie qu'une fiche fausse n'est pas un incident isolé&nbsp;: elle pèse sur la majorité du carnet de commandes.</p>
+
+    <div class="stat-row">
+      <div class="stat"><b>68&nbsp;%</b><span>des affaires opposent les commerciaux à un concurrent (Crayon, rapport 2025 sur la veille concurrentielle)</span></div>
+      <div class="stat"><b>21&nbsp;%</b><span>des affaires perdues directement face à un concurrent, dont une sur trois jugée gagnable (Klue, enquête 2025 auprès de plus de 300 directeurs commerciaux)</span></div>
+      <div class="stat"><b>47&nbsp;%</b><span>des directeurs commerciaux disent que leurs vendeurs ne repèrent le concurrent qu'au stade de la négociation ou plus tard (Klue, 2025)</span></div>
+    </div>
+
+    <p>Côté acheteur, dans une enquête publiée par Gartner en juin 2025 auprès de 632 acheteurs B2B (vente entre entreprises), 61&nbsp;% déclarent préférer un achat mené sans vendeur et 69&nbsp;% relèvent des incohérences entre le site du fournisseur et ce que dit son vendeur. Une fiche périmée produit exactement ce décalage&nbsp;: le commercial répète un argument que le prospect a déjà vu démenti en ligne.</p>
+
+    <h2 id="ch2">2. Vos battle cards servent-elles encore&nbsp;? L'audit d'une heure</h2>
+
+    <p>En une heure, vous saurez si vos fiches aident ou desservent vos commerciaux. Le contrôle porte sur la fraîcheur des informations, la présence de phrases utilisables en rendez-vous et l'usage réel des fiches.</p>
+
+    <p>Prenez les trois concurrents que vous rencontrez le plus souvent, ouvrez leurs fiches et notez chaque point d'un oui ou d'un non&nbsp;:</p>
+
+    <ol class="etapes">
+      <li><strong>Les prix affichés correspondent-ils à la page de tarifs actuelle du concurrent&nbsp;?</strong> Comparez ligne à ligne, paliers et options compris.</li>
+      <li><strong>Chaque affirmation porte-t-elle une date et une source&nbsp;?</strong> Une phrase sans origine ne peut être ni vérifiée ni mise à jour.</li>
+      <li><strong>La fiche contient-elle des phrases prêtes à dire&nbsp;?</strong> Dans l'analyse de plus de 150 fiches publiée par Klue en 2023, seules 43&nbsp;% proposaient un argumentaire oral et 19&nbsp;% des preuves à l'appui.</li>
+      <li><strong>Le concurrent est-il renseigné dans le CRM (logiciel de gestion de la relation client)&nbsp;?</strong> Sans ce champ, impossible de savoir contre qui vous gagnez et perdez.</li>
+      <li><strong>Trois commerciaux savent-ils où trouver la fiche, sans chercher plus d'une minute&nbsp;?</strong></li>
+    </ol>
+
+    <p>Trois «&nbsp;non&nbsp;» ou plus signalent une fiche à reprendre en priorité. Un «&nbsp;non&nbsp;» à la première question justifie à lui seul une veille automatique&nbsp;: le prix est la donnée qui change le plus et que le prospect vérifie le plus vite.</p>
+
+    <h2 id="ch3">3. Que doit contenir une battle card SaaS&nbsp;?</h2>
+
+    <p>Une battle card SaaS utile tient en huit blocs. Chacun a sa durée de vie&nbsp;: elle indique ce qu'il faut surveiller chaque semaine et ce qu'il suffit de relire chaque trimestre.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Bloc</th><th>Contenu (source)</th><th>Revue</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Profil express</td><td>Cible et positionnement en une phrase (site, offres d'emploi)</td><td>Trimestrielle</td></tr>
+          <tr><td>Quand on gagne, quand on perd</td><td>Profils de clients et cas d'usage favorables ou non (analyse des affaires gagnées et perdues)</td><td>Trimestrielle</td></tr>
+          <tr><td>Prix et paliers</td><td>Tarifs publics, options payantes, engagement (page de tarifs du concurrent)</td><td>Hebdomadaire</td></tr>
+          <tr><td>Fonctions qui comptent</td><td>Trois à cinq écarts réellement décisifs (notes de version, documentation)</td><td>Hebdomadaire</td></tr>
+          <tr><td>Questions pièges</td><td>Questions qui révèlent nos forces, à poser au prospect (entretiens avec les meilleurs vendeurs)</td><td>Trimestrielle</td></tr>
+          <tr><td>Objections et réponses</td><td>Les quatre objections les plus fréquentes, avec réponse orale (enregistrements d'appels, CRM)</td><td>Mensuelle</td></tr>
+          <tr><td>Preuves</td><td>Étude de cas, chiffre client autorisé, avis publics (marketing, sites d'avis)</td><td>Mensuelle</td></tr>
+          <tr><td>Dernières nouvelles</td><td>Changements datés des trente derniers jours (veille automatique)</td><td>Hebdomadaire</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Les blocs «&nbsp;Prix&nbsp;» et «&nbsp;Fonctions&nbsp;» recoupent vos <a href="/articles/article-pages-comparatives-saas.html">pages comparatives</a>&nbsp;: les deux documents doivent dire la même chose, sinon le prospect trouvera la contradiction avant votre commercial. Un bloc «&nbsp;Preuves&nbsp;» vide signale qu'il manque un témoignage client publiable.</p>
+
+    <h2 id="ch4">4. Comment automatiser la veille concurrentielle en six étapes</h2>
+
+    <p>Une veille concurrentielle automatique confie à un outil la collecte et le premier tri des changements, et laisse à un humain la décision de modifier la fiche. Installée en deux à trois semaines, elle demande ensuite une demi-heure de validation hebdomadaire.</p>
+
+    <ol class="etapes">
+      <li><strong>Lister les sources par concurrent (une demi-journée).</strong> Page de tarifs, notes de version, blog, offres d'emploi, avis sur G2 ou Capterra, page LinkedIn de l'entreprise&nbsp;: dix à quinze adresses par concurrent suffisent.</li>
+      <li><strong>Choisir l'outil de collecte selon le volume.</strong> Pour deux ou trois concurrents, des alertes Google et un service gratuit de détection des modifications de pages suffisent. Au-delà, une plateforme spécialisée ou un <a href="/agents-ia">agent de veille concurrentielle</a> qui lit les pages, compare avec la version précédente et résume l'écart devient plus rentable.</li>
+      <li><strong>Écrire les règles de tri (une heure).</strong> Prix, palier ou fonction&nbsp;: «&nbsp;urgent&nbsp;»&nbsp;; article de blog ou offre d'emploi&nbsp;: «&nbsp;à lire&nbsp;»&nbsp;; mise en page&nbsp;: ignorée. Sans ces règles, l'outil noie l'équipe sous les alertes.</li>
+      <li><strong>Recevoir un rapport unique chaque lundi.</strong> Une page par concurrent&nbsp;: ce qui a changé, la date, le lien et le bloc de la fiche concerné. Les changements urgents partent le jour même dans la messagerie de l'équipe commerciale.</li>
+      <li><strong>Valider et modifier la fiche (trente minutes par semaine).</strong> Le responsable du marketing produit vérifie chaque changement sur la page d'origine et met à jour la fiche en notant la date. L'outil propose, il ne publie jamais seul.</li>
+      <li><strong>Boucler avec le terrain (quinze minutes par mois).</strong> Un court formulaire recueille ce que les commerciaux entendent en rendez-vous (nouvelle remise, objection inédite), absent de toute page web.</li>
+    </ol>
+
+    <p>Dans l'enquête 2025 de Crayon, 60&nbsp;% des répondants disent utiliser l'IA (intelligence artificielle) chaque jour, contre 48&nbsp;% un an plus tôt, d'abord pour résumer et analyser l'information. Le résumé reste un brouillon&nbsp;: un prix mal lu par l'outil et recopié tel quel dans la fiche coûte plus cher que l'absence de veille.</p>
+
+    <div class="callout">
+      <p><strong>Hors du champ de la collecte</strong></p>
+      <p>Pages derrière une connexion, documents réservés aux clients d'un concurrent, données personnelles des auteurs d'avis&nbsp;: la veille s'en tient aux informations publiques.</p>
+    </div>
+
+    <h2 id="ch5">5. Le modèle à copier et une fiche réécrite</h2>
+
+    <p>Le modèle suit l'ordre dans lequel le commercial consulte la fiche, du premier appel à la négociation.</p>
+
+    <ul class="checklist">
+      <li><strong>En-tête&nbsp;:</strong> nom du concurrent, date de dernière mise à jour, responsable de la fiche.</li>
+      <li><strong>Profil express&nbsp;:</strong> une phrase sur sa cible, une sur son positionnement, sa fourchette de prix publique.</li>
+      <li><strong>Quand on gagne&nbsp;:</strong> trois situations clients, chacune avec un exemple d'affaire gagnée (anonymisé).</li>
+      <li><strong>Quand on perd&nbsp;:</strong> deux situations où il vaut mieux qualifier vite et ne pas insister.</li>
+      <li><strong>Trois questions à poser&nbsp;:</strong> elles font découvrir au prospect un écart décisif.</li>
+      <li><strong>Quatre objections, quatre réponses orales&nbsp;:</strong> deux phrases maximum par réponse, testées par un vendeur.</li>
+      <li><strong>Preuves&nbsp;:</strong> lien vers une étude de cas, un avis public, une démonstration enregistrée.</li>
+      <li><strong>Dernières nouvelles&nbsp;:</strong> les changements datés du mois, issus de la veille.</li>
+    </ul>
+
+    <p>Cas imaginé pour l'illustration&nbsp;: un éditeur de logiciel de planification face à «&nbsp;Concurrent&nbsp;A&nbsp;».</p>
+
+    <div class="callout">
+      <p><strong>Avant</strong></p>
+      <p>«&nbsp;Concurrent&nbsp;A est moins complet et plus cher. Insister sur notre ergonomie.&nbsp;»</p>
+      <p><strong>Après</strong></p>
+      <p>«&nbsp;Mis à jour le 7 décembre. Concurrent&nbsp;A facture l'intégration à la paie en option payante depuis sa nouvelle grille de novembre (page de tarifs, consultée le 7 décembre). Question à poser&nbsp;: “Combien de vos équipes devront être reliées au logiciel de paie dès le démarrage&nbsp;?” Si la réponse dépasse deux, comparez le coût total sur douze mois, option comprise. Preuve&nbsp;: cas client documenté (entreprise de 200 salariés), lien interne.&nbsp;»</p>
+    </div>
+
+    <p>La version réécrite date l'information, cite sa source, donne une phrase à dire et une preuve. Pour ce dernier bloc, une <a href="/articles/article-etude-de-cas-cybersecurite.html">étude de cas structurée</a> vaut mieux qu'une citation isolée&nbsp;: elle raconte le problème, la décision et le résultat chiffré, que le commercial peut résumer en une minute.</p>
+
+    <h2 id="ch6">6. Ce que la loi permet d'écrire sur un concurrent</h2>
+
+    <p>Une fiche interne finit souvent par sortir de l'entreprise, transférée à un prospect ou reprise sur une diapositive. Mieux vaut l'écrire dès le départ comme si elle allait être publiée.</p>
+
+    <p>En France, la publicité comparative est encadrée par le Code de la consommation, à son article L.&nbsp;122-1. Comme le rappelle l'Institut national de la consommation, elle n'est licite que si elle n'est pas trompeuse, si elle porte sur des biens ou services répondant aux mêmes besoins, et si la comparaison, objective, porte sur des caractéristiques à la fois essentielles, pertinentes, vérifiables et représentatives, le prix pouvant en faire partie. Le dénigrement, c'est-à-dire le fait de jeter le discrédit sur les produits d'un concurrent, engage en outre la responsabilité civile de son auteur.</p>
+
+    <p>En pratique&nbsp;: comparez des offres équivalentes (palier contre palier), écrivez des faits datés plutôt que des jugements («&nbsp;option payante depuis novembre&nbsp;» plutôt que «&nbsp;plus cher&nbsp;»), conservez la capture de la page source et bannissez tout qualificatif sur l'entreprise concurrente. Une phrase que vous n'oseriez pas publier n'a rien à faire dans la fiche.</p>
+
+    <h2 id="ch7">7. Quels indicateurs suivre après la mise en place&nbsp;?</h2>
+
+    <p>Trois indicateurs suffisent&nbsp;: la fraîcheur des fiches, leur usage et le taux de réussite face à chaque concurrent. Le troisième intéresse la direction, mais il ne bouge que si les deux premiers sont au vert.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Indicateur</th><th>Calcul</th><th>Seuil réaliste et délai</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Fraîcheur</td><td>Part des fiches mises à jour dans les trente derniers jours</td><td>100&nbsp;% pour les trois premiers concurrents, dès le premier mois</td></tr>
+          <tr><td>Usage</td><td>Part des affaires concurrentielles où la fiche a été ouverte</td><td>Une affaire sur deux, au bout de deux mois</td></tr>
+          <tr><td>Taux de réussite par concurrent</td><td>Affaires gagnées divisées par affaires conclues, gagnées ou perdues, face à ce concurrent</td><td>Progression par rapport au trimestre précédent, jugée sur un à deux trimestres</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Le taux de réussite suppose un champ «&nbsp;concurrent&nbsp;» renseigné pour toutes les affaires du CRM&nbsp;: c'est la première chose à rendre obligatoire. Comme pour mesurer <a href="/articles/article-roi-marketing-contenu-b2b.html">la rentabilité de vos contenus</a>, comparez des périodes de même durée et des affaires de taille voisine, sans attribuer à la fiche une victoire due à une remise exceptionnelle.</p>
+
+    <h2 id="ch8">8. Tenir la veille seul ou la déléguer à un agent</h2>
+
+    <p>Le choix dépend du nombre de concurrents suivis et du temps disponible. Avec deux ou trois concurrents et un marché stable, des alertes gratuites et une revue hebdomadaire en interne suffisent. Au-delà de cinq, ou quand les prix changent plusieurs fois par trimestre, la collecte manuelle devient le goulot d'étranglement.</p>
+
+    <p>Deux questions aident à trancher&nbsp;: combien d'heures par semaine la veille prend-elle, et à qui&nbsp;? Combien de changements un prospect a-t-il découverts avant votre équipe le trimestre dernier&nbsp;? Une <a href="/calculateur-temps-perdu">estimation des heures perdues</a> en tâches répétitives donne une base chiffrée à la décision.</p>
+
+    <p>La matière collectée sert aussi l'acquisition. Les écarts relevés semaine après semaine alimentent vos pages comparatives et, consolidés, un <a href="/service-livres-blancs">livre blanc sur votre marché</a>&nbsp;: un document de référence qui gagne des liens entrants, alimente une série d'articles satellites, recueille l'adresse électronique de visiteurs qualifiés et fournit aux assistants conversationnels un texte de référence à citer. Le guide <a href="/livres-blancs/agents-ia-marketing-b2b.html">des agents IA pour le marketing B2B</a> détaille les autres tâches qu'un agent peut prendre en charge.</p>
+
+    <div class="conclusion-box">
+      <p><strong>En résumé&nbsp;:</strong> une battle card SaaS ne gagne des ventes que si elle dit vrai le jour du rendez-vous. Huit blocs datés, une collecte automatique triée par règles, trente minutes de validation chaque lundi et un champ «&nbsp;concurrent&nbsp;» rempli dans le CRM en font un outil de vente.</p>
+      <p>Pour confier la collecte et le rapport du lundi à un outil, voyez ce que fait un <a href="/agents-ia">agent de surveillance des concurrents</a>, ou décrivez vos trois principaux rivaux pour recevoir un <a href="/devis">diagnostic de vos fiches et un devis</a>.</p>
+      <a href="/devis" class="cta-btn">Faire auditer vos battle cards →</a>
+    </div>
+
+    <!-- lexique:debut -->
+    <div class="lexique" style="margin:40px 0 8px;padding:22px 26px 16px;background:#F4F7FC;border:1px solid #DCE5F3;border-radius:14px;font-size:15px;line-height:1.55;color:#33415C">
+      <p style="margin:0 0 12px;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#1A56DB">Sigles utilisés dans cet article</p>
+      <dl style="margin:0;overflow:hidden">
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">B2B</dt><dd style="margin:0 0 7px 96px">vente entre entreprises</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">CRM</dt><dd style="margin:0 0 7px 96px">logiciel de gestion de la relation client</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">IA</dt><dd style="margin:0 0 7px 96px">intelligence artificielle</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">SaaS</dt><dd style="margin:0 0 7px 96px">logiciel en ligne vendu par abonnement</dd>
+      </dl>
+    </div>
+    <!-- lexique:fin -->
+    <h2 id="faq">Questions fréquentes</h2>
+
+    <div class="faq-item">
+      <h3>Qu'est-ce qu'une battle card commerciale, en français&nbsp;?</h3>
+      <p>C'est une fiche concurrent destinée aux commerciaux. Elle résume en une ou deux pages le profil d'un concurrent, les situations où l'on gagne et où l'on perd face à lui, les objections attendues et les preuves à montrer.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Comment faire sa veille concurrentielle quand on est une petite équipe&nbsp;?</h3>
+      <p>Limitez-vous aux trois concurrents les plus fréquents, listez une dizaine de pages pour chacun et activez des alertes de modification gratuites. Réservez trente minutes chaque lundi pour vérifier les changements et mettre à jour les fiches.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Qui s'occupe de la veille concurrentielle dans un éditeur SaaS&nbsp;?</h3>
+      <p>Le plus souvent, le responsable du marketing produit, qui détient le positionnement et rédige les fiches. Les commerciaux apportent les informations de terrain et la direction commerciale valide les arguments.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>À quelle fréquence mettre à jour une battle card&nbsp;?</h3>
+      <p>Les prix, les paliers et les fonctions se vérifient chaque semaine, car le prospect les contrôle facilement. Les objections se revoient chaque mois et le profil du concurrent chaque trimestre.</p>
+    </div>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>Crayon, «&nbsp;2025 State of Competitive Intelligence&nbsp;», 2025, <a href="https://www.crayon.co/state-of-competitive-intelligence-2025" target="_blank" rel="nofollow noopener">crayon.co</a></li>
+      <li>Crayon, «&nbsp;From Experiment to Essential: How AI Is Transforming Competitive Intelligence&nbsp;», 11 juillet 2025, <a href="https://www.crayon.co/blog/from-experiment-to-essential-how-ai-is-transforming-competitive-intelligence" target="_blank" rel="nofollow noopener">crayon.co</a></li>
+      <li>Klue, «&nbsp;When the Pie Shrinks: How to Close Your Competitive Revenue Gap&nbsp;», 2025, <a href="https://klue.com/competitive-revenue-gap-report" target="_blank" rel="nofollow noopener">klue.com</a></li>
+      <li>Klue, «&nbsp;Sales battlecard mistakes, according to the data&nbsp;», 27 avril 2023, <a href="https://klue.com/blog/sales-battlecard-mistakes-according-to-the-data" target="_blank" rel="nofollow noopener">klue.com</a></li>
+      <li>Gartner, communiqué de presse (enquête Gartner Sales, 632 répondants interrogés d'août à septembre 2024), 25 juin 2025, <a href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience" target="_blank" rel="nofollow noopener">gartner.com</a></li>
+      <li>Institut national de la consommation, «&nbsp;Comment puis-je comprendre une publicité comparative par les prix&nbsp;?&nbsp;», 17 août 2018, <a href="https://www.inc-conso.fr/content/comment-puis-je-comprendre-une-publicite-comparative-par-les-prix" target="_blank" rel="nofollow noopener">inc-conso.fr</a></li>
+      <li>Kohen Avocats, «&nbsp;La publicité comparative à l'épreuve du droit des marques et de la concurrence déloyale&nbsp;», 4 juin 2026 (dénigrement au sens de l'article 1240 du Code civil), <a href="https://kohenavocats.fr/2026/06/04/publicite-comparative-droit-marques-concurrence-deloyale-chambre-commerciale-2023-2026/" target="_blank" rel="nofollow noopener">kohenavocats.fr</a></li>
+      <li>Ubersuggest, recherche de mots-clés («&nbsp;veille concurrentielle&nbsp;», «&nbsp;battle card&nbsp;») complétée par les suggestions de recherche Google (France), relevé du 14 décembre 2026, <a href="https://app.neilpatel.com/fr/ubersuggest/" target="_blank" rel="nofollow noopener">app.neilpatel.com</a></li>
+    </ol>
+
+  <!-- maillage:debut -->
+<section class="maillage" aria-label="Articles liés">
+<style>
+.maillage{margin:44px 0 8px;padding-top:28px;border-top:1px solid #e2e8f0;font-family:inherit}
+.maillage h2{font-size:20px!important;font-weight:800;color:#0F1B3D;margin:0 0 16px!important}
+.mi-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.mi-carte{display:flex;flex-direction:column;gap:8px;border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;background:#fff;text-decoration:none!important;transition:border-color .2s,box-shadow .2s,transform .2s}
+.mi-carte:hover{border-color:#1A56DB;box-shadow:0 8px 24px rgba(26,86,219,.10);transform:translateY(-2px)}
+.mi-cat{font-size:10.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#1342b0}
+.mi-titre{font-size:14.5px;font-weight:700;line-height:1.4;color:#0F1B3D}
+.mi-lire{margin-top:auto;font-size:12px;color:#64748b}
+</style>
+<h2>À lire aussi</h2>
+<div class="mi-grille"><a class="mi-carte" href="/articles/article-pages-comparatives-saas.html"><span class="mi-cat">SaaS B2B</span><span class="mi-titre">Pages comparatives SaaS : gagner les prospects qui vous comparent à vos concurrents</span><span class="mi-lire">Lire l'article · 12 min</span></a><a class="mi-carte" href="/articles/article-seo-programmatique-saas.html"><span class="mi-cat">SaaS B2B</span><span class="mi-titre">SEO programmatique SaaS : des centaines de pages utiles sans tomber dans le spam</span><span class="mi-lire">Lire l'article · 12 min</span></a><a class="mi-carte" href="/articles/article-audit-visibilite-ia-saas.html"><span class="mi-cat">SaaS B2B</span><span class="mi-titre">Audit visibilité IA : votre SaaS est-il recommandé par ChatGPT ?</span><span class="mi-lire">Lire l'article · 12 min</span></a></div>
+</section>
+<!-- maillage:fin -->
+</main>
+
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h3>Sommaire</h3>
+      <div class="mini-toc">
+        <a href="#ch1">1. Le coût</a>
+        <a href="#ch2">2. L'audit</a>
+        <a href="#ch3">3. Huit blocs</a>
+        <a href="#ch4">4. Six étapes</a>
+        <a href="#ch5">5. Le modèle</a>
+        <a href="#ch6">6. La loi</a>
+        <a href="#ch7">7. Indicateurs</a>
+        <a href="#ch8">8. Seul ou délégué</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+    <div class="sidebar-card">
+      <div class="author-card">
+        <div class="author-avatar">GD</div>
+        <div>
+          <div class="author-name"><a href="/apropos" rel="author" style="color:inherit;text-decoration:none">Gora Dieme</a></div>
+          <div class="author-role">Fondateur · SEO tech B2B</div>
+        </div>
+      </div>
+    </div>
+    <div class="sidebar-card guide-card">
+      <h3>Le guide B2B des agents IA marketing</h3>
+      <p>Livre blanc gratuit : les tâches marketing qu'un agent IA peut prendre en charge, dont la veille concurrentielle, et comment les cadrer.</p>
+      <a href="/livres-blancs/agents-ia-marketing-b2b.html" class="guide-btn">Télécharger le livre blanc</a>
+    </div>
+  </aside>
+</div>
+
+<div class="nl-band">
+  <div class="nl-band-inner">
+    <h2>📩 La newsletter SEO Tech B2B</h2>
+    <p>Chaque semaine, une stratégie actionnable et une opportunité SEO dans votre secteur.</p>
+    <div class="nl-band-form">
+      <input type="email" class="nl-band-input" id="nlBandEmail" placeholder="votre@email.com"/>
+      <button class="nl-band-btn" id="nlBandBtn" type="button">S'abonner →</button>
+    </div>
+    <p id="nlBandMsg" style="display:none;font-size:12px;color:#fff;margin-top:8px"></p>
+    <p class="nl-band-note">✓ Gratuit · ✓ Sans spam · ✓ Désabonnement en 1 clic</p>
+  </div>
+</div>
+
+<div class="cta-band">
+  <div class="cta-inner">
+    <div>
+      <h2>Du contenu qui performe, pas qui remplit des pages</h2>
+      <p>Vous voulez une stratégie de contenu sur mesure pour votre secteur tech B2B ? Parlons-en.</p>
+      <div class="cta-btns">
+        <button class="btn-white" onclick="window.location='/devis'">Obtenir un devis gratuit →</button>
+        <button class="btn-ghost-cta" onclick="window.location='/services'">Voir nos services →</button>
+      </div>
+    </div>
+    <div class="cta-checks">
+      <div class="cta-check"><span class="cta-ci">✓</span> Réponse sous 24h</div>
+      <div class="cta-check"><span class="cta-ci">✓</span> Audit SEO gratuit</div>
+      <div class="cta-check"><span class="cta-ci">✓</span> Sans engagement</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo"><div class="logo-box">TRD</div><div class="logo-text" style="color:#fff">TechRepair<span>Content</span></div></div>
+      <p>Rédaction SEO & technique pour entreprises SaaS, Tech et E-commerce.</p>
+    </div>
+    <div><h4>Navigation</h4><ul class="flinks"><li><a href="/">Accueil</a></li><li><a href="/apropos">À propos</a></li><li><a href="/services">Services</a></li><li><a href="/tarifs">Tarifs</a></li><li><a href="/secteurs">Secteurs</a></li><li><a href="/blog">Blog</a></li><li><a href="/livres-blancs/">Livres blancs</a></li></ul></div>
+    <div><h4>Ressources</h4><ul class="flinks"><li><a href="/agents-ia">Agents IA</a></li><li><a href="/visibilite-ia">Visibilité dans les IA</a></li><li><a href="/faq">FAQ</a></li><li><a href="/confidentialite">Confidentialité</a></li><li><a href="/mentions-legales">Mentions légales</a></li></ul></div>
+    <div>
+      <h4><a href="/devis" style="color:inherit;text-decoration:none" title="Nous contacter">Contact</a></h4>
+      <ul class="flinks"><li><a href="mailto:contact@techrepaircontent.com">contact@techrepaircontent.com</a></li><li><a href="/devis">Réponse sous 24h</a></li></ul>
+      <div class="fsocial"><a class="fsoc" href="https://www.linkedin.com/in/techrepair-content" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a class="fsoc" href="mailto:contact@techrepaircontent.com" aria-label="Email">✉</a></div><a class="ffollow" href="https://www.linkedin.com/company/techrepaircontent/" target="_blank" rel="noopener" aria-label="Suivre TechRepair Content sur LinkedIn"><span class="ffollow-in">in</span>Suivre sur LinkedIn</a>
+    </div>
+    <div><h4>Basé en France</h4><div style="font-size:22px">🇫🇷</div></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 TechRepair Content. Tous droits réservés.</span>
+    <span>Fait avec ❤️ en France</span>
+  </div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  });
+});
+
+const BREVO_FORM_ACTION = 'https://a41ce724.sibforms.com/serve/MUIFAEGqDW1rbNTL0uU5ym6Ux5qJ7TJpdETsCjqRumOCnr-gRU8IGKx8Ic-JLjScrVVWrJVx_YXawDF8ao6y5hYLPvy7h8UJCk3gg9gTHcTaNAWQzbjwLnHO6DPk_HzPb7XY28rHy9JtEMuP-euST6RZutJ_bWOfqZFEtI-UUs9G4HA-O5V8JPwb3jLz0jhwuISuUqZ3Iok5IEyYHg==';
+
+function subscribeToNewsletter(emailInput, msgEl, btnEl) {
+  const email = emailInput.value.trim();
+  const isValidEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  msgEl.style.display = 'block';
+  if (!isValidEmail) {
+    msgEl.style.color = '#dc2626';
+    msgEl.textContent = "Merci d'entrer une adresse email valide.";
+    return;
+  }
+  const formData = new FormData();
+  formData.append('EMAIL', email);
+  formData.append('email_address_check', '');
+  formData.append('locale', 'fr');
+  formData.append('html_type', 'simple');
+  fetch(BREVO_FORM_ACTION, { method: 'POST', mode: 'no-cors', body: formData }).catch(() => {});
+  msgEl.style.color = '#10b981';
+  msgEl.textContent = 'Merci ! Vérifiez votre boîte mail pour confirmer.';
+  btnEl.textContent = 'Inscription envoyée ✓';
+  btnEl.disabled = true;
+}
+
+const nlBandBtn = document.getElementById('nlBandBtn');
+nlBandBtn.addEventListener('click', () => {
+  subscribeToNewsletter(document.getElementById('nlBandEmail'), document.getElementById('nlBandMsg'), nlBandBtn);
+});
+</script>
+</body>
+</html>
