@@ -748,4 +748,17 @@ const ARTICLES = [
     motCle:   "accessibilité e-commerce",
     metaDesc: "Accessibilité e-commerce : ce que l'EAA impose aux fiches produits depuis juin 2025, un test de 45 minutes, une correction en quatre vagues et une grille."
   },
+  {
+    titre:    "Battle card SaaS : garder vos fiches concurrents à jour grâce à une veille automatisée",
+    extrait:  "Les commerciaux affrontent un concurrent dans 68 % des affaires, avec des fiches souvent périmées. Audit en une heure, modèle de battle card en huit blocs, veille automatisée en six étapes, limites légales de la comparaison et indicateurs de réussite.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-14",
+    categorie:"saas",
+    lecture:  "12 min",
+    lien:     "articles/article-battle-card-saas-veille-concurrentielle.html",
+    image:    "articles/battle-card-saas-veille-concurrentielle-cover.jpg",
+    slug:     "battle-card-saas-veille-concurrentielle",
+    motCle:   "battle card SaaS",
+    metaDesc: "Battle card SaaS : un audit d'une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre."
+  },
 ];
