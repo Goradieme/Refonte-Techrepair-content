@@ -216,7 +216,11 @@
   "workflows",
   "ymyl",
   "zapier",
-  "zero-click"
+  "zero-click",
+  "pseudonymisation",
+  "pseudonymisées",
+  "pseudonymisé",
+  "pseudonymiser"
  ],
  "regles_desactivees": [
   "FRENCH_WHITESPACE",

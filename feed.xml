@@ -5,8 +5,16 @@
     <link>https://www.techrepaircontent.com/blog</link>
     <description>Rédaction SEO et technique pour le SaaS, la tech et l'e-commerce.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:03:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:02:26 GMT</lastBuildDate>
     <atom:link href="https://www.techrepaircontent.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Livre blanc cybersécurité : publier un rapport de terrain que les RSSI citent</title>
+      <link>https://www.techrepaircontent.com/articles/article-livre-blanc-cybersecurite.html</link>
+      <guid isPermaLink="true">https://www.techrepaircontent.com/articles/article-livre-blanc-cybersecurite.html</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Les guides de bonnes pratiques ne sont plus lus. Repérer vos données de terrain, bâtir un rapport en sept étapes, l&#x27;anonymiser selon les critères de la CNIL, réécrire son résumé et mesurer ce qu&#x27;il apporte aux ventes et au référencement.</description>
+      <enclosure url="https://www.techrepaircontent.com/articles/livre-blanc-cybersecurite-cover.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Battle card SaaS : garder vos fiches concurrents à jour grâce à une veille automatisée</title>
       <link>https://www.techrepaircontent.com/articles/article-battle-card-saas-veille-concurrentielle.html</link>

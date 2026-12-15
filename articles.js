@@ -761,4 +761,17 @@ const ARTICLES = [
     motCle:   "battle card SaaS",
     metaDesc: "Battle card SaaS : un audit d'une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre."
   },
+  {
+    titre:    "Livre blanc cybersécurité : publier un rapport de terrain que les RSSI citent",
+    extrait:  "Les guides de bonnes pratiques ne sont plus lus. Repérer vos données de terrain, bâtir un rapport en sept étapes, l'anonymiser selon les critères de la CNIL, réécrire son résumé et mesurer ce qu'il apporte aux ventes et au référencement.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-15",
+    categorie:"cyber",
+    lecture:  "12 min",
+    lien:     "articles/article-livre-blanc-cybersecurite.html",
+    image:    "articles/livre-blanc-cybersecurite-cover.jpg",
+    slug:     "livre-blanc-cybersecurite",
+    motCle:   "livre blanc cybersécurité",
+    metaDesc: "Livre blanc cybersécurité : transformer vos données d'intervention en rapport de terrain en sept étapes, l'anonymiser, le mettre en ligne et mesurer ses effets."
+  },
 ];

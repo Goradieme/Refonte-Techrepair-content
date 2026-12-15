@@ -1,0 +1,40 @@
+{
+  "slug": "livre-blanc-cybersecurite",
+  "categorie": "cyber",
+  "date": "2026-12-15",
+  "titre": "Livre blanc cybersécurité : publier un rapport de terrain que les RSSI citent",
+  "titreSeo": "Livre blanc cybersécurité : un rapport que les RSSI citent",
+  "h1": "Livre blanc cybersécurité : publier un rapport de terrain que les RSSI citent",
+  "filAriane": "Livre blanc cybersécurité",
+  "motCle": "livre blanc cybersécurité",
+  "metaDesc": "Livre blanc cybersécurité : transformer vos données d'intervention en rapport de terrain en sept étapes, l'anonymiser, le mettre en ligne et mesurer ses effets.",
+  "extrait": "Les guides de bonnes pratiques ne sont plus lus. Repérer vos données de terrain, bâtir un rapport en sept étapes, l'anonymiser selon les critères de la CNIL, réécrire son résumé et mesurer ce qu'il apporte aux ventes et au référencement.",
+  "image": "articles/livre-blanc-cybersecurite-cover.jpg",
+  "imageAlt": "Livre blanc cybersécurité : un rapport de terrain fondé sur les données d'intervention d'un éditeur",
+  "sommaireCourt": {
+    "ch1": "1. Le constat",
+    "ch2": "2. Vos données",
+    "ch3": "3. Sept étapes",
+    "ch4": "4. Anonymiser",
+    "ch5": "5. Le sommaire",
+    "ch6": "6. En ligne",
+    "ch7": "7. Dérives",
+    "ch8": "8. Mesurer",
+    "ch9": "9. La plume",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Visibilité B2B dans les réponses des IA",
+    "texte": "Livre blanc gratuit : comment devenir la source que ChatGPT, Perplexity et Gemini citent sur votre marché.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "livres-blancs",
+  "pagesLiees": [
+    "/service-livres-blancs",
+    "/secteur-cybersecurite",
+    "/devis"
+  ],
+  "remplacer": true
+}
