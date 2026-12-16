@@ -436,6 +436,14 @@
     "WCAG": {
       "developpe": "Web Content Accessibility Guidelines, les règles internationales d'accessibilité des contenus web",
       "cle": "web content accessibility guidelines"
+    },
+    "DDA": {
+      "developpe": "directive sur la distribution d'assurances",
+      "cle": "directive sur la distribution d.assurances"
+    },
+    "ORIAS": {
+      "developpe": "registre unique des intermédiaires en assurance, banque et finance",
+      "cle": "registre unique des intermediaires"
     }
   },
   "ignorer": [

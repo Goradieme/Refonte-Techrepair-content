@@ -1,0 +1,40 @@
+{
+  "slug": "agence-seo-assurance",
+  "categorie": "fintech",
+  "date": "2026-12-16",
+  "titre": "Agence SEO assurance : choisir un prestataire qui écrit sous le regard de l'ACPR",
+  "titreSeo": "Agence SEO assurance : la grille pour bien choisir",
+  "h1": "Agence SEO assurance : choisir un prestataire qui écrit sous le regard de l'ACPR",
+  "filAriane": "Agence SEO assurance",
+  "motCle": "agence SEO assurance",
+  "metaDesc": "Agence SEO assurance : diagnostic, sélection en 5 étapes, grille sur 100 points et clauses de contrat pour un assureur en ligne ou un courtier digital.",
+  "extrait": "Assurtech, courtier en ligne ou assureur : comment choisir un prestataire SEO capable de battre les comparateurs avec des textes que la conformité valide. Diagnostic en six questions, sélection en cinq étapes, grille de notation sur 100 points et exemple réécrit.",
+  "image": "articles/agence-seo-assurance-cover.jpg",
+  "imageAlt": "Agence SEO assurance : choisir un prestataire pour un assureur en ligne",
+  "sommaireCourt": {
+    "ch1": "1. Le coût d'une erreur",
+    "ch2": "2. Diagnostic",
+    "ch3": "3. Cinq étapes",
+    "ch4": "4. Grille sur 100",
+    "ch5": "5. Avant / après",
+    "ch6": "6. Budget et clauses",
+    "ch7": "7. Cinq pièges",
+    "ch8": "8. Bilan à six mois",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : vérifier ce que ChatGPT, Perplexity et Gemini répondent quand un client compare des assurances en ligne.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "articles-seo",
+  "pagesLiees": [
+    "/service-articles-seo",
+    "/secteur-fintech",
+    "/devis"
+  ],
+  "remplacer": true
+}
