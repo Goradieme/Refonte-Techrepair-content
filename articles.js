@@ -774,4 +774,17 @@ const ARTICLES = [
     motCle:   "livre blanc cybersécurité",
     metaDesc: "Livre blanc cybersécurité : transformer vos données d'intervention en rapport de terrain en sept étapes, l'anonymiser, le mettre en ligne et mesurer ses effets."
   },
+  {
+    titre:    "Agence SEO assurance : choisir un prestataire qui écrit sous le regard de l'ACPR",
+    extrait:  "Assurtech, courtier en ligne ou assureur : comment choisir un prestataire SEO capable de battre les comparateurs avec des textes que la conformité valide. Diagnostic en six questions, sélection en cinq étapes, grille de notation sur 100 points et exemple réécrit.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-16",
+    categorie:"fintech",
+    lecture:  "12 min",
+    lien:     "articles/article-agence-seo-assurance.html",
+    image:    "articles/agence-seo-assurance-cover.jpg",
+    slug:     "agence-seo-assurance",
+    motCle:   "agence SEO assurance",
+    metaDesc: "Agence SEO assurance : diagnostic, sélection en 5 étapes, grille sur 100 points et clauses de contrat pour un assureur en ligne ou un courtier digital."
+  },
 ];
