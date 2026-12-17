@@ -787,4 +787,17 @@ const ARTICLES = [
     motCle:   "agence SEO assurance",
     metaDesc: "Agence SEO assurance : diagnostic, sélection en 5 étapes, grille sur 100 points et clauses de contrat pour un assureur en ligne ou un courtier digital."
   },
+  {
+    titre:    "Landing page livre blanc : une page de téléchargement qui se classe et convertit",
+    extrait:  "Votre page de téléchargement se résume à un formulaire ? Contrôle en trente minutes, plan type en neuf blocs, règle d'indexation du PDF, formulaire conforme aux règles de la CNIL et exemple réécrit pour qu'elle se classe dans Google et convertisse.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-17",
+    categorie:"seo",
+    lecture:  "12 min",
+    lien:     "articles/article-landing-page-livre-blanc.html",
+    image:    "articles/landing-page-livre-blanc-cover.jpg",
+    slug:     "landing-page-livre-blanc",
+    motCle:   "landing page livre blanc",
+    metaDesc: "Landing page livre blanc : contrôle en 30 minutes, plan type en 9 blocs, indexation du PDF, formulaire conforme et exemple avant / après pour le B2B."
+  },
 ];
