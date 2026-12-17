@@ -704,7 +704,7 @@ const ARTICLES = [
     categorie:"seo",
     lecture:  "12 min",
     lien:     "articles/article-roi-marketing-contenu-b2b.html",
-    image:    "articles/roi-marketing-contenu-b2b-cover.jpg",
+    image:    "articles/roi-marketing-contenu-b2b-cover-v2.jpg",
     slug:     "roi-marketing-contenu-b2b",
     motCle:   "ROI marketing de contenu B2B",
     metaDesc: "ROI du marketing de contenu B2B : formule du coût complet, trois niveaux de preuve dans le CRM, tableau de bord mensuel prêt à copier et délais réalistes."
@@ -717,7 +717,7 @@ const ARTICLES = [
     categorie:"ecommerce",
     lecture:  "12 min",
     lien:     "articles/article-redaction-fiches-produits-seo.html",
-    image:    "articles/redaction-fiches-produits-seo-cover.jpg",
+    image:    "articles/redaction-fiches-produits-seo-cover-v2.jpg",
     slug:     "redaction-fiches-produits-seo",
     motCle:   "rédaction de fiches produits SEO",
     metaDesc: "Rédaction de fiches produits SEO : trier le catalogue en trois lots, choisir qui écrit, calculer le coût réel par fiche, brief type et grille de recette."
@@ -730,7 +730,7 @@ const ARTICLES = [
     categorie:"rh",
     lecture:  "12 min",
     lien:     "articles/article-mise-a-jour-contenus-rh-2027.html",
-    image:    "articles/mise-a-jour-contenus-rh-2027-cover.jpg",
+    image:    "articles/mise-a-jour-contenus-rh-2027-cover-v2.jpg",
     slug:     "mise-a-jour-contenus-rh-2027",
     motCle:   "mise à jour des contenus RH",
     metaDesc: "Mise à jour des contenus RH : repérer les pages périmées par le Smic et le plafond 2027, trier, corriger, dater et mesurer, avec registre et checklist."
@@ -743,7 +743,7 @@ const ARTICLES = [
     categorie:"ecommerce",
     lecture:  "12 min",
     lien:     "articles/article-accessibilite-e-commerce-fiches-produits.html",
-    image:    "articles/accessibilite-e-commerce-fiches-produits-cover.jpg",
+    image:    "articles/accessibilite-e-commerce-fiches-produits-cover-v2.jpg",
     slug:     "accessibilite-e-commerce-fiches-produits",
     motCle:   "accessibilité e-commerce",
     metaDesc: "Accessibilité e-commerce : ce que l'EAA impose aux fiches produits depuis juin 2025, un test de 45 minutes, une correction en quatre vagues et une grille."
@@ -756,7 +756,7 @@ const ARTICLES = [
     categorie:"saas",
     lecture:  "12 min",
     lien:     "articles/article-battle-card-saas-veille-concurrentielle.html",
-    image:    "articles/battle-card-saas-veille-concurrentielle-cover.jpg",
+    image:    "articles/battle-card-saas-veille-concurrentielle-cover-v2.jpg",
     slug:     "battle-card-saas-veille-concurrentielle",
     motCle:   "battle card SaaS",
     metaDesc: "Battle card SaaS : un audit d'une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre."
@@ -769,7 +769,7 @@ const ARTICLES = [
     categorie:"cyber",
     lecture:  "12 min",
     lien:     "articles/article-livre-blanc-cybersecurite.html",
-    image:    "articles/livre-blanc-cybersecurite-cover.jpg",
+    image:    "articles/livre-blanc-cybersecurite-cover-v2.jpg",
     slug:     "livre-blanc-cybersecurite",
     motCle:   "livre blanc cybersécurité",
     metaDesc: "Livre blanc cybersécurité : transformer vos données d'intervention en rapport de terrain en sept étapes, l'anonymiser, le mettre en ligne et mesurer ses effets."
@@ -782,7 +782,7 @@ const ARTICLES = [
     categorie:"fintech",
     lecture:  "12 min",
     lien:     "articles/article-agence-seo-assurance.html",
-    image:    "articles/agence-seo-assurance-cover.jpg",
+    image:    "articles/agence-seo-assurance-cover-v2.jpg",
     slug:     "agence-seo-assurance",
     motCle:   "agence SEO assurance",
     metaDesc: "Agence SEO assurance : diagnostic, sélection en 5 étapes, grille sur 100 points et clauses de contrat pour un assureur en ligne ou un courtier digital."
