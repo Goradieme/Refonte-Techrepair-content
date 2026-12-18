@@ -1,0 +1,40 @@
+{
+  "slug": "passeport-batterie-fiches-produits",
+  "categorie": "ecommerce",
+  "date": "2026-12-18",
+  "titre": "Passeport batterie : préparer vos fiches produits de vélos et de trottinettes pour février 2027",
+  "titreSeo": "Passeport batterie 2027 : préparer vos fiches produits",
+  "h1": "Passeport batterie : préparer vos fiches produits de vélos et de trottinettes pour février 2027",
+  "filAriane": "Passeport batterie",
+  "motCle": "passeport batterie",
+  "metaDesc": "Passeport batterie : qui est concerné le 18 février 2027, que faire du stock, quelles données reprendre sur vos fiches produits. Modèles prêts à copier.",
+  "extrait": "Le 18 février 2027, les batteries de vélos et de trottinettes électriques devront avoir leur passeport numérique. Produits visés, rôle du revendeur, sort du stock, calendrier en neuf semaines, message type aux fournisseurs et bloc « Batterie » à copier.",
+  "image": "articles/passeport-batterie-fiches-produits-cover.jpg",
+  "imageAlt": "Passeport batterie : une batterie reliée à son code QR et à ses données, pour les fiches produits de vélos et de trottinettes électriques",
+  "sommaireCourt": {
+    "ch1": "1. L'échéance",
+    "ch2": "2. Batteries visées",
+    "ch3": "3. Votre rôle",
+    "ch4": "4. Les données",
+    "ch5": "5. Neuf semaines",
+    "ch6": "6. Les modèles",
+    "ch7": "7. À ne pas écrire",
+    "ch8": "8. Les chiffres",
+    "ch9": "9. Qui fait quoi",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Le guide B2B de la visibilité IA",
+    "texte": "Livre blanc gratuit : apprendre à rendre les données de vos produits lisibles et citables par ChatGPT, Perplexity et Gemini.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "fiches-produits",
+  "pagesLiees": [
+    "/service-fiches-produits",
+    "/secteur-ecommerce",
+    "/devis"
+  ],
+  "remplacer": true
+}

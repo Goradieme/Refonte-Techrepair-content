@@ -1,5 +1,5 @@
 // couverture.js — Couverture éditoriale haute définition (rendu HTML/SVG par Chromium).
-// Usage : node _outils/couverture.js <slug> "<titre>" <categorie> "<sur-titre>" <numero> [bleu|orange|vert|violet|auto] [scission|nuit|accent|papier] [--motif=fiche-produit|document|tableau-de-bord|calendrier]
+// Usage : node _outils/couverture.js <slug> "<titre>" <categorie> "<sur-titre>" <numero> [bleu|orange|vert|violet|auto] [scission|nuit|accent|papier] [--motif=fiche-produit|document|tableau-de-bord|calendrier|batterie]
 // Produit articles/<slug>-cover.jpg en 2400x1260 (affichage 1200x630, net sur écrans Retina).
 const fs = require('fs');
 const path = require('path');
@@ -80,6 +80,20 @@ function illustration() {
       <path d="M ${x + w - 4} ${y + 30} C ${x + w + 30} ${y + 30} ${x + w + 30} ${y + 52} ${x + w + 44} ${y + 52}" fill="none" stroke="${INK}.55)" stroke-width="1.5" stroke-dasharray="3 4"/>${pastille(x + w + 58, y + 52, false)}
       <path d="M ${x + w - 30} ${y + 266} C ${x + w + 20} ${y + 266} ${x + w + 20} ${y + 286} ${x + w + 44} ${y + 286}" fill="none" stroke="${INK}.55)" stroke-width="1.5" stroke-dasharray="3 4"/>${pastille(x + w + 58, y + 286, true)}
       <path d="M ${x + 4} ${y + 190} C ${x - 30} ${y + 190} ${x - 30} ${y + 210} ${x - 44} ${y + 210}" fill="none" stroke="${INK}.55)" stroke-width="1.5" stroke-dasharray="3 4"/>${pastille(x - 58, y + 210, true)}`;
+  } else if (MOTIF === 'batterie') {
+    // Batterie amovible de vélo ou de trottinette, reliée à la carte de son passeport (code QR et données).
+    const bx = CX - 178, by = CY - 168, qx = CX - 12, qy = CY - 98, c = 9;
+    const G = ['111111100101111111', '100000101101000001', '101110100011011101', '101110101101011101', '101110100101011101', '100000101011000001', '111111101010111111', '000000001100000000', '101101110010110101', '010010011101001110', '110111100110101011', '000000001011010010', '111111101101110100', '100000100110011011', '101110101011100101', '101110100100111010', '100000101110010111', '111111100101101101'];
+    let qr = '';
+    G.forEach((l, r) => [...l].forEach((v, k) => { if (v === '1') qr += `<rect x="${qx + 24 + k * c}" y="${qy + 24 + r * c}" width="${c + .3}" height="${c + .3}" fill="#0F1B3D"/>`; }));
+    g += `<defs>${ombre}<linearGradient id="corps" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22315F"/><stop offset=".5" stop-color="#16224A"/><stop offset="1" stop-color="#0B1330"/></linearGradient></defs>
+      <g filter="url(#ombre)"><rect x="${bx + 34}" y="${by - 22}" width="64" height="30" rx="8" fill="#94A3B8"/><rect x="${bx}" y="${by}" width="132" height="336" rx="26" fill="url(#corps)" stroke="#fff" stroke-opacity=".28" stroke-width="2"/></g>
+      ${[0, 1, 2, 3].map(i => `<rect x="${bx + 24}" y="${by + 34 + i * 46}" width="84" height="34" rx="8" fill="${i === 0 ? '#fff' : 'url(#acc2)'}" fill-opacity="${i === 0 ? .14 : 1}"/>`).join('')}
+      <path d="M ${bx + 72} ${by + 232} l -24 40 h 18 l -8 34 l 28 -44 h -19 z" fill="${AC.b}"/>
+      <path d="M ${bx + 132} ${CY + 30} h 34" stroke="${AC.b}" stroke-width="3" stroke-dasharray="3 6" stroke-linecap="round"/>
+      <g filter="url(#ombre)"><rect x="${qx}" y="${qy}" width="210" height="282" rx="18" fill="#fff"/></g>${qr}
+      ${barre(qx + 24, qy + 206, 162, 11, '#0F1B3D')}${barre(qx + 24, qy + 228, 118, 8, '#94A3B8')}${barre(qx + 24, qy + 246, 140, 8, '#CBD5E1')}
+      ${pastille(qx + 206, qy + 4, true)}`;
   } else if (MOTIF === 'document') {
     // Texte réglementaire : pages empilées, articles surlignés, tampon.
     const x = CX - 120, y = CY - 180, w = 240, h = 340;

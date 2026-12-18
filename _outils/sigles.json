@@ -444,6 +444,14 @@
     "ORIAS": {
       "developpe": "registre unique des intermédiaires en assurance, banque et finance",
       "cle": "registre unique des intermediaires"
+    },
+    "ADEME": {
+      "developpe": "Agence de la transition écologique",
+      "cle": "agence de la transition ecologique"
+    },
+    "MTL": {
+      "developpe": "moyens de transport légers",
+      "cle": "moyens? de transport legers?"
     }
   },
   "ignorer": [
@@ -559,6 +567,7 @@
     "ADP",
     "ESET",
     "WAVE",
-    "NVDA"
+    "NVDA",
+    "QR"
   ]
 }

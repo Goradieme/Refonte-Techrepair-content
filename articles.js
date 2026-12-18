@@ -800,4 +800,17 @@ const ARTICLES = [
     motCle:   "landing page livre blanc",
     metaDesc: "Landing page livre blanc : contrôle en 30 minutes, plan type en 9 blocs, indexation du PDF, formulaire conforme et exemple avant / après pour le B2B."
   },
+  {
+    titre:    "Passeport batterie : préparer vos fiches produits de vélos et de trottinettes pour février 2027",
+    extrait:  "Le 18 février 2027, les batteries de vélos et de trottinettes électriques devront avoir leur passeport numérique. Produits visés, rôle du revendeur, sort du stock, calendrier en neuf semaines, message type aux fournisseurs et bloc « Batterie » à copier.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-18",
+    categorie:"ecommerce",
+    lecture:  "12 min",
+    lien:     "articles/article-passeport-batterie-fiches-produits.html",
+    image:    "articles/passeport-batterie-fiches-produits-cover.jpg",
+    slug:     "passeport-batterie-fiches-produits",
+    motCle:   "passeport batterie",
+    metaDesc: "Passeport batterie : qui est concerné le 18 février 2027, que faire du stock, quelles données reprendre sur vos fiches produits. Modèles prêts à copier."
+  },
 ];
