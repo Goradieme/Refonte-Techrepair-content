@@ -233,7 +233,8 @@ domaine a peu de liens entrants :
    - **motif** (illustration liée au sujet, à privilégier sur le motif de catégorie) :
      `fiche-produit` (e-commerce, catalogue, fiches produits), `document` (loi, règlement,
      norme, conformité, livre blanc), `tableau-de-bord` (chiffres, ROI, performance, SaaS),
-     `calendrier` (échéance, date d'entrée en vigueur). Sans motif, l'illustration de la
+     `calendrier` (échéance, date d'entrée en vigueur), `batterie` (batterie et code QR du
+     passeport). Sans motif, l'illustration de la
      catégorie s'applique (bouclier, ondes, couches, courbe, réseau, colis) ;
    - ouvrir l'image et vérifier qu'elle est parfaite : titre sur 4 lignes au plus, aucune
      coupure de mot, illustration nette, aucun élément coupé ou superposé au texte.

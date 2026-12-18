@@ -4,7 +4,7 @@ couverture.py — Génère la couverture éditoriale haute définition d'un arti
 (2400x1260, affichée en 1200x630) via le moteur de rendu _outils/couverture.js.
 
 Usage :
-    python3 _outils/couverture.py <slug> "<titre de couverture>" <categorie> "<sur-titre>" <numero> [bleu|orange|vert|violet|auto] [scission|nuit|accent|papier] [--motif=fiche-produit|document|tableau-de-bord|calendrier]
+    python3 _outils/couverture.py <slug> "<titre de couverture>" <categorie> "<sur-titre>" <numero> [bleu|orange|vert|violet|auto] [scission|nuit|accent|papier] [--motif=fiche-produit|document|tableau-de-bord|calendrier|batterie]
 Sans couleur, l'accent tourne parmi les couleurs du site.
 Sans 7e argument, le style tourne selon le numéro : scission, nuit, accent, papier.
 La partie du titre avant les deux-points est mise en couleur d'accent.
