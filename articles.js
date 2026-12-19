@@ -704,7 +704,7 @@ const ARTICLES = [
     categorie:"seo",
     lecture:  "12 min",
     lien:     "articles/article-roi-marketing-contenu-b2b.html",
-    image:    "articles/roi-marketing-contenu-b2b-cover-v2.jpg",
+    image:    "articles/roi-marketing-contenu-b2b-cover-v3.jpg",
     slug:     "roi-marketing-contenu-b2b",
     motCle:   "ROI marketing de contenu B2B",
     metaDesc: "ROI du marketing de contenu B2B : formule du coût complet, trois niveaux de preuve dans le CRM, tableau de bord mensuel prêt à copier et délais réalistes."
