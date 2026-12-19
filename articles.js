@@ -813,4 +813,17 @@ const ARTICLES = [
     motCle:   "passeport batterie",
     metaDesc: "Passeport batterie : qui est concerné le 18 février 2027, que faire du stock, quelles données reprendre sur vos fiches produits. Modèles prêts à copier."
   },
+  {
+    titre:    "Cahier des charges SIRH : le modèle à offrir aux DRH avant la sélection des éditeurs",
+    extrait:  "Les DRH cherchent un modèle avant de contacter un éditeur. Structure en huit parties, exigences rédigées, grille de notation sur 100 points et méthode en six étapes pour publier un cahier des charges SIRH neutre qui fait connaître votre marque.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-19",
+    categorie:"rh",
+    lecture:  "12 min",
+    lien:     "articles/article-cahier-des-charges-sirh-modele.html",
+    image:    "articles/cahier-des-charges-sirh-modele-cover.jpg",
+    slug:     "cahier-des-charges-sirh-modele",
+    motCle:   "cahier des charges SIRH",
+    metaDesc: "Cahier des charges SIRH : les huit parties, des exigences à copier, une grille sur 100 points et la méthode pour publier ce modèle et attirer des DRH."
+  },
 ];
