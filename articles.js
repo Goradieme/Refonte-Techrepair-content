@@ -691,7 +691,7 @@ const ARTICLES = [
     categorie:"fintech",
     lecture:  "12 min",
     lien:     "articles/article-livre-blanc-fintech.html",
-    image:    "articles/livre-blanc-fintech-cover-v2.jpg",
+    image:    "articles/livre-blanc-fintech-cover-v3.jpg",
     slug:     "livre-blanc-fintech",
     motCle:   "livre blanc fintech",
     metaDesc: "Livre blanc fintech : ce que vérifient un DAF et une conformité bancaire, les règles AMF, MiCA et CNIL, un plan type en sept parties et une grille de relecture."
@@ -704,7 +704,7 @@ const ARTICLES = [
     categorie:"seo",
     lecture:  "12 min",
     lien:     "articles/article-roi-marketing-contenu-b2b.html",
-    image:    "articles/roi-marketing-contenu-b2b-cover-v2.jpg",
+    image:    "articles/roi-marketing-contenu-b2b-cover-v3.jpg",
     slug:     "roi-marketing-contenu-b2b",
     motCle:   "ROI marketing de contenu B2B",
     metaDesc: "ROI du marketing de contenu B2B : formule du coût complet, trois niveaux de preuve dans le CRM, tableau de bord mensuel prêt à copier et délais réalistes."
@@ -730,7 +730,7 @@ const ARTICLES = [
     categorie:"rh",
     lecture:  "12 min",
     lien:     "articles/article-mise-a-jour-contenus-rh-2027.html",
-    image:    "articles/mise-a-jour-contenus-rh-2027-cover-v2.jpg",
+    image:    "articles/mise-a-jour-contenus-rh-2027-cover-v3.jpg",
     slug:     "mise-a-jour-contenus-rh-2027",
     motCle:   "mise à jour des contenus RH",
     metaDesc: "Mise à jour des contenus RH : repérer les pages périmées par le Smic et le plafond 2027, trier, corriger, dater et mesurer, avec registre et checklist."
@@ -743,7 +743,7 @@ const ARTICLES = [
     categorie:"ecommerce",
     lecture:  "12 min",
     lien:     "articles/article-accessibilite-e-commerce-fiches-produits.html",
-    image:    "articles/accessibilite-e-commerce-fiches-produits-cover-v2.jpg",
+    image:    "articles/accessibilite-e-commerce-fiches-produits-cover-v3.jpg",
     slug:     "accessibilite-e-commerce-fiches-produits",
     motCle:   "accessibilité e-commerce",
     metaDesc: "Accessibilité e-commerce : ce que l'EAA impose aux fiches produits depuis juin 2025, un test de 45 minutes, une correction en quatre vagues et une grille."
