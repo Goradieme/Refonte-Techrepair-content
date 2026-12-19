@@ -730,7 +730,7 @@ const ARTICLES = [
     categorie:"rh",
     lecture:  "12 min",
     lien:     "articles/article-mise-a-jour-contenus-rh-2027.html",
-    image:    "articles/mise-a-jour-contenus-rh-2027-cover-v2.jpg",
+    image:    "articles/mise-a-jour-contenus-rh-2027-cover-v3.jpg",
     slug:     "mise-a-jour-contenus-rh-2027",
     motCle:   "mise à jour des contenus RH",
     metaDesc: "Mise à jour des contenus RH : repérer les pages périmées par le Smic et le plafond 2027, trier, corriger, dater et mesurer, avec registre et checklist."
