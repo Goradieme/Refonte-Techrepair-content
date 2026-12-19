@@ -756,7 +756,7 @@ const ARTICLES = [
     categorie:"saas",
     lecture:  "12 min",
     lien:     "articles/article-battle-card-saas-veille-concurrentielle.html",
-    image:    "articles/battle-card-saas-veille-concurrentielle-cover-v2.jpg",
+    image:    "articles/battle-card-saas-veille-concurrentielle-cover-v3.jpg",
     slug:     "battle-card-saas-veille-concurrentielle",
     motCle:   "battle card SaaS",
     metaDesc: "Battle card SaaS : un audit d'une heure, un modèle en huit blocs, une veille concurrentielle automatisée en six étapes et les indicateurs à suivre."
