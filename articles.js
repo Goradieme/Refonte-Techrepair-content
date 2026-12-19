@@ -743,7 +743,7 @@ const ARTICLES = [
     categorie:"ecommerce",
     lecture:  "12 min",
     lien:     "articles/article-accessibilite-e-commerce-fiches-produits.html",
-    image:    "articles/accessibilite-e-commerce-fiches-produits-cover-v2.jpg",
+    image:    "articles/accessibilite-e-commerce-fiches-produits-cover-v3.jpg",
     slug:     "accessibilite-e-commerce-fiches-produits",
     motCle:   "accessibilité e-commerce",
     metaDesc: "Accessibilité e-commerce : ce que l'EAA impose aux fiches produits depuis juin 2025, un test de 45 minutes, une correction en quatre vagues et une grille."
