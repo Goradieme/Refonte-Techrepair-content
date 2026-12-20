@@ -826,4 +826,17 @@ const ARTICLES = [
     motCle:   "cahier des charges SIRH",
     metaDesc: "Cahier des charges SIRH : les huit parties, des exigences à copier, une grille sur 100 points et la méthode pour publier ce modèle et attirer des DRH."
   },
+  {
+    titre:    "Plan d'assurance sécurité : le modèle en 11 parties et la page qui le rend visible",
+    extrait:  "Les acheteurs réclament votre plan d'assurance sécurité et le cherchent sur Google. Contrôle en huit points, modèle en onze parties d'après l'ANSSI, clause « incidents » réécrite, et partage entre ce qui se publie et ce qui reste confidentiel.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-20",
+    categorie:"cyber",
+    lecture:  "12 min",
+    lien:     "articles/article-plan-assurance-securite-modele.html",
+    image:    "articles/plan-assurance-securite-modele-cover.jpg",
+    slug:     "plan-assurance-securite-modele",
+    motCle:   "plan d'assurance sécurité",
+    metaDesc: "Plan d'assurance sécurité (PAS) : modèle en 11 parties d'après l'ANSSI, contrôle en 8 points, clause réécrite et page web à publier pour vos acheteurs."
+  },
 ];
