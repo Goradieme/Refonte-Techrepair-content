@@ -452,6 +452,10 @@
     "MTL": {
       "developpe": "moyens de transport légers",
       "cle": "moyens? de transport legers?"
+    },
+    "PAS": {
+      "developpe": "plan d'assurance sécurité",
+      "cle": "plans? d assurance securite"
     }
   },
   "ignorer": [
@@ -568,6 +572,8 @@
     "ESET",
     "WAVE",
     "NVDA",
-    "QR"
+    "QR",
+    "OVH",
+    "SBS"
   ]
 }

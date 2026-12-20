@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Plan d&#x27;assurance sécurité : modèle en 11 parties et exemple</title>
+<meta name="description" content="Plan d&#x27;assurance sécurité (PAS) : modèle en 11 parties d&#x27;après l&#x27;ANSSI, contrôle en 8 points, clause réécrite et page web à publier pour vos acheteurs."/>
+<meta name="author" content="Gora Dieme"/>
+<link rel="canonical" href="https://www.techrepaircontent.com/articles/article-plan-assurance-securite-modele.html"/>
+<meta property="og:title" content="Plan d&#x27;assurance sécurité : le modèle en 11 parties et la page qui le rend visible"/>
+<meta property="og:description" content="Plan d&#x27;assurance sécurité (PAS) : modèle en 11 parties d&#x27;après l&#x27;ANSSI, contrôle en 8 points, clause réécrite et page web à publier pour vos acheteurs."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.techrepaircontent.com/articles/article-plan-assurance-securite-modele.html"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:site_name" content="TechRepair Content"/>
+<meta property="og:image" content="https://www.techrepaircontent.com/articles/plan-assurance-securite-modele-cover.jpg"/>
+<meta property="article:published_time" content="2026-12-20"/>
+<meta name="twitter:card" content="summary_large_image"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#1A56DB;--blue-dark:#1342b0;--blue-light:#EFF6FF;
+  --navy:#0F1B3D;--text:#1e293b;--muted:#64748b;
+  --border:#e2e8f0;--green:#10b981;--orange:#f97316;--purple:#7c3aed;
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--text);background:#fff;font-size:15px;line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:200;background:#fff;border-bottom:1px solid var(--border);padding:0 32px;display:flex;align-items:center;gap:20px;height:62px;}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-box{width:36px;height:36px;background:var(--blue);border-radius:7px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;letter-spacing:-.5px}
+.logo-text{font-size:13px;font-weight:700;line-height:1.2;color:var(--navy)}
+.logo-text span{display:block;color:var(--muted);font-weight:500;font-size:11px}
+.nav-links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.nav-links a{font-size:13.5px;font-weight:500;color:var(--muted);transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--blue)}
+.nav-links a.active{border-bottom:2px solid var(--blue);padding-bottom:1px}
+.btn-nav{background:var(--blue);color:#fff;border:none;border-radius:8px;padding:9px 18px;font-weight:700;font-size:13.5px;cursor:pointer;white-space:nowrap;font-family:inherit}
+@media(max-width:600px){nav{padding:0 16px}.nav-links a:not(:last-child){display:none}}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:62px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);padding:16px 24px;flex-direction:column;gap:4px;z-index:199;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:15px;font-weight:600;color:var(--muted);padding:10px 0;border-bottom:1px solid var(--border);transition:color .2s}
+.mobile-menu a:last-of-type{border-bottom:none}
+.mobile-menu a:hover,.mobile-menu a.active{color:var(--blue)}
+.mobile-menu .btn-nav-mobile{margin-top:10px;background:var(--blue);color:#fff;border:none;border-radius:8px;padding:12px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;width:100%}
+@media(max-width:768px){.hamburger{display:flex}.nav-links{display:none}}
+
+.breadcrumb{max-width:1100px;margin:0 auto;padding:18px 32px 0;font-size:12.5px;color:var(--muted)}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--blue)}
+
+.article-hero{max-width:1100px;margin:0 auto;padding:24px 32px 0}
+.ah-badge{display:inline-flex;align-items:center;gap:5px;background:#F5F3FF;color:var(--purple);font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;margin-bottom:16px}
+.article-hero h1{font-size:34px;font-weight:800;line-height:1.2;color:var(--navy);max-width:820px;margin-bottom:16px}
+.ah-meta{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted);margin-bottom:24px;flex-wrap:wrap}
+.ah-dot{width:4px;height:4px;border-radius:50%;background:var(--border)}
+.ah-cover{width:100%;border-radius:20px;overflow:hidden;margin-bottom:8px;border:1px solid var(--border)}
+.ah-cover img{width:100%;height:auto;display:block}
+
+.layout{max-width:1100px;margin:0 auto;padding:40px 32px 56px;display:grid;grid-template-columns:1fr 300px;gap:44px;align-items:start}
+.content h2{font-size:24px;font-weight:800;color:var(--navy);margin:40px 0 14px;line-height:1.3}
+.content h3{font-size:18px;font-weight:800;color:var(--navy);margin:28px 0 10px;line-height:1.3}
+.content p{margin-bottom:14px;color:var(--text);font-size:15px;line-height:1.75}
+.content ul,.content ol{margin:0 0 16px 20px;color:var(--text)}
+.content li{margin-bottom:7px;line-height:1.7}
+.content strong{color:var(--navy)}
+.content em{color:var(--muted)}
+.content hr{border:none;border-top:1px solid var(--border);margin:36px 0}
+.intro-lead{font-size:16.5px;color:var(--muted);line-height:1.8;margin-bottom:20px}
+.toc-box{background:var(--blue-light);border:1px solid #c3d6f8;border-radius:16px;padding:22px 24px;margin:24px 0 36px}
+.toc-box h3{margin:0 0 12px;font-size:14px;color:var(--navy)}
+.toc-box ol{margin:0 0 0 18px}
+.toc-box li{font-size:13.5px;margin-bottom:6px}
+.toc-box a{color:var(--blue-dark);font-weight:600}
+.toc-box a:hover{text-decoration:underline}
+.callout{background:#f8fafc;border-left:3px solid var(--blue);border-radius:8px;padding:16px 20px;margin:18px 0;font-size:14px}
+.callout strong{display:block;margin-bottom:4px;color:var(--navy)}
+.benefit{font-size:13.5px;color:var(--muted);font-style:italic;margin:-6px 0 16px}
+table{width:100%;border-collapse:collapse;margin:18px 0 22px;font-size:13.5px}
+th,td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8fafc;color:var(--navy);font-weight:700}
+.case-card{border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin-bottom:18px;background:#fafbfc}
+.case-card h3{margin-top:0}
+.faq-item{border-bottom:1px solid var(--border);padding:16px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item p.question{font-weight:800;color:var(--navy);margin-bottom:6px;font-size:15px}
+.conclusion-box{background:linear-gradient(135deg,var(--navy),#1e3a6e);border-radius:18px;padding:32px;margin-top:32px;color:#fff}
+.conclusion-box p{color:#cbd5e1}
+.conclusion-box strong{color:#fff}
+.conclusion-box .final-cta{display:inline-block;margin-top:14px;background:var(--blue);color:#fff;border-radius:8px;padding:12px 22px;font-weight:700;font-size:14px}
+
+.sidebar{display:flex;flex-direction:column;gap:20px;position:sticky;top:80px}
+.sidebar-card{background:#f8fafc;border:1px solid var(--border);border-radius:16px;padding:20px}
+.sidebar-card h3{font-size:12.5px;font-weight:800;color:var(--navy);margin-bottom:14px;text-transform:uppercase;letter-spacing:.4px}
+.mini-toc{display:flex;flex-direction:column;gap:9px}
+.mini-toc a{font-size:12.5px;color:var(--muted);line-height:1.5}
+.mini-toc a:hover{color:var(--blue)}
+.author-card{display:flex;gap:10px;align-items:center}
+.author-avatar{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.author-name{font-size:13px;font-weight:700;color:var(--navy)}
+.author-role{font-size:11.5px;color:var(--muted)}
+.guide-card{background:linear-gradient(135deg,#f0f5ff,#dce9ff);border-color:#c3d6f8}
+.guide-card p{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:14px}
+.guide-btn{display:block;text-align:center;background:var(--blue);color:#fff;border-radius:8px;padding:11px;font-size:13px;font-weight:700;transition:background .2s}
+.guide-btn:hover{background:var(--blue-dark)}
+
+.nl-band{background:var(--blue);padding:48px 32px}
+.nl-band-inner{max-width:700px;margin:0 auto;text-align:center}
+.nl-band h2{font-size:26px;font-weight:800;color:#fff;margin-bottom:10px}
+.nl-band p{color:rgba(255,255,255,.8);font-size:14px;margin-bottom:24px}
+.nl-band-form{display:flex;gap:10px;max-width:440px;margin:0 auto;flex-wrap:wrap}
+.nl-band-input{flex:1;border:none;border-radius:8px;padding:12px 16px;font-size:14px;font-family:inherit;outline:none;min-width:200px}
+.nl-band-btn{background:var(--navy);color:#fff;border:none;border-radius:8px;padding:12px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap}
+.nl-band-note{font-size:11.5px;color:rgba(255,255,255,.6);margin-top:10px}
+
+.cta-band{background:var(--navy);padding:60px 32px}
+.cta-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+.cta-band h2{font-size:28px;font-weight:800;color:#fff;margin-bottom:9px}
+.cta-band>div>p{color:#94a3b8;font-size:13.5px;margin-bottom:24px;max-width:380px}
+.cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-white{background:#fff;color:var(--navy);border-radius:8px;padding:11px 20px;font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:none;font-family:inherit}
+.btn-ghost-cta{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3);border-radius:8px;padding:11px 20px;font-weight:700;font-size:13.5px;cursor:pointer;font-family:inherit}
+.btn-ghost-cta:hover{border-color:#fff}
+.cta-checks{display:flex;flex-direction:column;gap:11px;flex-shrink:0}
+.cta-check{display:flex;align-items:center;gap:9px;color:#cbd5e1;font-size:13px}
+.cta-ci{color:var(--green);font-weight:700}
+
+footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding:44px 32px 26px}
+.footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:32px}
+.footer-brand p{color:#64748b;font-size:12px;margin-top:8px;max-width:185px;line-height:1.7}
+footer h4{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:13px}
+.flinks{list-style:none}
+.flinks li{margin-bottom:8px}
+.flinks a{color:#64748b;font-size:12px;transition:color .2s}
+.flinks a:hover{color:#fff}
+.fsocial{display:flex;gap:7px;margin-top:11px}
+.fsoc{width:29px;height:29px;border-radius:6px;background:rgba(255,255,255,.07);display:grid;place-items:center;font-size:11px;color:#94a3b8;transition:background .2s}
+.fsoc:hover{background:var(--blue);color:#fff}.ffollow{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:7px 13px 7px 7px;border-radius:8px;background:#0A66C2;color:#fff;font-size:13px;font-weight:600;text-decoration:none;transition:background .2s}.ffollow:hover{background:#004182;color:#fff}.ffollow-in{width:20px;height:20px;border-radius:4px;background:#fff;color:#0A66C2;display:grid;place-items:center;font-size:11px;font-weight:800}
+.footer-bottom{max-width:1100px;margin:24px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-between;color:#475569;font-size:11px;flex-wrap:wrap;gap:8px}
+
+@media(max-width:960px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:16px}.cta-inner{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.article-hero h1{font-size:26px}.sidebar{grid-template-columns:1fr}.nl-band-form{flex-direction:column}.footer-inner{grid-template-columns:1fr}}
+
+.btn-demo{position:relative;background:var(--blue);color:#fff;border:none;border-radius:8px;padding:9px 16px;font-weight:800;font-size:13.5px;white-space:nowrap;font-family:inherit;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn-demo:hover{background:var(--blue-dark);transform:translateY(-1px)}
+.btn-demo .star{color:#fff;font-size:14px;line-height:1;font-weight:800}
+.btn-demo-badge{position:absolute;top:-9px;right:-8px;background:#F59E0B;color:#fff;font-size:8.5px;font-weight:800;padding:2px 6px;border-radius:999px;letter-spacing:.3px;box-shadow:0 2px 6px rgba(245,158,11,.45);animation:demoPulse 2.2s ease-in-out infinite}
+@keyframes demoPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.nav-tools{position:relative;display:inline-block}
+.nav-tools .chevron{font-size:10px;margin-left:2px;transition:transform .15s}
+.nav-tools:hover .chevron{transform:rotate(180deg)}
+.nav-tools-menu{display:none;position:absolute;top:calc(100% + 8px);right:0;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 32px rgba(15,27,61,.15);min-width:220px;padding:6px;z-index:260}
+.nav-tools:hover .nav-tools-menu,.nav-tools:focus-within .nav-tools-menu{display:block}
+.nav-tools-menu a{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--navy);text-decoration:none;white-space:nowrap}
+.nav-tools-menu a:hover{background:var(--blue-light);color:var(--blue)}
+.nav-tools-menu a .ico{font-size:15px}
+.btn-demo-mobile{position:relative;margin-top:10px;background:var(--blue);color:#fff;border-radius:8px;padding:12px;font-weight:800;font-size:14px;font-family:inherit;width:100%;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;border-bottom:none!important}
+.btn-demo-mobile .star{color:#fff;font-size:15px;font-weight:800}
+.mobile-menu a.btn-demo-mobile{color:#fff}
+.btn-demo-mobile .btn-demo-badge{top:-9px;right:14px;animation:none}
+
+/* ══ Liens vers les sources citées ══ */
+a.src{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;transition:color .2s}
+a.src:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+/* ══ Mise en forme éditoriale (gabarit 2026) ══ */
+.ah-cover{max-width:960px;box-shadow:0 18px 50px rgba(15,27,61,.18);border:none}
+.key-points{border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:0 0 14px 14px;padding:20px 24px 8px;margin:6px 0 30px;background:#fff}
+.key-points h3{margin:0 0 12px!important;font-size:12px!important;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-dark)!important}
+.key-points .bloc-titre{margin:0 0 12px!important;font-size:12px!important;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-dark)!important;line-height:1.3}
+.toc-box .bloc-titre{margin:0 0 12px!important;font-size:14px!important;font-weight:800;color:var(--navy)!important;line-height:1.3}
+.key-points ul{margin-left:18px}
+.key-points li{margin-bottom:10px}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:20px 0 24px}
+.stat{border-left:3px solid var(--blue);padding:4px 0 4px 14px}
+.stat b{display:block;font-size:30px;font-weight:800;color:var(--navy);line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+.content table th{font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+.content table tr:nth-child(even) td{background:#fafbfd}
+.sources{font-size:13px;color:var(--muted);margin-left:20px}
+.sources li{margin-bottom:6px;line-height:1.6}
+.sources a{color:var(--blue-dark);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.content table{display:block;overflow-x:auto}.stat b{font-size:26px}}
+.content p a:not(.final-cta),.content li a,.content td a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.content p a:not(.final-cta):hover,.content li a:hover,.content td a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Plan d'assurance sécurité : le modèle en 11 parties et la page qui le rend visible",
+      "description": "Plan d'assurance sécurité (PAS) : modèle en 11 parties d'après l'ANSSI, contrôle en 8 points, clause réécrite et page web à publier pour vos acheteurs.",
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "author": {
+        "@type": "Person",
+        "name": "Gora Dieme",
+        "jobTitle": "Fondateur de TechRepair Content, expert SEO tech B2B",
+        "url": "https://www.techrepaircontent.com/apropos",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "TechRepair Content",
+          "url": "https://www.techrepaircontent.com/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechRepair Content",
+        "url": "https://www.techrepaircontent.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.techrepaircontent.com/articles/article-plan-assurance-securite-modele.html"
+      },
+      "inLanguage": "fr-FR",
+      "keywords": "plan d'assurance sécurité",
+      "articleSection": "Cybersécurité",
+      "wordCount": 2486,
+      "image": "https://www.techrepaircontent.com/articles/plan-assurance-securite-modele-cover.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qu'est-ce qu'un plan d'assurance sécurité ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "C'est un document dans lequel un prestataire informatique décrit les mesures de sécurité qu'il s'engage à appliquer pour un client. L'ANSSI recommande de l'annexer au contrat."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Où trouver un modèle de plan d'assurance sécurité de l'ANSSI ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Le guide de l'ANSSI sur l'externalisation, publié en décembre 2010, contient un plan type en onze parties. Sa structure reste utile, mais certaines références juridiques ont vieilli : ajoutez le RGPD (règlement général sur la protection des données) et, selon vos clients, NIS2 ou DORA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quelle différence entre un PAS et la certification ISO 27001 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La certification ISO 27001 atteste, après un audit externe, qu'une organisation gère la sécurité de l'information selon la norme, sur un périmètre donné. Le PAS décrit les mesures promises à un client pour un service précis. Le certificat peut servir de preuve dans le PAS, mais il ne le remplace pas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment dit-on plan d'assurance sécurité en anglais ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "L'expression Security Management Plan est employée par certains éditeurs, dont SBS, pour la version anglaise de leur PAS. Précisez dès la première page qu'il s'agit d'un engagement contractuel."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.techrepaircontent.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.techrepaircontent.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Plan d'assurance sécurité",
+          "item": "https://www.techrepaircontent.com/articles/article-plan-assurance-securite-modele.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-box">TRD</div>
+    <div class="logo-text">TechRepair<span>Content</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="/">Accueil</a>
+    <a href="/services">Services</a>
+    <a href="/tarifs">Tarifs</a>
+    <a href="/secteurs">Secteurs</a>
+    <a href="/apropos">À propos</a>
+    <a href="/blog" class="active">Blog</a>
+    <div class="nav-tools">
+      <button class="btn-demo" type="button"><span class="star">★</span>Outils IA<span class="btn-demo-badge">Nouveau</span><span class="chevron">▾</span></button>
+      <div class="nav-tools-menu">
+        <a href="/agents-ia"><span class="ico">⚙️</span> Agents IA sur mesure</a>
+        <a href="/visibilite-ia"><span class="ico">💬</span> Visibilité dans les IA</a>
+        <a href="/calculateur-temps-perdu"><span class="ico">⏱️</span> Calculateur de temps perdu</a>
+        <a href="https://demo.techrepaircontent.com"><span class="ico">🤖</span> Démo avec Ted</a>
+        <a href="/audit-ia-gratuit"><span class="ico">🔍</span> Audit IA gratuit</a>
+      </div>
+    </div>
+    <button class="btn-nav" onclick="window.location='/devis'">Obtenir un devis</button>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/">Accueil</a>
+  <a href="/services">Services</a>
+  <a href="/tarifs">Tarifs</a>
+  <a href="/secteurs">Secteurs</a>
+  <a href="/apropos">À propos</a>
+  <a href="/blog" class="active">Blog</a>
+  <a href="https://demo.techrepaircontent.com" class="btn-demo-mobile"><span class="star">★</span>Démo avec Ted<span class="btn-demo-badge">Nouveau</span></a>
+  <a href="/audit-ia-gratuit" class="btn-demo-mobile"><span class="star">★</span>Audit IA gratuit</a>
+  <button class="btn-nav-mobile" onclick="window.location='/devis'">Obtenir un devis</button>
+</div>
+
+<div class="breadcrumb">
+  <a href="/">Accueil</a> / <a href="/blog">Blog</a> / <span style="color:var(--navy)">Plan d&#x27;assurance sécurité</span>
+</div>
+
+<div class="article-hero">
+  <span class="ah-badge" style="background:#FEF2F2;color:#B91C1C">🔒 Cybersécurité</span>
+  <h1>Plan d&#x27;assurance sécurité : le modèle en 11 parties et la page qui le rend visible</h1>
+  <div class="ah-meta">
+    <span>✍️ <a href="/apropos" rel="author" style="color:inherit;text-decoration:none">Gora Dieme</a></span>
+    <div class="ah-dot"></div>
+    <span>Publié le 20 décembre 2026</span>
+    <div class="ah-dot"></div>
+    <span>⏱ 12 min de lecture</span>
+  </div>
+  <div class="ah-cover"><img src="plan-assurance-securite-modele-cover.jpg" alt="Plan d&#x27;assurance sécurité : un document de sécurité contrôlé et validé" width="1200" height="630" loading="eager"/></div>
+</div>
+
+<div class="layout">
+  <main class="content">
+
+<p class="intro-lead">Un <strong>plan d'assurance sécurité</strong> (PAS) est le document par lequel un prestataire informatique décrit les mesures de sécurité qu'il s'engage à appliquer pour un client&nbsp;: organisation, accès, sauvegardes, incidents, fin de contrat. L'Agence nationale de la sécurité des systèmes d'information (ANSSI) en recommande l'usage depuis 2010, et son guide le traite comme une pièce du contrat, pas comme une brochure. Les éditeurs de logiciels, les hébergeurs et les <a href="/secteur-cybersecurite">prestataires de cybersécurité</a> le voient donc arriver dans les appels d'offres, aux côtés du questionnaire de sécurité. La demande ne devrait pas faiblir&nbsp;: le Parlement a définitivement adopté, le 15 décembre 2026, la loi Résilience, qui transpose la directive européenne NIS2 sur la cybersécurité et concerne environ 15&nbsp;000 entités, appelées à mieux contrôler leurs prestataires.</p>
+
+    <p>Dans beaucoup d'entreprises, ce document existe, mais il dort&nbsp;: un PDF ancien, retouché à chaque appel d'offres, que le commercial réclame au dernier moment et que le site ne mentionne nulle part. L'acheteur, lui, cherche «&nbsp;plan d'assurance sécurité&nbsp;» sur Google, parfois suivi du nom d'un éditeur. Voici un contrôle en huit points, un modèle en onze parties fondé sur le plan type de l'ANSSI, un paragraphe réécrit et le plan de la page web qui rend ce travail visible.</p>
+
+    <div class="key-points">
+      <p class="bloc-titre">Points clés</p>
+      <ul>
+        <li><strong>Le PAS engage&nbsp;:</strong> dans la méthode de l'ANSSI, il est annexé au contrat et remplace les clauses de sécurité génériques du prestataire.</li>
+        <li><strong>Les acheteurs manquent de faits&nbsp;:</strong> selon Sophos (2026), 79&nbsp;% des décideurs interrogés peinent à évaluer la fiabilité d'un nouveau fournisseur.</li>
+        <li><strong>Un bon modèle se remplit avec des preuves&nbsp;:</strong> un périmètre, un délai, une date et un responsable valent mieux que dix adjectifs.</li>
+        <li><strong>Une page web complète le PDF&nbsp;:</strong> elle répond aux recherches des acheteurs, tandis que les détails sensibles restent sous accord de confidentialité.</li>
+      </ul>
+    </div>
+
+    <div class="toc-box">
+      <p class="bloc-titre">📋 Sommaire</p>
+      <ol>
+        <li><a href="#ch1">Un document réclamé par les acheteurs, introuvable sur votre site</a></li>
+        <li><a href="#ch2">Le plan d'assurance sécurité est-il obligatoire&nbsp;?</a></li>
+        <li><a href="#ch3">Huit points à contrôler dans votre version actuelle</a></li>
+        <li><a href="#ch4">Le modèle de plan d'assurance sécurité en onze parties</a></li>
+        <li><a href="#ch5">Trois semaines pour rédiger et faire valider</a></li>
+        <li><a href="#ch6">La clause «&nbsp;incidents&nbsp;», réécrite</a></li>
+        <li><a href="#ch7">Que publier, que garder sous accord de confidentialité&nbsp;?</a></li>
+        <li><a href="#ch8">Les phrases qui alertent un acheteur</a></li>
+        <li><a href="#ch9">Vérifier les effets, répartir le travail</a></li>
+      </ol>
+    </div>
+
+    <h2 id="ch1">1. Un document réclamé par les acheteurs, introuvable sur votre site</h2>
+
+    <p>Un PAS mal tenu ralentit les ventes deux fois&nbsp;: pendant l'appel d'offres, parce qu'il faut le remettre à jour en urgence, et bien avant, parce que l'acheteur qui compare des fournisseurs ne trouve aucune information précise chez vous.</p>
+
+    <div class="stat-row">
+      <div class="stat"><b>79&nbsp;%</b><span>des décideurs informatiques et sécurité jugent difficile d'évaluer la fiabilité d'un nouveau fournisseur (Sophos, 5&nbsp;000 répondants dans 17 pays, 2026)</span></div>
+      <div class="stat"><b>47&nbsp;%</b><span>expliquent cette difficulté par des informations trop peu factuelles ou détaillées (même étude, 4&nbsp;483 répondants)</span></div>
+      <div class="stat"><b>260</b><span>recherches mensuelles en France sur «&nbsp;plan d'assurance sécurité&nbsp;», difficulté de 12 sur 100 (Ubersuggest, 20 décembre 2026)</span></div>
+    </div>
+
+    <p>L'étude est commandée par un éditeur de sécurité et ne détaille pas les réponses françaises&nbsp;: c'est une tendance, pas une mesure de votre marché. Elle classe aussi les motifs de confiance. Les preuves vérifiables (certifications, évaluations par un tiers, espace public consacré à la sécurité) arrivent en tête.</p>
+
+    <p>Les suggestions de Google ajoutent un indice. La requête y est complétée par «&nbsp;modèle&nbsp;», «&nbsp;exemple&nbsp;» ou «&nbsp;PDF&nbsp;», mais aussi par «&nbsp;Cegid&nbsp;» et «&nbsp;OVH&nbsp;»&nbsp;: certains internautes cherchent sans doute le PAS d'une entreprise précise.</p>
+
+    <h2 id="ch2">2. Le plan d'assurance sécurité est-il obligatoire&nbsp;?</h2>
+
+    <p>Aucun des textes consultés pour cet article n'impose un PAS à tous les prestataires. Il devient obligatoire pour vous dès que le client l'exige dans sa consultation ou l'inscrit au contrat.</p>
+
+    <ul>
+      <li><strong>Dans le privé,</strong> la référence reste le <a href="https://messervices.cyber.gouv.fr/documents-guides/2010-12-03_Guide_externalisation.pdf" class="src" target="_blank" rel="noopener">guide de l'ANSSI sur l'externalisation</a>. Il conseille de demander un PAS à chaque candidat, puis d'annexer au contrat celui du prestataire retenu.</li>
+      <li><strong>Dans les marchés publics,</strong> le cahier des clauses simplifiées de cybersécurité (arrêté du 18 septembre 2018) prévoit que l'acheteur peut compléter ses exigences par un PAS. Ce cahier s'applique seulement aux marchés qui s'y réfèrent.</li>
+      <li><strong>Pour les données personnelles,</strong> la CNIL (Commission nationale de l'informatique et des libertés) demande au client d'exiger la politique de sécurité du prestataire et ses éventuelles certifications. Un PAS à jour rassemble ces éléments.</li>
+    </ul>
+
+    <p>Reste l'effet de NIS2. Au 16 décembre 2026, la loi Résilience attendait encore sa promulgation et ses décrets. Elle s'adresse d'abord à vos clients régulés, qui devront gérer leurs risques, y compris chez leurs sous-traitants. Face à eux, le PAS devient la pièce centrale de votre <a href="/articles/article-nis2-argument-commercial-editeurs.html">argumentaire sur la conformité NIS2</a>.</p>
+
+    <h2 id="ch3">3. Huit points à contrôler dans votre version actuelle</h2>
+
+    <p>Ce contrôle prend une demi-heure. Avec le RSSI (responsable de la sécurité des systèmes d'information), relisez la dernière version remise à un client et cochez ce qui est vrai.</p>
+
+    <ul class="checklist">
+      <li>La première page porte un numéro de version, une date et le nom du responsable du document.</li>
+      <li>Le service couvert est nommé, avec ce qui en est exclu.</li>
+      <li>Chaque certification citée précise les activités couvertes et l'échéance du certificat.</li>
+      <li>Les tâches du client (comptes, droits, réglages) sont séparées des vôtres.</li>
+      <li>Le délai d'alerte en cas d'incident est chiffré, avec son point de départ.</li>
+      <li>La fréquence des sauvegardes est écrite, tout comme la date du dernier essai de restauration.</li>
+      <li>Les sous-traitants qui hébergent ou traitent des données sont nommés.</li>
+      <li>Les conditions d'audit et de restitution des données sont décrites.</li>
+    </ul>
+
+    <p>Sept ou huit cases cochées&nbsp;: passez directement à la publication (partie 7). De quatre à six&nbsp;: complétez les manques avec le modèle ci-dessous. Moins de quatre&nbsp;: repartez du plan complet.</p>
+
+    <h2 id="ch4">4. Le modèle de plan d'assurance sécurité en onze parties</h2>
+
+    <p>Le guide de l'ANSSI contient un plan type en onze parties. Les intitulés ci-dessous en suivent l'ordre&nbsp;; les deux autres colonnes précisent ce qu'un éditeur ou un prestataire peut y écrire aujourd'hui.</p>
+
+    <table>
+      <thead>
+        <tr><th>Partie</th><th>Ce que vous écrivez</th><th>Le détail qui fait la différence</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1. Objet du document</td><td>Service couvert, client visé, circuit d'approbation</td><td>Une phrase sur ce qui n'est pas couvert</td></tr>
+        <tr><td>2. Documents de référence</td><td>Contrat, cahier des charges, politique de sécurité</td><td>Titre, version et date de chaque pièce</td></tr>
+        <tr><td>3. Système externalisé</td><td>Architecture résumée, hébergeur, flux de données</td><td>Un schéma d'une demi-page, sans adresse réseau</td></tr>
+        <tr><td>4. Rappel des exigences</td><td>Les exigences du client, numérotées</td><td>Reprendre ses numéros, pas les vôtres</td></tr>
+        <tr><td>5. Organisation</td><td>Interlocuteurs, comité de suivi, audits</td><td>Un nom de fonction et une adresse e-mail dédiée</td></tr>
+        <tr><td>6. Responsabilités</td><td>Qui rédige, applique et met à jour le PAS</td><td>Un tableau «&nbsp;client / prestataire&nbsp;» par mesure</td></tr>
+        <tr><td>7. Évolution du PAS</td><td>Cas de révision, validation par le client</td><td>Une revue annuelle, même sans changement</td></tr>
+        <tr><td>8. Applicabilité</td><td>Écarts, dérogations, pénalités</td><td>Le renvoi à l'article exact du contrat</td></tr>
+        <tr><td>9. Mesures de sécurité</td><td>Transfert, exploitation, réversibilité</td><td>Une fréquence ou un délai pour chaque mesure</td></tr>
+        <tr><td>10. Matrice de couverture</td><td>Chaque exigence face à la mesure qui y répond</td><td>Une colonne «&nbsp;preuve disponible&nbsp;»</td></tr>
+        <tr><td>11. Documentation de suivi</td><td>Plan de secours, gestion des incidents, comptes rendus</td><td>La date de remise de chaque document</td></tr>
+      </tbody>
+    </table>
+
+    <p>La «&nbsp;réversibilité&nbsp;» désigne la reprise du service et des données par le client, ou par un autre prestataire, à la fin du contrat. Soignez surtout la matrice de la partie 10&nbsp;: l'acheteur y vérifie qu'aucune de ses exigences n'est restée sans réponse. Pour un client banquier ou assureur, ajoutez-y une colonne pour les clauses attendues dans un <a href="/articles/article-conformite-dora-dossier-fournisseur.html">dossier fournisseur DORA</a> (le texte européen sur la résilience numérique de la finance).</p>
+
+    <h2 id="ch5">5. Trois semaines pour rédiger et faire valider</h2>
+
+    <p>La première version demande environ trois semaines à une petite équipe, surtout à cause des relectures. Ces durées indicatives valent pour un seul service.</p>
+
+    <ol class="etapes">
+      <li><strong>Réunir les demandes reçues (commercial, une demi-journée).</strong> Rassemblez les cinq derniers questionnaires et PAS remis à des clients. Les questions qui reviennent au moins trois fois forment votre liste d'exigences.</li>
+      <li><strong>Collecter les preuves (RSSI, deux jours).</strong> Certificats, dates de tests, procédures, liste des sous-traitants. Une mesure sans preuve est retirée ou présentée comme un projet daté.</li>
+      <li><strong>Rédiger le socle commun (rédacteur, trois jours).</strong> Remplissez les onze parties et laissez entre crochets ce qui change d'un contrat à l'autre.</li>
+      <li><strong>Contrôler les engagements (RSSI et juriste, une semaine de délai).</strong> Le premier vérifie que chaque délai est tenu en pratique&nbsp;; le second, que le texte ne contredit pas le contrat.</li>
+      <li><strong>Extraire la version publique (marketing, deux jours).</strong> Retirez les détails sensibles et préparez la page web décrite en partie 7.</li>
+      <li><strong>Fixer la révision (RSSI, une heure).</strong> Inscrivez une date annuelle dans l'agenda et les événements qui imposent une mise à jour anticipée&nbsp;: nouvel hébergeur, nouveau sous-traitant, incident majeur.</li>
+    </ol>
+
+    <p>Le choix entre un socle commun et un PAS par client dépend du service. Un logiciel identique pour tous appelle un document unique, complété par une annexe. Une prestation sur mesure justifie un PAS propre à chaque contrat.</p>
+
+    <h2 id="ch6">6. La clause «&nbsp;incidents&nbsp;», réécrite</h2>
+
+    <p>Le passage sur les incidents est un bon test, car il oblige à donner un délai, un canal et un responsable. Les deux versions ont été rédigées pour cet article, au nom d'un éditeur fictif.</p>
+
+    <div class="callout">
+      <p><strong>Avant.</strong> «&nbsp;En cas d'incident, nos équipes réactives mettent tout en œuvre pour informer le client dans les meilleurs délais, conformément aux standards du marché.&nbsp;»</p>
+      <p><strong>Après.</strong> «&nbsp;Tout incident qui touche les données du client ou interrompt le service est notifié au contact sécurité du client, par e-mail puis par téléphone, au plus tard [24] heures après sa qualification par notre RSSI. Le message décrit les faits, les données touchées et les actions déjà engagées. Un rapport écrit suit sous [10] jours ouvrés. Procédure en vigueur&nbsp;: version [3.1] du [date].&nbsp;»</p>
+    </div>
+
+    <p>Remplacez les crochets par des valeurs que vos équipes tiennent déjà. Trois documents publics montrent que cette précision est possible, sans que cela préjuge de la sécurité réelle de ces entreprises&nbsp;:</p>
+
+    <ul>
+      <li><strong>SBS, logiciels bancaires&nbsp;:</strong> son PAS de 2026 annonce une notification au client sous 24 heures au maximum après qualification de l'incident et donne une adresse e-mail réservée à ces échanges.</li>
+      <li><strong>Infomaniak, hébergeur&nbsp;:</strong> le document, daté du 13 mai 2025, affiche l'historique de ses versions et les activités couvertes par son certificat ISO&nbsp;27001, la norme internationale de gestion de la sécurité de l'information.</li>
+      <li><strong>Hector, logiciel de gestion d'actifs&nbsp;:</strong> le PAS du 10 janvier 2025 précise une sauvegarde quotidienne des données clients, conservée de 7 à 30 jours, et nomme son hébergeur.</li>
+    </ul>
+
+    <h2 id="ch7">7. Que publier, que garder sous accord de confidentialité&nbsp;?</h2>
+
+    <p>Publiez ce qui aide un acheteur à vous retenir&nbsp;; réservez ce qui aiderait un attaquant. Google sait indexer un PDF, mais une page web se lit mieux sur un téléphone, se met à jour sans changer de fichier et peut guider le visiteur vers un contact.</p>
+
+    <table>
+      <thead>
+        <tr><th>Information</th><th>Page publique</th><th>Sous accord de confidentialité</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Certifications</td><td>Norme, périmètre, validité</td><td>Certificat détaillé, déclaration d'applicabilité</td></tr>
+        <tr><td>Tests d'intrusion</td><td>Fréquence, date du dernier test</td><td>Synthèse du rapport</td></tr>
+        <tr><td>Hébergement</td><td>Pays, nom de l'hébergeur</td><td>Schéma d'architecture</td></tr>
+        <tr><td>Incidents</td><td>Délai d'alerte, canal, contact</td><td>Procédure complète</td></tr>
+        <tr><td>Fin de contrat</td><td>Formats d'export, délai de restitution</td><td>Plan de réversibilité du client</td></tr>
+      </tbody>
+    </table>
+
+    <p>La page peut suivre un plan simple&nbsp;: un titre qui associe «&nbsp;plan d'assurance sécurité&nbsp;» au nom de votre produit, un résumé de cinq lignes avec la date de révision, une section par ligne du tableau, les questions fréquentes des acheteurs, puis un formulaire court pour demander le document complet. Reliez-la à vos pages produit et à vos articles sur la sécurité&nbsp;: dans le <a href="/articles/article-seo-cybersecurite-prestataire.html">référencement d'un prestataire de cybersécurité</a>, une page de preuve isolée du reste du site a peu de chances d'être trouvée.</p>
+
+    <p>Autour d'elle, quelques <a href="/service-articles-seo">articles de longue traîne</a> peuvent traiter les questions voisines&nbsp;: la différence entre un PAS et un certificat, la clause d'audit ou la fin de contrat. Si le sujet pèse lourd dans vos ventes, un <a href="/service-livres-blancs">livre blanc sur l'évaluation des fournisseurs</a> peut attirer des liens, recueillir l'e-mail d'acheteurs qualifiés et servir de source aux assistants d'intelligence artificielle.</p>
+
+    <h2 id="ch8">8. Les phrases qui alertent un acheteur</h2>
+
+    <p>Un RSSI lit un PAS en cherchant ce qui manque. Voici cinq maladresses à corriger avant l'envoi.</p>
+
+    <ul>
+      <li><strong>«&nbsp;Nos centres de données sont certifiés.&nbsp;»</strong> S'il s'agit du certificat de l'hébergeur, dites-le. La CNIL conseille de vérifier le périmètre des certifications&nbsp;: une confusion risque d'être repérée.</li>
+      <li><strong>«&nbsp;Audit possible sur demande.&nbsp;»</strong> Indiquez le préavis, la fréquence et qui paie. Le guide de l'ANSSI recommande un délai de 15 jours pour annoncer une visite.</li>
+      <li><strong>«&nbsp;Sécurité de niveau militaire.&nbsp;»</strong> La formule ne se vérifie pas. Nommez plutôt la mesure et son périmètre.</li>
+      <li><strong>Un engagement copié chez un concurrent.</strong> Une fois annexé au contrat, il devient le vôtre, pénalités comprises.</li>
+      <li><strong>Une page web et un PDF qui se contredisent.</strong> Donnez aux deux la même date de révision et le même responsable.</li>
+    </ul>
+
+    <h2 id="ch9">9. Vérifier les effets, répartir le travail</h2>
+
+    <p>Un PAS utile se reconnaît à la baisse des allers-retours avec les acheteurs. Comparez vos cinq dernières affaires aux cinq suivantes.</p>
+
+    <ul>
+      <li><strong>Délai de remise&nbsp;:</strong> nombre de jours entre la demande du client et l'envoi du PAS. Avec un socle à jour, visez moins de trois jours ouvrés.</li>
+      <li><strong>Questions de suivi&nbsp;:</strong> nombre de points réclamés après la première lecture.</li>
+      <li><strong>Recherche&nbsp;:</strong> affichages et clics obtenus sur «&nbsp;plan d'assurance sécurité&nbsp;» et sur votre nom, relevés dans Google Search Console à partir du troisième mois.</li>
+      <li><strong>Demandes du document complet&nbsp;:</strong> nombre de formulaires remplis par des entreprises qui correspondent à votre cible.</li>
+    </ul>
+
+    <p>Les engagements se décident en interne&nbsp;: personne d'autre ne peut promettre un délai à votre place. La mise en forme, la page et les articles demandent une plume habituée à la <a href="/articles/article-redaction-technique-cybersecurite.html">rédaction technique en cybersécurité</a>. Gardez tout dans l'équipe si le RSSI dispose de trois jours et si le marketing sait construire une page pour Google. Cherchez de l'aide si le document attend depuis plusieurs mois.</p>
+
+    <div class="conclusion-box">
+      <p><strong>L'essentiel&nbsp;:</strong> un plan d'assurance sécurité précis sert deux lecteurs, le client qui va signer et l'acheteur qui vous découvre. Commencez par les huit points de contrôle, puis remplissez la matrice avec une affaire en cours.</p>
+      <p>Pour la partie visible, envoyez l'adresse de votre page sécurité, ou la liste de vos preuves si elle n'existe pas encore&nbsp;: le diagnostic indique les recherches à viser et les informations à ajouter.</p>
+      <a href="/devis" class="final-cta">Demander le diagnostic de votre page sécurité →</a>
+    </div>
+
+    <!-- lexique:debut -->
+    <div class="lexique" style="margin:40px 0 8px;padding:22px 26px 16px;background:#F4F7FC;border:1px solid #DCE5F3;border-radius:14px;font-size:15px;line-height:1.55;color:#33415C">
+      <p style="margin:0 0 12px;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#1A56DB">Sigles utilisés dans cet article</p>
+      <dl style="margin:0;overflow:hidden">
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">ANSSI</dt><dd style="margin:0 0 7px 96px">Agence nationale de la sécurité des systèmes d&#x27;information</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">CNIL</dt><dd style="margin:0 0 7px 96px">Commission nationale de l&#x27;informatique et des libertés</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">DORA</dt><dd style="margin:0 0 7px 96px">règlement européen sur la résilience opérationnelle numérique du secteur financier</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">NIS2</dt><dd style="margin:0 0 7px 96px">directive européenne sur la cybersécurité</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">PAS</dt><dd style="margin:0 0 7px 96px">plan d&#x27;assurance sécurité</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">RGPD</dt><dd style="margin:0 0 7px 96px">règlement général sur la protection des données</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">RSSI</dt><dd style="margin:0 0 7px 96px">responsable de la sécurité des systèmes d&#x27;information</dd>
+      </dl>
+    </div>
+    <!-- lexique:fin -->
+    <h2 id="faq">Questions fréquentes</h2>
+
+    <div class="faq-item">
+      <h3>Qu'est-ce qu'un plan d'assurance sécurité&nbsp;?</h3>
+      <p>C'est un document dans lequel un prestataire informatique décrit les mesures de sécurité qu'il s'engage à appliquer pour un client. L'ANSSI recommande de l'annexer au contrat.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Où trouver un modèle de plan d'assurance sécurité de l'ANSSI&nbsp;?</h3>
+      <p>Le guide de l'ANSSI sur l'externalisation, publié en décembre 2010, contient un plan type en onze parties. Sa structure reste utile, mais certaines références juridiques ont vieilli&nbsp;: ajoutez le RGPD (règlement général sur la protection des données) et, selon vos clients, NIS2 ou DORA.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Quelle différence entre un PAS et la certification ISO&nbsp;27001&nbsp;?</h3>
+      <p>La certification ISO&nbsp;27001 atteste, après un audit externe, qu'une organisation gère la sécurité de l'information selon la norme, sur un périmètre donné. Le PAS décrit les mesures promises à un client pour un service précis. Le certificat peut servir de preuve dans le PAS, mais il ne le remplace pas.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Comment dit-on plan d'assurance sécurité en anglais&nbsp;?</h3>
+      <p>L'expression <em>Security Management Plan</em> est employée par certains éditeurs, dont SBS, pour la version anglaise de leur PAS. Précisez dès la première page qu'il s'agit d'un engagement contractuel.</p>
+    </div>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>ANSSI, «&nbsp;Externalisation des systèmes d'information&nbsp;: maîtriser les risques de l'infogérance&nbsp;» (définition du PAS, annexion au contrat, plan type en onze parties, audits), décembre 2010, <a href="https://messervices.cyber.gouv.fr/documents-guides/2010-12-03_Guide_externalisation.pdf" target="_blank" rel="nofollow noopener">messervices.cyber.gouv.fr</a></li>
+      <li>Arrêté du 18 septembre 2018 portant approbation du cahier des clauses simplifiées de cybersécurité (articles 1 et 1.3), version en ligne sur <a href="https://www.marche-public.fr/Marches-publics/Textes/Arretes/Arrete_2018_09_27_CCSC-ECOP1825228A.htm" target="_blank" rel="nofollow noopener">marche-public.fr</a></li>
+      <li>CNIL, fiche «&nbsp;Gérer la sous-traitance&nbsp;» consacrée à la sécurité des données, 14 mars 2024, <a href="https://cnil.fr/fr/securite-gerer-la-sous-traitance" target="_blank" rel="nofollow noopener">cnil.fr</a></li>
+      <li>INCYBER News, article sur le vote définitif de la loi Résilience (NIS2) par le Parlement, 16 décembre 2026, <a href="https://incyber.org/article/nis-2-le-parlement-francais-adopte-enfin-la-loi-resilience/" target="_blank" rel="nofollow noopener">incyber.org</a></li>
+      <li>Solutions Numériques, «&nbsp;NIS2&nbsp;: la loi Résilience définitivement adoptée, 15&nbsp;000 organisations concernées&nbsp;» (promulgation attendue, sous-traitance), 16 décembre 2026, <a href="https://www.solutions-numeriques.com/nis2-la-loi-resilience-definitivement-adoptee-15-000-organisations-concernees/" target="_blank" rel="nofollow noopener">solutions-numeriques.com</a></li>
+      <li>Sophos, «&nbsp;The Cybersecurity Trust Reality in 2026&nbsp;» (enquête Vanson Bourne, 5&nbsp;000 répondants, 17 pays), 2026, <a href="https://assets.sophos.com/X24WTUEQ/at/bhmx4pwtc5vz7scc97jjb4c9/sophos-the-cybersecurity-trust-reality-in-2026.pdf" target="_blank" rel="nofollow noopener">assets.sophos.com</a></li>
+      <li>SBS, «&nbsp;Plan d'Assurance Sécurité&nbsp;», service SaaS sur AWS, version 2026.1, <a href="https://sbs-software.com/wp-content/uploads/2026/03/SBS-SaaS-Security-Management-Plan_fr_v20022026.pdf" target="_blank" rel="nofollow noopener">sbs-software.com</a>, et page «&nbsp;Security Management Plans&nbsp;», <a href="https://sbs-software.com/security-management-plans/" target="_blank" rel="nofollow noopener">sbs-software.com</a></li>
+      <li>Infomaniak, «&nbsp;Plan d'assurance sécurité&nbsp;», version du 13 mai 2025, <a href="https://www.infomaniak.com/documents/security/Plan_Assurance_Securite.pdf" target="_blank" rel="nofollow noopener">infomaniak.com</a></li>
+      <li>Hector, «&nbsp;Plan Assurance Sécurité&nbsp;», mis à jour le 10 janvier 2025, <a href="https://hectorassetmanager.com/wp-content/uploads/security/hector-plan-assurance-securite.pdf" target="_blank" rel="nofollow noopener">hectorassetmanager.com</a></li>
+      <li>Google, documentation Search Central sur l'indexation des fichiers, dont les PDF (version de décembre 2026), <a href="https://developers.google.com/search/docs/crawling-indexing/indexable-file-types?hl=fr" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Ubersuggest (volume, difficulté) et Google (requêtes suggérées) pour «&nbsp;plan d'assurance sécurité&nbsp;», France, 20 décembre 2026</li>
+    </ol>
+
+  <!-- maillage:debut -->
+<section class="maillage" aria-label="Articles liés">
+<style>
+.maillage{margin:44px 0 8px;padding-top:28px;border-top:1px solid #e2e8f0;font-family:inherit}
+.maillage h2{font-size:20px!important;font-weight:800;color:#0F1B3D;margin:0 0 16px!important}
+.mi-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.mi-carte{display:flex;flex-direction:column;gap:8px;border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;background:#fff;text-decoration:none!important;transition:border-color .2s,box-shadow .2s,transform .2s}
+.mi-carte:hover{border-color:#1A56DB;box-shadow:0 8px 24px rgba(26,86,219,.10);transform:translateY(-2px)}
+.mi-cat{font-size:10.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#1342b0}
+.mi-titre{font-size:14.5px;font-weight:700;line-height:1.4;color:#0F1B3D}
+.mi-lire{margin-top:auto;font-size:12px;color:#64748b}
+</style>
+<h2>À lire aussi</h2>
+<div class="mi-grille"><a class="mi-carte" href="/articles/article-nis2-france-entreprises-concernees.html"><span class="mi-cat">Cybersécurité</span><span class="mi-titre">NIS2 en France : entreprises concernées et plan d&#x27;action après le vote de la loi Résilience</span><span class="mi-lire">Lire l'article · 12 min</span></a><a class="mi-carte" href="/articles/article-livre-blanc-cybersecurite.html"><span class="mi-cat">Cybersécurité</span><span class="mi-titre">Livre blanc cybersécurité : publier un rapport de terrain que les RSSI citent</span><span class="mi-lire">Lire l'article · 12 min</span></a><a class="mi-carte" href="/articles/article-seo-cybersecurite-prestataire.html"><span class="mi-cat">Cybersécurité</span><span class="mi-titre">SEO cybersécurité : se faire trouver par les PME qui cherchent un prestataire</span><span class="mi-lire">Lire l'article · 12 min</span></a></div>
+</section>
+<!-- maillage:fin -->
+</main>
+
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h3>Sommaire</h3>
+      <div class="mini-toc">
+        <a href="#ch1">1. Le constat</a>
+        <a href="#ch2">2. Obligatoire ?</a>
+        <a href="#ch3">3. Huit contrôles</a>
+        <a href="#ch4">4. Le modèle</a>
+        <a href="#ch5">5. Trois semaines</a>
+        <a href="#ch6">6. Clause réécrite</a>
+        <a href="#ch7">7. Publier ou non</a>
+        <a href="#ch8">8. Phrases à éviter</a>
+        <a href="#ch9">9. Effets et rôles</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+    <div class="sidebar-card">
+      <div class="author-card">
+        <div class="author-avatar">GD</div>
+        <div>
+          <div class="author-name"><a href="/apropos" rel="author" style="color:inherit;text-decoration:none">Gora Dieme</a></div>
+          <div class="author-role">Fondateur · SEO tech B2B</div>
+        </div>
+      </div>
+    </div>
+    <div class="sidebar-card guide-card">
+      <h3>Être cité par les IA en B2B</h3>
+      <p>Livre blanc gratuit : vérifier ce que ChatGPT, Perplexity et Gemini disent de votre entreprise à un acheteur.</p>
+      <a href="/livres-blancs/visibilite-ia-b2b-guide.html" class="guide-btn">Télécharger le livre blanc</a>
+    </div>
+  </aside>
+</div>
+
+<div class="nl-band">
+  <div class="nl-band-inner">
+    <h2>📩 La newsletter SEO Tech B2B</h2>
+    <p>Chaque semaine, une stratégie actionnable et une opportunité SEO dans votre secteur.</p>
+    <div class="nl-band-form">
+      <input type="email" class="nl-band-input" id="nlBandEmail" placeholder="votre@email.com"/>
+      <button class="nl-band-btn" id="nlBandBtn" type="button">S'abonner →</button>
+    </div>
+    <p id="nlBandMsg" style="display:none;font-size:12px;color:#fff;margin-top:8px"></p>
+    <p class="nl-band-note">✓ Gratuit · ✓ Sans spam · ✓ Désabonnement en 1 clic</p>
+  </div>
+</div>
+
+<div class="cta-band">
+  <div class="cta-inner">
+    <div>
+      <h2>Du contenu qui performe, pas qui remplit des pages</h2>
+      <p>Vous voulez une stratégie de contenu sur mesure pour votre secteur tech B2B ? Parlons-en.</p>
+      <div class="cta-btns">
+        <button class="btn-white" onclick="window.location='/devis'">Obtenir un devis gratuit →</button>
+        <button class="btn-ghost-cta" onclick="window.location='/services'">Voir nos services →</button>
+      </div>
+    </div>
+    <div class="cta-checks">
+      <div class="cta-check"><span class="cta-ci">✓</span> Réponse sous 24h</div>
+      <div class="cta-check"><span class="cta-ci">✓</span> Audit SEO gratuit</div>
+      <div class="cta-check"><span class="cta-ci">✓</span> Sans engagement</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo"><div class="logo-box">TRD</div><div class="logo-text" style="color:#fff">TechRepair<span>Content</span></div></div>
+      <p>Rédaction SEO & technique pour entreprises SaaS, Tech et E-commerce.</p>
+    </div>
+    <div><h4>Navigation</h4><ul class="flinks"><li><a href="/">Accueil</a></li><li><a href="/apropos">À propos</a></li><li><a href="/services">Services</a></li><li><a href="/tarifs">Tarifs</a></li><li><a href="/secteurs">Secteurs</a></li><li><a href="/blog">Blog</a></li><li><a href="/livres-blancs/">Livres blancs</a></li></ul></div>
+    <div><h4>Ressources</h4><ul class="flinks"><li><a href="/agents-ia">Agents IA</a></li><li><a href="/visibilite-ia">Visibilité dans les IA</a></li><li><a href="/faq">FAQ</a></li><li><a href="/confidentialite">Confidentialité</a></li><li><a href="/mentions-legales">Mentions légales</a></li></ul></div>
+    <div>
+      <h4><a href="/devis" style="color:inherit;text-decoration:none" title="Nous contacter">Contact</a></h4>
+      <ul class="flinks"><li><a href="mailto:contact@techrepaircontent.com">contact@techrepaircontent.com</a></li><li><a href="/devis">Réponse sous 24h</a></li></ul>
+      <div class="fsocial"><a class="fsoc" href="https://www.linkedin.com/in/techrepair-content" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a class="fsoc" href="mailto:contact@techrepaircontent.com" aria-label="Email">✉</a></div><a class="ffollow" href="https://www.linkedin.com/company/techrepaircontent/" target="_blank" rel="noopener" aria-label="Suivre TechRepair Content sur LinkedIn"><span class="ffollow-in">in</span>Suivre sur LinkedIn</a>
+    </div>
+    <div><h4>Basé en France</h4><div style="font-size:22px">🇫🇷</div></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 TechRepair Content. Tous droits réservés.</span>
+    <span>Fait avec ❤️ en France</span>
+  </div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  });
+});
+
+const BREVO_FORM_ACTION = 'https://a41ce724.sibforms.com/serve/MUIFAEGqDW1rbNTL0uU5ym6Ux5qJ7TJpdETsCjqRumOCnr-gRU8IGKx8Ic-JLjScrVVWrJVx_YXawDF8ao6y5hYLPvy7h8UJCk3gg9gTHcTaNAWQzbjwLnHO6DPk_HzPb7XY28rHy9JtEMuP-euST6RZutJ_bWOfqZFEtI-UUs9G4HA-O5V8JPwb3jLz0jhwuISuUqZ3Iok5IEyYHg==';
+
+function subscribeToNewsletter(emailInput, msgEl, btnEl) {
+  const email = emailInput.value.trim();
+  const isValidEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  msgEl.style.display = 'block';
+  if (!isValidEmail) {
+    msgEl.style.color = '#dc2626';
+    msgEl.textContent = "Merci d'entrer une adresse email valide.";
+    return;
+  }
+  const formData = new FormData();
+  formData.append('EMAIL', email);
+  formData.append('email_address_check', '');
+  formData.append('locale', 'fr');
+  formData.append('html_type', 'simple');
+  fetch(BREVO_FORM_ACTION, { method: 'POST', mode: 'no-cors', body: formData }).catch(() => {});
+  msgEl.style.color = '#10b981';
+  msgEl.textContent = 'Merci ! Vérifiez votre boîte mail pour confirmer.';
+  btnEl.textContent = 'Inscription envoyée ✓';
+  btnEl.disabled = true;
+}
+
+const nlBandBtn = document.getElementById('nlBandBtn');
+nlBandBtn.addEventListener('click', () => {
+  subscribeToNewsletter(document.getElementById('nlBandEmail'), document.getElementById('nlBandMsg'), nlBandBtn);
+});
+</script>
+</body>
+</html>

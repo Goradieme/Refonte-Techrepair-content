@@ -1,0 +1,40 @@
+{
+  "slug": "plan-assurance-securite-modele",
+  "categorie": "cyber",
+  "date": "2026-12-20",
+  "titre": "Plan d'assurance sécurité : le modèle en 11 parties et la page qui le rend visible",
+  "titreSeo": "Plan d'assurance sécurité : modèle en 11 parties et exemple",
+  "h1": "Plan d'assurance sécurité : le modèle en 11 parties et la page qui le rend visible",
+  "filAriane": "Plan d'assurance sécurité",
+  "motCle": "plan d'assurance sécurité",
+  "metaDesc": "Plan d'assurance sécurité (PAS) : modèle en 11 parties d'après l'ANSSI, contrôle en 8 points, clause réécrite et page web à publier pour vos acheteurs.",
+  "extrait": "Les acheteurs réclament votre plan d'assurance sécurité et le cherchent sur Google. Contrôle en huit points, modèle en onze parties d'après l'ANSSI, clause « incidents » réécrite, et partage entre ce qui se publie et ce qui reste confidentiel.",
+  "image": "articles/plan-assurance-securite-modele-cover.jpg",
+  "imageAlt": "Plan d'assurance sécurité : un document de sécurité contrôlé et validé",
+  "sommaireCourt": {
+    "ch1": "1. Le constat",
+    "ch2": "2. Obligatoire ?",
+    "ch3": "3. Huit contrôles",
+    "ch4": "4. Le modèle",
+    "ch5": "5. Trois semaines",
+    "ch6": "6. Clause réécrite",
+    "ch7": "7. Publier ou non",
+    "ch8": "8. Phrases à éviter",
+    "ch9": "9. Effets et rôles",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Être cité par les IA en B2B",
+    "texte": "Livre blanc gratuit : vérifier ce que ChatGPT, Perplexity et Gemini disent de votre entreprise à un acheteur.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "articles-seo",
+  "pagesLiees": [
+    "/service-articles-seo",
+    "/secteur-cybersecurite",
+    "/devis"
+  ],
+  "remplacer": true
+}
