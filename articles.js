@@ -839,4 +839,17 @@ const ARTICLES = [
     motCle:   "plan d'assurance sécurité",
     metaDesc: "Plan d'assurance sécurité (PAS) : modèle en 11 parties d'après l'ANSSI, contrôle en 8 points, clause réécrite et page web à publier pour vos acheteurs."
   },
+  {
+    titre:    "Stratégie SEO international : lancer votre SaaS dans une nouvelle langue sans traduire à l'aveugle",
+    extrait:  "Votre site existe en anglais ou en allemand, mais les essais viennent toujours de France ? Contrôle en une heure, choix de l'architecture, hreflang, grille de priorisation des pages et brief de localisation pour lancer une langue en sept étapes.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-21",
+    categorie:"saas",
+    lecture:  "12 min",
+    lien:     "articles/article-strategie-seo-international-saas.html",
+    image:    "articles/strategie-seo-international-saas-cover.jpg",
+    slug:     "strategie-seo-international-saas",
+    motCle:   "stratégie SEO international",
+    metaDesc: "Stratégie SEO international pour un SaaS B2B : contrôle en une heure, sous-dossier ou domaine national, hreflang sans erreur, méthode en 7 étapes et modèles."
+  },
 ];
