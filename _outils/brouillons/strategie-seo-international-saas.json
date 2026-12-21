@@ -1,0 +1,39 @@
+{
+  "slug": "strategie-seo-international-saas",
+  "categorie": "saas",
+  "date": "2026-12-21",
+  "titre": "Stratégie SEO international : lancer votre SaaS dans une nouvelle langue sans traduire à l'aveugle",
+  "titreSeo": "Stratégie SEO international SaaS : méthode en 7 étapes",
+  "h1": "Stratégie SEO international : lancer votre SaaS dans une nouvelle langue sans traduire à l'aveugle",
+  "filAriane": "Stratégie SEO international",
+  "motCle": "stratégie SEO international",
+  "metaDesc": "Stratégie SEO international pour un SaaS B2B : contrôle en une heure, sous-dossier ou domaine national, hreflang sans erreur, méthode en 7 étapes et modèles.",
+  "extrait": "Votre site existe en anglais ou en allemand, mais les essais viennent toujours de France ? Contrôle en une heure, choix de l'architecture, hreflang, grille de priorisation des pages et brief de localisation pour lancer une langue en sept étapes.",
+  "image": "articles/strategie-seo-international-saas-cover.jpg",
+  "imageAlt": "Stratégie SEO international : un SaaS B2B qui se lance dans une nouvelle langue",
+  "sommaireCourt": {
+    "ch1": "1. Le constat",
+    "ch2": "2. Contrôle en une heure",
+    "ch3": "3. L'architecture",
+    "ch4": "4. Sept étapes",
+    "ch5": "5. Grille et brief",
+    "ch6": "6. Erreurs",
+    "ch7": "7. Indicateurs",
+    "ch8": "8. Qui produit",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Être cité par les IA en B2B",
+    "texte": "Livre blanc gratuit : vérifier ce que ChatGPT, Perplexity et Gemini disent de votre entreprise à un acheteur.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "strategie-ia",
+  "pagesLiees": [
+    "/service-strategie-ia",
+    "/secteur-saas",
+    "/devis"
+  ],
+  "remplacer": true
+}

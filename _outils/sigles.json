@@ -53,6 +53,10 @@
       "developpe": "logiciel de gestion de la relation client",
       "cle": "relation client"
     },
+    "ccTLD": {
+      "developpe": "domaine national de premier niveau",
+      "cle": "domaine national"
+    },
     "CMS": {
       "developpe": "système de gestion de contenu",
       "cle": "gestion de contenus?"
@@ -496,7 +500,7 @@
     "ONU",
     "WIPO",
     "CFDT",
-    "G2",
+    "G2", "CSA",
     "H1",
     "H2",
     "H3",
