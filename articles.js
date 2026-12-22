@@ -852,4 +852,17 @@ const ARTICLES = [
     motCle:   "stratégie SEO international",
     metaDesc: "Stratégie SEO international pour un SaaS B2B : contrôle en une heure, sous-dossier ou domaine national, hreflang sans erreur, méthode en 7 étapes et modèles."
   },
+  {
+    titre:    "Salon cybersécurité 2027 : les dates à retenir et les contenus qui remplissent l'agenda du stand",
+    extrait:  "Cyber Show Paris, Forum INCYBER, IT & Cybersecurity Meetings, Les Assises : les dates 2027 vérifiées, un bilan en cinq questions de votre dernier salon, un plan de dix semaines et trois modèles pour transformer un stand en rendez-vous.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-22",
+    categorie:"cyber",
+    lecture:  "12 min",
+    lien:     "articles/article-salon-cybersecurite-2027.html",
+    image:    "articles/salon-cybersecurite-2027-cover.jpg",
+    slug:     "salon-cybersecurite-2027",
+    motCle:   "salon cybersécurité 2027",
+    metaDesc: "Salon cybersécurité 2027 : dates vérifiées (Paris, Lille, Cannes, Monaco), bilan en 5 questions, plan de 10 semaines et modèles d'invitation et de relance."
+  },
 ];
