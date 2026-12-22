@@ -1,0 +1,39 @@
+{
+  "slug": "salon-cybersecurite-2027",
+  "categorie": "cyber",
+  "date": "2026-12-22",
+  "titre": "Salon cybersécurité 2027 : les dates à retenir et les contenus qui remplissent l'agenda du stand",
+  "titreSeo": "Salon cybersécurité 2027 : dates et plan de contenus",
+  "h1": "Salon cybersécurité 2027 : les dates à retenir et les contenus qui remplissent l'agenda du stand",
+  "filAriane": "Salon cybersécurité 2027",
+  "motCle": "salon cybersécurité 2027",
+  "metaDesc": "Salon cybersécurité 2027 : dates vérifiées (Paris, Lille, Cannes, Monaco), bilan en 5 questions, plan de 10 semaines et modèles d'invitation et de relance.",
+  "extrait": "Cyber Show Paris, Forum INCYBER, IT & Cybersecurity Meetings, Les Assises : les dates 2027 vérifiées, un bilan en cinq questions de votre dernier salon, un plan de dix semaines et trois modèles pour transformer un stand en rendez-vous.",
+  "image": "articles/salon-cybersecurite-2027-cover.jpg",
+  "imageAlt": "Salon cybersécurité 2027 : le calendrier des événements et des contenus d'un exposant",
+  "sommaireCourt": {
+    "ch1": "1. Le constat",
+    "ch2": "2. Les salons 2027",
+    "ch3": "3. Le bilan",
+    "ch4": "4. Dix semaines",
+    "ch5": "5. Le kit",
+    "ch6": "6. Erreurs",
+    "ch7": "7. Indicateurs",
+    "ch8": "8. Interne ou non",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Relancer les contacts d'un salon",
+    "texte": "Livre blanc gratuit : agents IA pour le marketing B2B, méthode, cas vérifiés et coûts réels.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "livres-blancs",
+  "pagesLiees": [
+    "/service-livres-blancs",
+    "/secteur-cybersecurite",
+    "/devis"
+  ],
+  "remplacer": true
+}

@@ -460,6 +460,14 @@
     "PAS": {
       "developpe": "plan d'assurance sécurité",
       "cle": "plans? d assurance securite"
+    },
+    "FIC": {
+      "developpe": "Forum international de la cybersécurité",
+      "cle": "forum international de la cybersecurite"
+    },
+    "ECW": {
+      "developpe": "European Cyber Week",
+      "cle": "european cyber week"
     }
   },
   "ignorer": [
@@ -500,7 +508,8 @@
     "ONU",
     "WIPO",
     "CFDT",
-    "G2", "CSA",
+    "G2",
+    "CSA",
     "H1",
     "H2",
     "H3",
