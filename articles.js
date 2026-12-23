@@ -769,7 +769,7 @@ const ARTICLES = [
     categorie:"cyber",
     lecture:  "12 min",
     lien:     "articles/article-livre-blanc-cybersecurite.html",
-    image:    "articles/livre-blanc-cybersecurite-cover-v2.jpg",
+    image:    "articles/livre-blanc-cybersecurite-cover-v3.jpg",
     slug:     "livre-blanc-cybersecurite",
     motCle:   "livre blanc cybersécurité",
     metaDesc: "Livre blanc cybersécurité : transformer vos données d'intervention en rapport de terrain en sept étapes, l'anonymiser, le mettre en ligne et mesurer ses effets."
@@ -782,7 +782,7 @@ const ARTICLES = [
     categorie:"fintech",
     lecture:  "12 min",
     lien:     "articles/article-agence-seo-assurance.html",
-    image:    "articles/agence-seo-assurance-cover-v2.jpg",
+    image:    "articles/agence-seo-assurance-cover-v3.jpg",
     slug:     "agence-seo-assurance",
     motCle:   "agence SEO assurance",
     metaDesc: "Agence SEO assurance : diagnostic, sélection en 5 étapes, grille sur 100 points et clauses de contrat pour un assureur en ligne ou un courtier digital."
@@ -795,7 +795,7 @@ const ARTICLES = [
     categorie:"seo",
     lecture:  "12 min",
     lien:     "articles/article-landing-page-livre-blanc.html",
-    image:    "articles/landing-page-livre-blanc-cover.jpg",
+    image:    "articles/landing-page-livre-blanc-cover-v2.jpg",
     slug:     "landing-page-livre-blanc",
     motCle:   "landing page livre blanc",
     metaDesc: "Landing page livre blanc : contrôle en 30 minutes, plan type en 9 blocs, indexation du PDF, formulaire conforme et exemple avant / après pour le B2B."
