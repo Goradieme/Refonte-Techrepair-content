@@ -795,7 +795,7 @@ const ARTICLES = [
     categorie:"seo",
     lecture:  "12 min",
     lien:     "articles/article-landing-page-livre-blanc.html",
-    image:    "articles/landing-page-livre-blanc-cover.jpg",
+    image:    "articles/landing-page-livre-blanc-cover-v2.jpg",
     slug:     "landing-page-livre-blanc",
     motCle:   "landing page livre blanc",
     metaDesc: "Landing page livre blanc : contrôle en 30 minutes, plan type en 9 blocs, indexation du PDF, formulaire conforme et exemple avant / après pour le B2B."
