@@ -1,0 +1,205 @@
+    <p class="intro-lead">La documentation d'une API (interface de programmation applicative, c'est-à-dire la porte d'entrée par laquelle un logiciel en appelle un autre) est l'ensemble des pages qui expliquent à un développeur comment s'authentifier, envoyer une requête, lire la réponse et traiter une erreur. Pour une fintech qui vend une API de paiement, d'open banking (l'accès aux données de comptes bancaires que la deuxième directive sur les services de paiement, la DSP2, ouvre aux prestataires agréés) ou de Banking-as-a-Service (des services bancaires intégrés dans le produit d'un client), la <strong>documentation API fintech</strong> joue un double rôle&nbsp;: c'est le manuel d'intégration, mais aussi la première chose qu'un directeur technique ouvre quand il compare plusieurs prestataires, souvent avant tout appel commercial.</p>
+
+    <p>Le problème se voit dans les recherches&nbsp;: le développeur tape le nom de votre marque suivi de «&nbsp;documentation API&nbsp;», puis tombe sur une page de connexion, une référence générée automatiquement sans mode d'emploi ou un fil de discussion sur GitHub. Voici un diagnostic en deux heures, une architecture en quatre types de pages, une méthode en sept étapes, un gabarit de guide et les indicateurs qui relient la documentation aux contrats signés.</p>
+
+    <div class="key-points">
+      <p class="bloc-titre">Points clés</p>
+      <ul>
+        <li><strong>La documentation est un argument de vente&nbsp;:</strong> dans l'enquête State of the API 2025 de Postman, 55&nbsp;% des répondants disent se heurter à une documentation incohérente, un défaut qu'un acheteur technique repère vite.</li>
+        <li><strong>Ce que Google ne voit pas n'existe pas&nbsp;:</strong> un portail derrière une connexion ou affiché uniquement en JavaScript peut rester absent des résultats sur les requêtes de marque.</li>
+        <li><strong>Quatre types de pages, quatre besoins&nbsp;:</strong> tutoriel, guide pratique, référence et explication répondent à des questions différentes&nbsp;; mélanger les quatre rend chaque page plus difficile à trouver et à suivre.</li>
+        <li><strong>La conformité s'écrit aussi dans la documentation&nbsp;:</strong> statut réglementaire, authentification forte et consentement doivent y être décrits avec exactitude, sans promesse que le prestataire ne peut pas tenir.</li>
+      </ul>
+    </div>
+
+    <div class="toc-box">
+      <p class="bloc-titre">📋 Sommaire</p>
+      <ol>
+        <li><a href="#ch1">Une API que personne ne trouve ne se vend pas</a></li>
+        <li><a href="#ch2">Votre documentation est-elle visible&nbsp;? Le diagnostic en deux heures</a></li>
+        <li><a href="#ch3">Que doit contenir une documentation API fintech&nbsp;?</a></li>
+        <li><a href="#ch4">Sept étapes pour ouvrir, structurer et réécrire</a></li>
+        <li><a href="#ch5">Le gabarit d'un guide pratique, avec un exemple réécrit</a></li>
+        <li><a href="#ch6">Les pièges qui ruinent une refonte de documentation</a></li>
+        <li><a href="#ch7">Comment savoir si la documentation aide à signer&nbsp;?</a></li>
+        <li><a href="#ch8">Écrire en interne ou faire appel à un rédacteur technique&nbsp;?</a></li>
+      </ol>
+    </div>
+
+    <h2 id="ch1">1. Une API que personne ne trouve ne se vend pas</h2>
+
+    <p>Dans la vente d'une API, le développeur évalue seul, bien souvent avant tout échange avec un commercial&nbsp;: une documentation absente des résultats de recherche ou difficile à suivre fait perdre l'opportunité sans que l'équipe commerciale le sache. Les symptômes sont reconnaissables.</p>
+
+    <ul>
+      <li>Sur Google, la requête «&nbsp;votre marque + documentation API&nbsp;» renvoie la page de connexion du tableau de bord, un dépôt GitHub ou un comparatif écrit par un concurrent.</li>
+      <li>Les tickets d'intégration posent des questions déjà traitées mais introuvables&nbsp;: rembourser partiellement, interpréter un refus de la banque, tester l'authentification forte.</li>
+      <li>Faute de guides publics, les commerciaux envoient des PDF.</li>
+    </ul>
+
+    <p>L'enquête State of the API 2025 de Postman, menée auprès de plus de 5&nbsp;700 développeurs, architectes et dirigeants, relève que 55&nbsp;% d'entre eux peinent avec une documentation incohérente et 34&nbsp;% n'arrivent pas à trouver des API qui existent pourtant. Pour les <a href="/secteur-fintech">fintechs de paiement et d'open banking</a>, l'enjeu est plus fort encore&nbsp;: l'intégrateur engage la sécurité des fonds de ses propres clients, et il lit la documentation comme une preuve de sérieux.</p>
+
+    <div class="stat-row">
+      <div class="stat"><b>55&nbsp;%</b><span>des répondants peinent avec une documentation incohérente (Postman, State of the API 2025, plus de 5&nbsp;700 répondants)</span></div>
+      <div class="stat"><b>34&nbsp;%</b><span>n'arrivent pas à trouver des API qui existent déjà (Postman, State of the API 2025)</span></div>
+      <div class="stat"><b>480</b><span>recherches mensuelles de «&nbsp;documentation API&nbsp;» en France (Ubersuggest, mesure du 23&nbsp;décembre 2026)</span></div>
+    </div>
+
+    <h2 id="ch2">2. Votre documentation est-elle visible&nbsp;? Le diagnostic en deux heures</h2>
+
+    <p>Avant de toucher au texte, vérifiez ce que Google et un développeur pressé voient réellement. Un binôme marketing et développement suffit&nbsp;; aucun outil payant n'est nécessaire.</p>
+
+    <div class="table-wrap" style="overflow-x:auto;max-width:calc(100vw - 40px)">
+    <table>
+      <thead>
+        <tr><th>Contrôle</th><th>Comment le faire</th><th>Signal d'alerte</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Pages indexées</td><td>Taper <code>site:docs.votredomaine.fr</code> dans Google, puis ouvrir le rapport «&nbsp;Pages&nbsp;» (rubrique Indexation) de la Search Console</td><td>Moins de pages indexées que de pages publiées, ou seulement la page d'accueil</td></tr>
+        <tr><td>Rendu sans JavaScript</td><td>Désactiver JavaScript dans le navigateur et recharger un guide</td><td>Page blanche ou menu seul</td></tr>
+        <tr><td>Requêtes de marque</td><td>Chercher «&nbsp;marque documentation API&nbsp;», «&nbsp;marque API remboursement&nbsp;», «&nbsp;marque webhook&nbsp;»</td><td>Un tiers (forum, concurrent, ancien domaine) apparaît avant vous</td></tr>
+        <tr><td>Répartition des pages</td><td>Classer chaque page&nbsp;: tutoriel, guide, référence ou explication</td><td>Plus de 80&nbsp;% de référence générée, aucun guide</td></tr>
+        <tr><td>Premier appel</td><td>Demander à un développeur extérieur au projet de réussir un premier appel en environnement de test, chronomètre en main</td><td>Plus d'une heure, ou recours obligatoire au support</td></tr>
+        <tr><td>Tickets d'intégration</td><td>Relire les 30 derniers tickets étiquetés «&nbsp;intégration&nbsp;»</td><td>Plus d'un tiers des réponses existent déjà dans la documentation</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>Google explique qu'il traite les applications JavaScript en trois phases (exploration, affichage, indexation) et qu'une page peut attendre dans une file d'attente avant d'être affichée&nbsp;; il recommande toujours l'affichage côté serveur ou le pré-affichage.</p>
+
+    <h2 id="ch3">3. Que doit contenir une documentation API fintech&nbsp;?</h2>
+
+    <p>Une documentation API fintech complète combine quatre types de pages, chacun répondant à un besoin distinct&nbsp;: apprendre, accomplir une tâche, vérifier un détail technique, comprendre le fonctionnement. Ce découpage reprend le cadre Diátaxis, conçu par Daniele Procida et adopté en 2021 par Canonical pour sa propre documentation.</p>
+
+    <div class="table-wrap" style="overflow-x:auto;max-width:calc(100vw - 40px)">
+    <table>
+      <thead>
+        <tr><th>Type de page</th><th>Question du développeur</th><th>Exemples en fintech</th><th>Requêtes visées</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Tutoriel</td><td>Comment démarrer&nbsp;?</td><td>Encaisser un premier paiement en environnement de test en quinze minutes</td><td>marque + API + démarrer</td></tr>
+        <tr><td>Guide pratique</td><td>Comment réaliser cette opération&nbsp;?</td><td>Rembourser partiellement, gérer un échec d'authentification forte, rapprocher les virements reçus</td><td>rembourser un paiement par API, webhook paiement</td></tr>
+        <tr><td>Référence</td><td>Quel est le paramètre exact&nbsp;?</td><td>Points d'accès, champs, codes d'erreur, limites de requêtes</td><td>marque + code erreur, marque + endpoint</td></tr>
+        <tr><td>Explication</td><td>Pourquoi cela fonctionne ainsi&nbsp;?</td><td>Cycle de vie d'un paiement, consentement en open banking, idempotence des requêtes</td><td>authentification forte API, consentement DSP2</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>Le secteur ajoute trois pages&nbsp;: le statut réglementaire (agrément, autorité de contrôle, numéro au registre), la sécurité (authentification, chiffrement, gestion des clés, sans détail exploitable) et un journal des modifications daté. Pour les prestataires qui tiennent des comptes de paiement, publier un résumé est même une obligation&nbsp;: l'article&nbsp;30 du règlement délégué 2018/389 de la Commission européenne, pris en application de la DSP2, leur impose de fournir gratuitement, sur demande des prestataires autorisés, la documentation technique de leurs interfaces d'accès et d'en publier un résumé sur leur site internet. Les règles d'accès aux comptes pourraient encore évoluer avec le <a href="/articles/article-dsp3-psr-fintechs-preparer.html">règlement sur les services de paiement (PSR) et la DSP3</a>&nbsp;: une page explicative datée se met à jour plus facilement qu'un PDF envoyé aux clients.</p>
+
+    <h2 id="ch4">4. Sept étapes pour ouvrir, structurer et réécrire</h2>
+
+    <p>Prévoyez de six à huit semaines pour une API d'une cinquantaine de points d'accès. La référence générée depuis la spécification OpenAPI (le format standard qui décrit une API) reste la base&nbsp;; l'effort porte sur ce qui l'entoure.</p>
+
+    <ol class="etapes">
+      <li><strong>Inventorier (semaine 1, chef de produit et développeur, une journée).</strong> Lister chaque page, son type, sa dernière modification et le nombre de tickets qui la concernent. Un tableur suffit.</li>
+      <li><strong>Séparer le public du privé (semaine 1, responsable sécurité).</strong> Les clés, les données de test des clients et les tableaux de bord restent derrière la connexion&nbsp;; tout le reste (guides, référence, explications) devient public.</li>
+      <li><strong>Rendre les pages lisibles par Google (semaines 2 et 3, développeur).</strong> Générer des pages HTML statiques avec un outil comme Docusaurus, Redocly ou Mintlify, donner à chaque page une URL stable et un titre unique, publier un plan du site.</li>
+      <li><strong>Écrire la page d'entrée et le tutoriel de démarrage (semaine 3, rédacteur et développeur).</strong> La page d'entrée dit en trois phrases ce que fait l'API, pour qui, et sous quel statut réglementaire&nbsp;; le tutoriel mène au premier appel réussi.</li>
+      <li><strong>Réécrire les dix guides les plus consultés (semaines 4 à 6).</strong> Partir des tickets et des requêtes de marque relevées au diagnostic&nbsp;; un titre par tâche, formulé comme la recherche («&nbsp;Rembourser partiellement un paiement&nbsp;»).</li>
+      <li><strong>Faire relire par la conformité (semaine 6, une demi-journée).</strong> Vérifier chaque mention de l'agrément, de la protection des fonds et de l'authentification forte, avec la même exigence que pour les <a href="/articles/article-contenu-seo-fintech-ymyl.html">contenus financiers</a> que Google range parmi les sujets YMYL (Your Money or Your Life, les sujets qui touchent à l'argent ou à la santé).</li>
+      <li><strong>Organiser la maintenance (semaines 7 et 8).</strong> Un responsable nommé par page, une revue à chaque version de l'API, un journal des modifications publié le jour même.</li>
+    </ol>
+
+    <div class="callout">
+      <p><strong>Le critère qui tranche&nbsp;:</strong> toute page utilisable sans compte doit être ouverte, indexable et titrée comme une recherche&nbsp;; une page qui n'a de sens qu'avec les données d'un client reste privée.</p>
+    </div>
+
+    <h2 id="ch5">5. Le gabarit d'un guide pratique, avec un exemple réécrit</h2>
+
+    <p>C'est souvent le guide pratique qui attire les recherches les plus précises et évite le plus de tickets. Ce gabarit, rédigé pour cet article, peut être repris sans modification dans n'importe quel outil de documentation.</p>
+
+    <div class="callout">
+      <p><strong>Gabarit de guide pratique (API de paiement)</strong></p>
+      <ul>
+        <li><strong>Titre&nbsp;:</strong> un verbe et la tâche, comme dans la recherche («&nbsp;Rembourser partiellement un paiement par carte&nbsp;»).</li>
+        <li><strong>Réponse en deux phrases&nbsp;:</strong> le point d'accès à appeler et la condition principale (délai, statut du paiement).</li>
+        <li><strong>Prérequis&nbsp;:</strong> clé d'API, environnement (test ou production), droits nécessaires.</li>
+        <li><strong>Étapes numérotées&nbsp;:</strong> une requête par étape, avec un exemple de code et la réponse attendue.</li>
+        <li><strong>Erreurs fréquentes&nbsp;:</strong> codes d'erreur, cause probable, correction.</li>
+        <li><strong>Contraintes réglementaires&nbsp;:</strong> ce que la DSP2 ou l'agrément impose à cette étape, en une ou deux phrases appuyées sur le texte applicable.</li>
+        <li><strong>Pied de page&nbsp;:</strong> liens vers la référence et l'explication, date de vérification, version de l'API.</li>
+      </ul>
+    </div>
+
+    <h3>Avant et après&nbsp;: une introduction réécrite</h3>
+
+    <p>Exemple fictif, écrit pour l'article. <em>Avant&nbsp;:</em> «&nbsp;POST /refunds. Crée un objet refund. Voir la référence.&nbsp;» Aucune recherche ne mène à cette page, et les conditions restent à deviner.</p>
+
+    <p><em>Après&nbsp;:</em> «&nbsp;Pour rembourser tout ou partie d'un paiement par carte, appelez POST /refunds avec l'identifiant du paiement et le montant à rendre. Le remboursement n'est possible que sur un paiement capturé, dans les 180 jours qui suivent&nbsp;; au-delà, la requête renvoie l'erreur <code>refund_window_expired</code>.&nbsp;» Le délai de 180 jours est ici une valeur d'exemple&nbsp;: indiquez celui de votre contrat. La phrase répond, nomme la contrainte et annonce l'erreur&nbsp;: un moteur de recherche peut la reprendre telle quelle.</p>
+
+    <h2 id="ch6">6. Les pièges qui ruinent une refonte de documentation</h2>
+
+    <p>La plupart des refontes échouent pour des raisons d'organisation plutôt que de technique&nbsp;:</p>
+
+    <ul>
+      <li><strong>Isoler le portail&nbsp;:</strong> sans lien depuis le site commercial, il ne profite pas de l'autorité du site principal. Reliez-le depuis les pages produit, la tarification et le pied de page.</li>
+      <li><strong>Confondre référence et guide&nbsp;:</strong> une référence générée ne dit ni dans quel ordre appeler les points d'accès ni que faire en cas de refus.</li>
+      <li><strong>Promettre au lieu de décrire&nbsp;:</strong> «&nbsp;100&nbsp;% sécurisé&nbsp;» inquiète un responsable sécurité&nbsp;; décrivez les mécanismes et citez l'agrément.</li>
+      <li><strong>Changer les URL sans redirection&nbsp;:</strong> chaque migration d'outil fait alors perdre les positions acquises.</li>
+      <li><strong>Laisser la documentation sans responsable&nbsp;:</strong> sans relecture à chaque version, elle dérive, et l'incohérence relevée par Postman s'installe. Le <a href="/articles/article-base-de-connaissances-saas-seo.html">centre d'aide d'un éditeur de logiciel</a> obéit à la même règle&nbsp;: une page par tâche, un propriétaire par page.</li>
+    </ul>
+
+    <h2 id="ch7">7. Comment savoir si la documentation aide à signer&nbsp;?</h2>
+
+    <p>Trois niveaux se mesurent&nbsp;: visibilité, usage et ventes. Le bilan se fait au bout d'un trimestre&nbsp;: Google doit d'abord explorer, puis indexer les nouvelles pages.</p>
+
+    <div class="table-wrap" style="overflow-x:auto;max-width:calc(100vw - 40px)">
+    <table>
+      <thead>
+        <tr><th>Niveau</th><th>Indicateur</th><th>Où le lire</th><th>Seuil réaliste</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Visibilité</td><td>Pages indexées et impressions sur les requêtes de marque + documentation</td><td>Search Console</td><td>Toutes les pages publiques indexées&nbsp;; votre domaine en tête sur vos requêtes de marque</td></tr>
+        <tr><td>Visibilité</td><td>Requêtes de tâches (rembourser, webhook, code d'erreur)</td><td>Search Console, avec un filtre sur le dossier /docs</td><td>Des impressions qui progressent d'un mois sur l'autre</td></tr>
+        <tr><td>Usage</td><td>Délai avant le premier appel réussi</td><td>Journaux de l'environnement de test</td><td>Moins de trente minutes pour un nouveau compte</td></tr>
+        <tr><td>Usage</td><td>Tickets d'intégration par nouveau client</td><td>Outil de support</td><td>En baisse après la réécriture des guides</td></tr>
+        <tr><td>Ventes</td><td>Comptes de test ouverts depuis la documentation, opportunités où le prospect l'a consultée</td><td>CRM, paramètres de campagne sur les liens</td><td>Suivi trimestriel, comparé à la période précédente</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <p>Le dernier indicateur suppose de relier le CRM (logiciel de gestion de la relation client) aux visites de la documentation, par exemple en enregistrant la page d'origine à l'ouverture d'un compte de test.</p>
+
+    <h2 id="ch8">8. Écrire en interne ou faire appel à un rédacteur technique&nbsp;?</h2>
+
+    <p>La référence revient aux développeurs, qui la génèrent depuis le code. Les guides et les explications demandent de tester l'API et d'écrire pour un développeur comme pour un acheteur.</p>
+
+    <p>Gardez la rédaction en interne si un développeur peut y consacrer une journée par semaine, avec un relecteur conformité disponible. Un rédacteur technique spécialisé se justifie si l'échéance est un lancement, si les guides doivent aussi apparaître sur des recherches précises, ou si personne ne peut les maintenir. Des <a href="/service-articles-seo">articles de fond optimisés pour le référencement naturel</a> peuvent alors prolonger la documentation sur le site commercial&nbsp;: comparatifs d'API, explications réglementaires, cas d'intégration. Un livre blanc technique, sur l'authentification forte ou l'open banking par exemple, peut à son tour attirer des liens, nourrir des articles satellites et recueillir l'adresse e-mail des directeurs techniques intéressés&nbsp;: c'est le rôle d'un <a href="/service-livres-blancs">livre blanc B2B</a> (vente entre entreprises) bien construit. Les <a href="/livres-blancs/visibilite-ia-b2b-guide.html">moteurs de réponse comme ChatGPT</a> puisent, eux aussi, dans ces pages publiques.</p>
+
+    <div class="conclusion-box">
+      <p><strong>En résumé&nbsp;:</strong> une documentation API fintech qui vend est publique pour tout ce qui ne contient pas de secret, rendue en HTML lisible par Google, découpée en tutoriels, guides, référence et explications, relue par la conformité et tenue à jour par un responsable nommé. Commencez par le diagnostic de deux heures&nbsp;: il désigne les dix pages à réécrire en premier.</p>
+      <p>Envoyez l'adresse de votre portail développeur et vos trois requêtes de marque prioritaires&nbsp;: le diagnostic gratuit indique ce que Google voit, les guides manquants et l'ordre des chantiers.</p>
+      <a href="/devis" class="final-cta">Demander le diagnostic de votre documentation →</a>
+    </div>
+
+    <h2 id="faq">Questions fréquentes</h2>
+
+    <div class="faq-item">
+      <h3>Qu'est-ce qu'une bonne documentation API&nbsp;?</h3>
+      <p>Une bonne documentation API permet à un développeur de réussir un premier appel sans aide, puis de trouver la réponse à chaque tâche courante. Elle combine un tutoriel de démarrage, des guides par tâche, une référence exacte et des explications de fonctionnement, toutes datées et tenues à jour.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Faut-il rendre sa documentation API publique&nbsp;?</h3>
+      <p>Oui pour tout ce qui ne contient pas de secret&nbsp;: guides, référence, explications et statut réglementaire. Les clés, les données de test des clients et les tableaux de bord restent derrière une connexion. Une documentation fermée ne peut ni se classer sur Google ni être évaluée par un acheteur avant le premier rendez-vous.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Existe-t-il un exemple de documentation API à suivre&nbsp;?</h3>
+      <p>Plutôt qu'un portail à imiter, partez d'un modèle de page&nbsp;: titre formulé comme une tâche, réponse en deux phrases, prérequis, étapes avec exemples de code, erreurs fréquentes et date de vérification. Le gabarit proposé plus haut suit cette structure.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Swagger suffit-il pour documenter une API&nbsp;?</h3>
+      <p>Swagger et la spécification OpenAPI permettent de produire une référence fiable et à jour, ce qui est indispensable. Ils ne disent pas dans quel ordre appeler les points d'accès, ni comment traiter un refus ou une authentification forte&nbsp;: ces guides s'écrivent à part.</p>
+    </div>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>Postman, «&nbsp;2025 State of the API Report&nbsp;» (plus de 5&nbsp;700 répondants&nbsp;; 55&nbsp;% gênés par une documentation incohérente, 34&nbsp;% incapables de trouver des API existantes&nbsp;; documentation et adoption), 2025, <a href="https://voyager.postman.com/doc/postman-state-of-the-api-report-2025.pdf" target="_blank" rel="nofollow noopener">voyager.postman.com</a></li>
+      <li>Postman, page de présentation de l'enquête State of the API 2025, consultée le 23&nbsp;décembre 2026, <a href="https://www.postman.com/state-of-api/2025/" target="_blank" rel="nofollow noopener">postman.com</a></li>
+      <li>Règlement délégué (UE) 2018/389 de la Commission complétant la directive (UE) 2015/2366 par des normes techniques de réglementation relatives à l'authentification forte du client et à des normes ouvertes communes et sécurisées de communication, article&nbsp;30 (documentation des interfaces, résumé publié sur le site internet), texte consulté le 23&nbsp;décembre 2026, <a href="https://www.legislation.gov.uk/eur/2018/389/chapter/V/section/2/data.htm" target="_blank" rel="nofollow noopener">legislation.gov.uk</a></li>
+      <li>Google Search Central, «&nbsp;Comprendre les bases du SEO JavaScript&nbsp;» (trois phases, file d'attente d'affichage, affichage côté serveur recommandé), consulté le 23&nbsp;décembre 2026, <a href="https://developers.google.com/search/docs/advanced/javascript/javascript-seo-basics?hl=fr" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Daniele Procida, «&nbsp;Diátaxis in five minutes&nbsp;» (tutoriels, guides pratiques, référence, explication), consulté le 23&nbsp;décembre 2026, <a href="https://www.diataxis.fr/start-here/" target="_blank" rel="nofollow noopener">diataxis.fr</a></li>
+      <li>Canonical, «&nbsp;Diátaxis, a new foundation for Canonical documentation&nbsp;», 15&nbsp;décembre 2021, <a href="https://canonical.com/blog/diataxis-a-new-foundation-for-canonical-documentation" target="_blank" rel="nofollow noopener">canonical.com</a></li>
+    </ol>
