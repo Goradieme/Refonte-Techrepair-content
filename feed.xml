@@ -5,8 +5,16 @@
     <link>https://www.techrepaircontent.com/blog</link>
     <description>Rédaction SEO et technique pour le SaaS, la tech et l'e-commerce.</description>
     <language>fr-FR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:58:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:58:31 GMT</lastBuildDate>
     <atom:link href="https://www.techrepaircontent.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Documentation API fintech : la rendre visible sur Google et convaincante pour les développeurs qui comparent</title>
+      <link>https://www.techrepaircontent.com/articles/article-documentation-api-fintech.html</link>
+      <guid isPermaLink="true">https://www.techrepaircontent.com/articles/article-documentation-api-fintech.html</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <description>Paiement, open banking, Banking-as-a-Service : un diagnostic en deux heures, une architecture en quatre types de pages, sept étapes pour ouvrir et réécrire le portail développeur, un gabarit de guide et les indicateurs qui relient la documentation aux contrats.</description>
+      <enclosure url="https://www.techrepaircontent.com/articles/documentation-api-fintech-cover.jpg" type="image/jpeg"/>
+    </item>
     <item>
       <title>Salon cybersécurité 2027 : les dates à retenir et les contenus qui remplissent l&#x27;agenda du stand</title>
       <link>https://www.techrepaircontent.com/articles/article-salon-cybersecurite-2027.html</link>

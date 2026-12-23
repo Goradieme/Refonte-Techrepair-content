@@ -865,4 +865,17 @@ const ARTICLES = [
     motCle:   "salon cybersécurité 2027",
     metaDesc: "Salon cybersécurité 2027 : dates vérifiées (Paris, Lille, Cannes, Monaco), bilan en 5 questions, plan de 10 semaines et modèles d'invitation et de relance."
   },
+  {
+    titre:    "Documentation API fintech : la rendre visible sur Google et convaincante pour les développeurs qui comparent",
+    extrait:  "Paiement, open banking, Banking-as-a-Service : un diagnostic en deux heures, une architecture en quatre types de pages, sept étapes pour ouvrir et réécrire le portail développeur, un gabarit de guide et les indicateurs qui relient la documentation aux contrats.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-23",
+    categorie:"fintech",
+    lecture:  "12 min",
+    lien:     "articles/article-documentation-api-fintech.html",
+    image:    "articles/documentation-api-fintech-cover.jpg",
+    slug:     "documentation-api-fintech",
+    motCle:   "documentation API fintech",
+    metaDesc: "Documentation API fintech : diagnostic en deux heures, quatre types de pages, méthode en sept étapes et gabarit de guide pour faire choisir votre API."
+  },
 ];
