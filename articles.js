@@ -769,7 +769,7 @@ const ARTICLES = [
     categorie:"cyber",
     lecture:  "12 min",
     lien:     "articles/article-livre-blanc-cybersecurite.html",
-    image:    "articles/livre-blanc-cybersecurite-cover-v2.jpg",
+    image:    "articles/livre-blanc-cybersecurite-cover-v3.jpg",
     slug:     "livre-blanc-cybersecurite",
     motCle:   "livre blanc cybersécurité",
     metaDesc: "Livre blanc cybersécurité : transformer vos données d'intervention en rapport de terrain en sept étapes, l'anonymiser, le mettre en ligne et mesurer ses effets."
@@ -782,7 +782,7 @@ const ARTICLES = [
     categorie:"fintech",
     lecture:  "12 min",
     lien:     "articles/article-agence-seo-assurance.html",
-    image:    "articles/agence-seo-assurance-cover-v2.jpg",
+    image:    "articles/agence-seo-assurance-cover-v3.jpg",
     slug:     "agence-seo-assurance",
     motCle:   "agence SEO assurance",
     metaDesc: "Agence SEO assurance : diagnostic, sélection en 5 étapes, grille sur 100 points et clauses de contrat pour un assureur en ligne ou un courtier digital."
