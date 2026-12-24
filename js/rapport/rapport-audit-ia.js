@@ -4,7 +4,7 @@
    couleurs du site. Dépend de pdfmake (js/rapport/pdfmake.min.js)
    et de la police Manrope (js/rapport/polices-rapport.js), chargés
    à la demande.
-   Usage : RapportAuditIA.telecharger({ url, score, checks, prenom })
+   Usage : RapportAuditIA.creer({ url, score, checks, prenom }) → { url, nom }
    ══════════════════════════════════════════════════════════════ */
 (function () {
   'use strict';
@@ -339,9 +339,18 @@
   window.RapportAuditIA = {
     precharger: function () { return pret(); },
     document: construire,
-    telecharger: function (donnees) {
+    /* Crée le PDF et renvoie { url, nom } : url est une adresse locale (blob) à mettre sur un lien <a download> */
+    creer: function (donnees) {
       return pret().then(function () {
-        return new Promise(function (ok) { window.pdfMake.createPdf(construire(donnees)).download(nomFichier(donnees.url), ok); });
+        return new Promise(function (ok, ko) {
+          try { window.pdfMake.createPdf(construire(donnees)).getBlob(function (blob) { ok({ url: URL.createObjectURL(blob), nom: nomFichier(donnees.url) }); }); }
+          catch (e) { ko(e); }
+        });
+      });
+    },
+    telecharger: function (donnees) {
+      return this.creer(donnees).then(function (f) {
+        var a = document.createElement('a'); a.href = f.url; a.download = f.nom; document.body.appendChild(a); a.click(); a.remove(); return f;
       });
     }
   };
