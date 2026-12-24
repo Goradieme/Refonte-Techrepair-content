@@ -245,6 +245,7 @@ footer h4{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
 .lead-ok{background:#ECFDF5;border:1px solid #A7F3D0;border-radius:14px;padding:26px;margin-top:22px;display:none}
 .lead-ok h3{font-size:18px;font-weight:800;color:#047857;margin-bottom:7px}
 .lead-ok p{font-size:14.5px;color:#065F46;line-height:1.7;margin-bottom:0}
+.lead-ok .lead-btn--ok{margin-top:16px;width:auto;padding:12px 20px;background:#047857;color:#fff}
 .lead-err{background:rgba(255,255,255,.14);border-radius:8px;padding:11px 13px;font-size:13px;color:#fff;display:none;margin-top:4px}
 @media(max-width:620px){.lead-row{grid-template-columns:1fr}.lead-box{padding:22px}}
 </style>
@@ -360,15 +361,16 @@ footer h4{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercas
           </div>
           <input type="url" id="leadSite" name="site" placeholder="Le site de votre entreprise (facultatif)"/>
           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
-          <button type="submit" class="lead-btn" id="leadBtn">Recevoir le rapport par email</button>
+          <button type="submit" class="lead-btn" id="leadBtn">Recevoir mon rapport PDF</button>
           <div class="lead-err" id="leadErr"></div>
-          <p class="lead-legal">Votre adresse sert uniquement à vous envoyer ce rapport et, si vous le souhaitez, la newsletter. Pas de revente, pas de relance commerciale automatique. Désabonnement en un clic. <a href="https://www.techrepaircontent.com/confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a></p>
+          <p class="lead-legal">Votre adresse sert uniquement à vous recontacter au sujet de ce rapport et, si vous le souhaitez, à vous envoyer la newsletter. Pas de revente, pas de relance commerciale automatique. Désabonnement en un clic. <a href="https://www.techrepaircontent.com/confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a></p>
         </form>
       </div>
 
       <div class="lead-ok" id="leadOk">
-        <h3>✓ C'est noté</h3>
-        <p>Le rapport part dans les prochaines heures, rédigé à la main à partir de ce diagnostic. Si vous avez une question d'ici là, répondez simplement à l'email.</p>
+        <h3 id="leadOkTitre">Merci, votre rapport est prêt</h3>
+        <p>Le téléchargement de votre rapport PDF a démarré. Il classe les corrections de la plus rentable à la moins urgente, avec des exemples de code prêts à adapter. Une question sur votre rapport ? Écrivez à <a href="mailto:contact@techrepaircontent.com" style="color:#047857;font-weight:700">contact@techrepaircontent.com</a>.</p>
+        <button type="button" class="lead-btn lead-btn--ok" id="leadPdf">Télécharger à nouveau mon rapport (PDF)</button>
       </div>
 
       <div class="audit-cta">
@@ -526,7 +528,9 @@ async function runAudit() {
     document.getElementById('leadBox').style.display = 'block';
     document.getElementById('leadOk').style.display = 'none';
     document.getElementById('leadBtn').disabled = false;
-    document.getElementById('leadBtn').textContent = 'Recevoir le rapport par email';
+    document.getElementById('leadBtn').textContent = 'Recevoir mon rapport PDF';
+    window.__lastAuditChecks = data.checks;
+    if (window.RapportAuditIA) RapportAuditIA.precharger().catch(function(){});
     auditResults.style.display = 'block';
   } catch (err) {
     clearInterval(stepInterval);
@@ -550,44 +554,55 @@ auditUrl.addEventListener('keydown', (e) => { if (e.key === 'Enter') runAudit();
   m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');m.classList.remove('open');});});
 })();
 
-/* ══ Envoi de la demande de rapport ══ */
+/* ══ Envoi de la demande de rapport et création du rapport PDF ══ */
 (function(){
   const form = document.getElementById('leadForm');
   if (!form) return;
   const btn = document.getElementById('leadBtn');
   const err = document.getElementById('leadErr');
+  let dernier = null;
+  function telecharger(){ return dernier ? window.RapportAuditIA.telecharger(dernier) : Promise.resolve(); }
+  document.getElementById('leadPdf').addEventListener('click', function(){ telecharger(); });
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     err.style.display = 'none';
     const email = document.getElementById('leadEmail').value.trim();
+    const prenom = document.getElementById('leadPrenom').value.trim();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) {
       err.textContent = "Cette adresse email ne semble pas valide.";
       err.style.display = 'block';
       return;
     }
+    if (!window.RapportAuditIA) {
+      err.textContent = "Le rapport n'a pas pu être préparé. Rechargez la page, ou écrivez à contact@techrepaircontent.com.";
+      err.style.display = 'block';
+      return;
+    }
     btn.disabled = true;
-    btn.textContent = 'Envoi…';
+    btn.textContent = 'Préparation de votre rapport…';
+    const data = new FormData(form);
+    data.append('page_auditee', window.__lastAuditUrl || '');
+    data.append('score', window.__lastAuditScore != null ? window.__lastAuditScore + '%' : '');
+    data.append('details', window.__lastAuditSummary || '');
+    data.append('_subject', 'Rapport audit IA téléchargé - ' + (window.__lastAuditUrl || ''));
+    /* la demande vous parvient en parallèle ; le rapport ne dépend pas de son envoi */
+    fetch('https://formspree.io/f/xvznzoqa', { method: 'POST', body: data, headers: { 'Accept': 'application/json' } }).catch(function(){});
+    dernier = { url: window.__lastAuditUrl, score: window.__lastAuditScore, checks: window.__lastAuditChecks || [], prenom: prenom };
     try {
-      const data = new FormData(form);
-      data.append('page_auditee', window.__lastAuditUrl || '');
-      data.append('score', window.__lastAuditScore != null ? window.__lastAuditScore + '%' : '');
-      data.append('details', window.__lastAuditSummary || '');
-      data.append('_subject', 'Demande de rapport - audit IA');
-      const r = await fetch('https://formspree.io/f/xvznzoqa', {
-        method: 'POST', body: data, headers: { 'Accept': 'application/json' }
-      });
-      if (!r.ok) throw new Error('envoi refusé');
+      await telecharger();
+      document.getElementById('leadOkTitre').textContent = prenom ? 'Merci ' + prenom + ', votre rapport est prêt' : 'Merci, votre rapport est prêt';
       document.getElementById('leadBox').style.display = 'none';
       document.getElementById('leadOk').style.display = 'block';
       if (window.gtag) gtag('event', 'generate_lead', { method: 'audit_ia' });
     } catch (e2) {
       btn.disabled = false;
-      btn.textContent = 'Recevoir le rapport par email';
-      err.textContent = "L'envoi a échoué. Réessayez, ou écrivez directement à contact@techrepaircontent.com.";
+      btn.textContent = 'Recevoir mon rapport PDF';
+      err.textContent = "Le rapport n'a pas pu être créé. Réessayez, ou écrivez à contact@techrepaircontent.com.";
       err.style.display = 'block';
     }
   });
 })();
 </script>
+<script src="/js/rapport/rapport-audit-ia.js" charset="utf-8" defer></script>
 </body>
 </html>
