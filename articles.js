@@ -878,4 +878,17 @@ const ARTICLES = [
     motCle:   "documentation API fintech",
     metaDesc: "Documentation API fintech : diagnostic en deux heures, quatre types de pages, méthode en sept étapes et gabarit de guide pour faire choisir votre API."
   },
+  {
+    titre:    "Brief SEO : le modèle en douze rubriques pour des articles B2B qui se classent",
+    extrait:  "Un premier jet à réécrire vient souvent d'une commande trop vague. Test des six signaux, douze rubriques, méthode en six étapes et moins d'une heure, exemple de brief rempli avec un avant / après, et ce qu'une IA peut préparer ou non.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-24",
+    categorie:"seo",
+    lecture:  "12 min",
+    lien:     "articles/article-brief-seo-modele-b2b.html",
+    image:    "articles/brief-seo-modele-b2b-cover.jpg",
+    slug:     "brief-seo-modele-b2b",
+    motCle:   "brief SEO",
+    metaDesc: "Brief SEO B2B : le test des six signaux, les douze rubriques, une méthode en six étapes, un exemple rempli et la place de l'IA dans la rédaction du brief."
+  },
 ];
