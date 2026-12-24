@@ -238,6 +238,10 @@ body{margin:0}
 .aia-form .hint{font-weight:500;color:var(--muted);font-size:13px}
 .aia-form button{grid-column:1 / -1;border:0;cursor:pointer;font:inherit}
 .aia-form .legal{grid-column:1 / -1;font-size:13px;color:var(--muted)}
+.aia-form-err{grid-column:1 / -1;color:#B91C1C;font-size:14px;font-weight:600;margin:0}
+.aia-merci{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(24px, 4vw, 40px);max-width:760px;margin:32px auto 0;text-align:left;color:var(--text)}
+.aia-merci h3{font-size:22px;margin:0 0 10px}
+.aia-merci p{margin:0;color:var(--muted);line-height:1.7}
 @media (max-width:620px){.aia-form{grid-template-columns:1fr}}
 
 /* ===== Menu principal du site ===== */
@@ -533,9 +537,9 @@ html{scroll-padding-top:76px}
 <section class="section section--dark aia-final" id="test">
   <div class="wrap">
     <h2>Découvrez si les IA vous recommandent</h2>
-    <p>Indiquez votre site et vos concurrents : vous recevez votre test de visibilité sous 48 h ouvrées.</p>
+    <p>Indiquez votre site et vos concurrents : vous recevez votre rapport de visibilité IA sous 48 h ouvrées.</p>
     <form class="aia-form" action="https://formspree.io/f/xvznzoqa" method="POST">
-      <input type="hidden" name="_subject" value="Demande de test de visibilité IA">
+      <input type="hidden" name="_subject" value="Demande de rapport de visibilité IA">
       <label>Site web<input type="url" name="site" placeholder="https://votre-site.fr" required autocomplete="url"></label>
       <label>Email professionnel<input type="email" name="email" placeholder="prenom@entreprise.fr" required autocomplete="email"></label>
       <label>Secteur
@@ -546,9 +550,14 @@ html{scroll-padding-top:76px}
       </label>
       <label>Votre offre en quelques mots<input type="text" name="offre" placeholder="Ex. : logiciel de paie pour PME"></label>
       <label class="full">Vos 3 principaux concurrents <span class="hint">Séparés par des virgules</span><input type="text" name="concurrents" placeholder="Concurrent A, Concurrent B, Concurrent C"></label>
-      <button class="btn btn--primary" type="submit">Recevoir mon test gratuit</button>
-      <p class="legal">Vos informations servent uniquement à réaliser le test et à vous recontacter. <a href="/confidentialite">Politique de confidentialité</a></p>
+      <button class="btn btn--primary" type="submit">Recevoir mon rapport gratuit</button>
+      <p class="aia-form-err" role="alert" hidden></p>
+      <p class="legal">Vos informations servent uniquement à réaliser votre rapport et à vous recontacter. <a href="/confidentialite">Politique de confidentialité</a></p>
     </form>
+    <div class="aia-merci" id="aia-merci" hidden tabindex="-1">
+      <h3>Merci, votre demande de rapport est bien reçue</h3>
+      <p>Vous recevrez votre rapport de visibilité IA sous 48 h ouvrées, à l'adresse indiquée : les réponses de ChatGPT et de Perplexity à vos questions clés, la place de votre marque face à vos concurrents et les premières actions à mener.</p>
+    </div>
   </div>
 </section>
 
@@ -588,6 +597,22 @@ html{scroll-padding-top:76px}
     document.addEventListener('click',function(e){if(!t.contains(e.target)){t.classList.remove('is-open');tb.setAttribute('aria-expanded','false');}});
   }
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(t){t.classList.remove('is-open');}if(m&&m.classList.contains('open')){m.classList.remove('open');b.classList.remove('open');b.setAttribute('aria-expanded','false');}}});
+})();
+</script>
+<script>
+(function(){
+  var f=document.querySelector('.aia-form'), ok=document.getElementById('aia-merci');
+  if(!f||!ok) return;
+  var btn=f.querySelector('button[type=submit]'), err=f.querySelector('.aia-form-err'), libelle=btn.textContent;
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); err.hidden=true; btn.disabled=true; btn.textContent='Envoi en cours…';
+    fetch(f.action,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}})
+      .then(function(r){ if(!r.ok) throw new Error('envoi refusé');
+        f.style.display='none'; ok.hidden=false; ok.focus();
+        if(window.gtag) gtag('event','generate_lead',{method:'visibilite_ia'}); })
+      .catch(function(){ btn.disabled=false; btn.textContent=libelle;
+        err.textContent="L'envoi a échoué. Réessayez, ou écrivez à contact@techrepaircontent.com."; err.hidden=false; });
+  });
 })();
 </script>
 </body>
