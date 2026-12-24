@@ -105,7 +105,8 @@
     etapes: ['Relisez le constat ci-dessus et identifiez l’élément de la page concerné.', 'Corrigez-le sur cette page, puis sur les modèles de pages qui la produisent.', 'Relancez l’audit pour vérifier la correction.'],
     code: null };
 
-  function sansHtml(s) { var d = document.createElement('div'); d.innerHTML = String(s == null ? '' : s); return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
+  /* décode les entités sans interpréter les balises : « Balise <title> » reste lisible */
+  function sansHtml(s) { var d = document.createElement('textarea'); d.innerHTML = String(s == null ? '' : s); return (d.value || '').replace(/\s+/g, ' ').trim(); }
   function fiche(check) {
     var t = sansHtml(check.label) + ' ' + sansHtml(check.detail);
     for (var i = 0; i < FICHES.length; i++) if (FICHES[i].motif.test(sansHtml(check.label))) return FICHES[i];
