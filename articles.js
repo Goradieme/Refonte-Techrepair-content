@@ -891,4 +891,17 @@ const ARTICLES = [
     motCle:   "brief SEO",
     metaDesc: "Brief SEO B2B : le test des six signaux, les douze rubriques, une méthode en six étapes, un exemple rempli et la place de l'IA dans la rédaction du brief."
   },
+  {
+    titre:    "Produit en rupture de stock : garder, rediriger ou supprimer la fiche sans perdre le SEO",
+    extrait:  "Avant les soldes d'hiver 2027, chaque fiche épuisée pose la même question : garder, rediriger ou supprimer. Diagnostic en une demi-journée, arbre de décision en six situations, méthode en six étapes, bloc « produit indisponible » avant / après et indicateurs de contrôle.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-25",
+    categorie:"ecommerce",
+    lecture:  "12 min",
+    lien:     "articles/article-produit-en-rupture-de-stock-seo.html",
+    image:    "articles/produit-en-rupture-de-stock-seo-cover.jpg",
+    slug:     "produit-en-rupture-de-stock-seo",
+    motCle:   "produit en rupture de stock",
+    metaDesc: "Produit en rupture de stock ou arrêté : diagnostic, arbre de décision en six cas (200, 301, 410), modèle de fiche épuisée et réglages Merchant Center."
+  },
 ];
