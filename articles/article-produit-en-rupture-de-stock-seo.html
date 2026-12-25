@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Produit en rupture de stock : que faire de la fiche en SEO</title>
+<meta name="description" content="Produit en rupture de stock ou arrêté : diagnostic, arbre de décision en six cas (200, 301, 410), modèle de fiche épuisée et réglages Merchant Center."/>
+<meta name="author" content="Gora Dieme"/>
+<link rel="canonical" href="https://www.techrepaircontent.com/articles/article-produit-en-rupture-de-stock-seo.html"/>
+<meta property="og:title" content="Produit en rupture de stock : garder, rediriger ou supprimer la fiche sans perdre le SEO"/>
+<meta property="og:description" content="Produit en rupture de stock ou arrêté : diagnostic, arbre de décision en six cas (200, 301, 410), modèle de fiche épuisée et réglages Merchant Center."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.techrepaircontent.com/articles/article-produit-en-rupture-de-stock-seo.html"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:site_name" content="TechRepair Content"/>
+<meta property="og:image" content="https://www.techrepaircontent.com/articles/produit-en-rupture-de-stock-seo-cover.jpg"/>
+<meta property="article:published_time" content="2026-12-25"/>
+<meta name="twitter:card" content="summary_large_image"/>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#1A56DB;--blue-dark:#1342b0;--blue-light:#EFF6FF;
+  --navy:#0F1B3D;--text:#1e293b;--muted:#64748b;
+  --border:#e2e8f0;--green:#10b981;--orange:#f97316;--purple:#7c3aed;
+  --radius:12px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--text);background:#fff;font-size:15px;line-height:1.6}
+a{text-decoration:none;color:inherit}
+nav{position:sticky;top:0;z-index:200;background:#fff;border-bottom:1px solid var(--border);padding:0 32px;display:flex;align-items:center;gap:20px;height:62px;}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-box{width:36px;height:36px;background:var(--blue);border-radius:7px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px;letter-spacing:-.5px}
+.logo-text{font-size:13px;font-weight:700;line-height:1.2;color:var(--navy)}
+.logo-text span{display:block;color:var(--muted);font-weight:500;font-size:11px}
+.nav-links{display:flex;gap:22px;margin-left:auto;align-items:center}
+.nav-links a{font-size:13.5px;font-weight:500;color:var(--muted);transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--blue)}
+.nav-links a.active{border-bottom:2px solid var(--blue);padding-bottom:1px}
+.btn-nav{background:var(--blue);color:#fff;border:none;border-radius:8px;padding:9px 18px;font-weight:700;font-size:13.5px;cursor:pointer;white-space:nowrap;font-family:inherit}
+@media(max-width:600px){nav{padding:0 16px}.nav-links a:not(:last-child){display:none}}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:24px;height:2px;background:var(--navy);border-radius:2px;transition:all .3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;top:62px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);padding:16px 24px;flex-direction:column;gap:4px;z-index:199;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:15px;font-weight:600;color:var(--muted);padding:10px 0;border-bottom:1px solid var(--border);transition:color .2s}
+.mobile-menu a:last-of-type{border-bottom:none}
+.mobile-menu a:hover,.mobile-menu a.active{color:var(--blue)}
+.mobile-menu .btn-nav-mobile{margin-top:10px;background:var(--blue);color:#fff;border:none;border-radius:8px;padding:12px;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit;width:100%}
+@media(max-width:768px){.hamburger{display:flex}.nav-links{display:none}}
+
+.breadcrumb{max-width:1100px;margin:0 auto;padding:18px 32px 0;font-size:12.5px;color:var(--muted)}
+.breadcrumb a{color:var(--muted)}
+.breadcrumb a:hover{color:var(--blue)}
+
+.article-hero{max-width:1100px;margin:0 auto;padding:24px 32px 0}
+.ah-badge{display:inline-flex;align-items:center;gap:5px;background:#F5F3FF;color:var(--purple);font-size:11px;font-weight:700;padding:4px 12px;border-radius:20px;margin-bottom:16px}
+.article-hero h1{font-size:34px;font-weight:800;line-height:1.2;color:var(--navy);max-width:820px;margin-bottom:16px}
+.ah-meta{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--muted);margin-bottom:24px;flex-wrap:wrap}
+.ah-dot{width:4px;height:4px;border-radius:50%;background:var(--border)}
+.ah-cover{width:100%;border-radius:20px;overflow:hidden;margin-bottom:8px;border:1px solid var(--border)}
+.ah-cover img{width:100%;height:auto;display:block}
+
+.layout{max-width:1100px;margin:0 auto;padding:40px 32px 56px;display:grid;grid-template-columns:1fr 300px;gap:44px;align-items:start}
+.content h2{font-size:24px;font-weight:800;color:var(--navy);margin:40px 0 14px;line-height:1.3}
+.content h3{font-size:18px;font-weight:800;color:var(--navy);margin:28px 0 10px;line-height:1.3}
+.content p{margin-bottom:14px;color:var(--text);font-size:15px;line-height:1.75}
+.content ul,.content ol{margin:0 0 16px 20px;color:var(--text)}
+.content li{margin-bottom:7px;line-height:1.7}
+.content strong{color:var(--navy)}
+.content em{color:var(--muted)}
+.content hr{border:none;border-top:1px solid var(--border);margin:36px 0}
+.intro-lead{font-size:16.5px;color:var(--muted);line-height:1.8;margin-bottom:20px}
+.toc-box{background:var(--blue-light);border:1px solid #c3d6f8;border-radius:16px;padding:22px 24px;margin:24px 0 36px}
+.toc-box h3{margin:0 0 12px;font-size:14px;color:var(--navy)}
+.toc-box ol{margin:0 0 0 18px}
+.toc-box li{font-size:13.5px;margin-bottom:6px}
+.toc-box a{color:var(--blue-dark);font-weight:600}
+.toc-box a:hover{text-decoration:underline}
+.callout{background:#f8fafc;border-left:3px solid var(--blue);border-radius:8px;padding:16px 20px;margin:18px 0;font-size:14px}
+.callout strong{display:block;margin-bottom:4px;color:var(--navy)}
+.benefit{font-size:13.5px;color:var(--muted);font-style:italic;margin:-6px 0 16px}
+table{width:100%;border-collapse:collapse;margin:18px 0 22px;font-size:13.5px}
+th,td{border:1px solid var(--border);padding:10px 12px;text-align:left;vertical-align:top}
+th{background:#f8fafc;color:var(--navy);font-weight:700}
+.case-card{border:1px solid var(--border);border-radius:14px;padding:20px 22px;margin-bottom:18px;background:#fafbfc}
+.case-card h3{margin-top:0}
+.faq-item{border-bottom:1px solid var(--border);padding:16px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item p.question{font-weight:800;color:var(--navy);margin-bottom:6px;font-size:15px}
+.conclusion-box{background:linear-gradient(135deg,var(--navy),#1e3a6e);border-radius:18px;padding:32px;margin-top:32px;color:#fff}
+.conclusion-box p{color:#cbd5e1}
+.conclusion-box strong{color:#fff}
+.conclusion-box .final-cta{display:inline-block;margin-top:14px;background:var(--blue);color:#fff;border-radius:8px;padding:12px 22px;font-weight:700;font-size:14px}
+
+.sidebar{display:flex;flex-direction:column;gap:20px;position:sticky;top:80px}
+.sidebar-card{background:#f8fafc;border:1px solid var(--border);border-radius:16px;padding:20px}
+.sidebar-card h3{font-size:12.5px;font-weight:800;color:var(--navy);margin-bottom:14px;text-transform:uppercase;letter-spacing:.4px}
+.mini-toc{display:flex;flex-direction:column;gap:9px}
+.mini-toc a{font-size:12.5px;color:var(--muted);line-height:1.5}
+.mini-toc a:hover{color:var(--blue)}
+.author-card{display:flex;gap:10px;align-items:center}
+.author-avatar{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px}
+.author-name{font-size:13px;font-weight:700;color:var(--navy)}
+.author-role{font-size:11.5px;color:var(--muted)}
+.guide-card{background:linear-gradient(135deg,#f0f5ff,#dce9ff);border-color:#c3d6f8}
+.guide-card p{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:14px}
+.guide-btn{display:block;text-align:center;background:var(--blue);color:#fff;border-radius:8px;padding:11px;font-size:13px;font-weight:700;transition:background .2s}
+.guide-btn:hover{background:var(--blue-dark)}
+
+.nl-band{background:var(--blue);padding:48px 32px}
+.nl-band-inner{max-width:700px;margin:0 auto;text-align:center}
+.nl-band h2{font-size:26px;font-weight:800;color:#fff;margin-bottom:10px}
+.nl-band p{color:rgba(255,255,255,.8);font-size:14px;margin-bottom:24px}
+.nl-band-form{display:flex;gap:10px;max-width:440px;margin:0 auto;flex-wrap:wrap}
+.nl-band-input{flex:1;border:none;border-radius:8px;padding:12px 16px;font-size:14px;font-family:inherit;outline:none;min-width:200px}
+.nl-band-btn{background:var(--navy);color:#fff;border:none;border-radius:8px;padding:12px 20px;font-size:14px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap}
+.nl-band-note{font-size:11.5px;color:rgba(255,255,255,.6);margin-top:10px}
+
+.cta-band{background:var(--navy);padding:60px 32px}
+.cta-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center}
+.cta-band h2{font-size:28px;font-weight:800;color:#fff;margin-bottom:9px}
+.cta-band>div>p{color:#94a3b8;font-size:13.5px;margin-bottom:24px;max-width:380px}
+.cta-btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn-white{background:#fff;color:var(--navy);border-radius:8px;padding:11px 20px;font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:none;font-family:inherit}
+.btn-ghost-cta{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.3);border-radius:8px;padding:11px 20px;font-weight:700;font-size:13.5px;cursor:pointer;font-family:inherit}
+.btn-ghost-cta:hover{border-color:#fff}
+.cta-checks{display:flex;flex-direction:column;gap:11px;flex-shrink:0}
+.cta-check{display:flex;align-items:center;gap:9px;color:#cbd5e1;font-size:13px}
+.cta-ci{color:var(--green);font-weight:700}
+
+footer{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);padding:44px 32px 26px}
+.footer-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:32px}
+.footer-brand p{color:#64748b;font-size:12px;margin-top:8px;max-width:185px;line-height:1.7}
+footer h4{font-size:10.5px;font-weight:700;color:#94a3b8;text-transform:uppercase;letter-spacing:.5px;margin-bottom:13px}
+.flinks{list-style:none}
+.flinks li{margin-bottom:8px}
+.flinks a{color:#64748b;font-size:12px;transition:color .2s}
+.flinks a:hover{color:#fff}
+.fsocial{display:flex;gap:7px;margin-top:11px}
+.fsoc{width:29px;height:29px;border-radius:6px;background:rgba(255,255,255,.07);display:grid;place-items:center;font-size:11px;color:#94a3b8;transition:background .2s}
+.fsoc:hover{background:var(--blue);color:#fff}.ffollow{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:7px 13px 7px 7px;border-radius:8px;background:#0A66C2;color:#fff;font-size:13px;font-weight:600;text-decoration:none;transition:background .2s}.ffollow:hover{background:#004182;color:#fff}.ffollow-in{width:20px;height:20px;border-radius:4px;background:#fff;color:#0A66C2;display:grid;place-items:center;font-size:11px;font-weight:800}
+.footer-bottom{max-width:1100px;margin:24px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-between;color:#475569;font-size:11px;flex-wrap:wrap;gap:8px}
+
+@media(max-width:960px){.layout{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:1fr 1fr;gap:16px}.cta-inner{grid-template-columns:1fr}.footer-inner{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.article-hero h1{font-size:26px}.sidebar{grid-template-columns:1fr}.nl-band-form{flex-direction:column}.footer-inner{grid-template-columns:1fr}}
+
+.btn-demo{position:relative;background:var(--blue);color:#fff;border:none;border-radius:8px;padding:9px 16px;font-weight:800;font-size:13.5px;white-space:nowrap;font-family:inherit;display:inline-flex;align-items:center;gap:6px;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn-demo:hover{background:var(--blue-dark);transform:translateY(-1px)}
+.btn-demo .star{color:#fff;font-size:14px;line-height:1;font-weight:800}
+.btn-demo-badge{position:absolute;top:-9px;right:-8px;background:#F59E0B;color:#fff;font-size:8.5px;font-weight:800;padding:2px 6px;border-radius:999px;letter-spacing:.3px;box-shadow:0 2px 6px rgba(245,158,11,.45);animation:demoPulse 2.2s ease-in-out infinite}
+@keyframes demoPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
+.nav-tools{position:relative;display:inline-block}
+.nav-tools .chevron{font-size:10px;margin-left:2px;transition:transform .15s}
+.nav-tools:hover .chevron{transform:rotate(180deg)}
+.nav-tools-menu{display:none;position:absolute;top:calc(100% + 8px);right:0;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 32px rgba(15,27,61,.15);min-width:220px;padding:6px;z-index:260}
+.nav-tools:hover .nav-tools-menu,.nav-tools:focus-within .nav-tools-menu{display:block}
+.nav-tools-menu a{display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--navy);text-decoration:none;white-space:nowrap}
+.nav-tools-menu a:hover{background:var(--blue-light);color:var(--blue)}
+.nav-tools-menu a .ico{font-size:15px}
+.btn-demo-mobile{position:relative;margin-top:10px;background:var(--blue);color:#fff;border-radius:8px;padding:12px;font-weight:800;font-size:14px;font-family:inherit;width:100%;display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;border-bottom:none!important}
+.btn-demo-mobile .star{color:#fff;font-size:15px;font-weight:800}
+.mobile-menu a.btn-demo-mobile{color:#fff}
+.btn-demo-mobile .btn-demo-badge{top:-9px;right:14px;animation:none}
+
+/* ══ Liens vers les sources citées ══ */
+a.src{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;transition:color .2s}
+a.src:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+/* ══ Mise en forme éditoriale (gabarit 2026) ══ */
+.ah-cover{max-width:960px;box-shadow:0 18px 50px rgba(15,27,61,.18);border:none}
+.key-points{border:1px solid var(--border);border-top:3px solid var(--blue);border-radius:0 0 14px 14px;padding:20px 24px 8px;margin:6px 0 30px;background:#fff}
+.key-points h3{margin:0 0 12px!important;font-size:12px!important;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-dark)!important}
+.key-points .bloc-titre{margin:0 0 12px!important;font-size:12px!important;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--blue-dark)!important;line-height:1.3}
+.toc-box .bloc-titre{margin:0 0 12px!important;font-size:14px!important;font-weight:800;color:var(--navy)!important;line-height:1.3}
+.key-points ul{margin-left:18px}
+.key-points li{margin-bottom:10px}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:20px 0 24px}
+.stat{border-left:3px solid var(--blue);padding:4px 0 4px 14px}
+.stat b{display:block;font-size:30px;font-weight:800;color:var(--navy);line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted);line-height:1.45;display:block;margin-top:4px}
+.content table th{font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+.content table tr:nth-child(even) td{background:#fafbfd}
+.sources{font-size:13px;color:var(--muted);margin-left:20px}
+.sources li{margin-bottom:6px;line-height:1.6}
+.sources a{color:var(--blue-dark);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:600px){.content table{display:block;overflow-x:auto}.stat b{font-size:26px}}
+.content p a:not(.final-cta),.content li a,.content td a{color:var(--blue);font-weight:600;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+.content p a:not(.final-cta):hover,.content li a:hover,.content td a:hover{color:var(--blue-dark);text-decoration-thickness:2px}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Produit en rupture de stock : garder, rediriger ou supprimer la fiche sans perdre le SEO",
+      "description": "Produit en rupture de stock ou arrêté : diagnostic, arbre de décision en six cas (200, 301, 410), modèle de fiche épuisée et réglages Merchant Center.",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {
+        "@type": "Person",
+        "name": "Gora Dieme",
+        "jobTitle": "Fondateur de TechRepair Content, expert SEO tech B2B",
+        "url": "https://www.techrepaircontent.com/apropos",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "TechRepair Content",
+          "url": "https://www.techrepaircontent.com/"
+        }
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "TechRepair Content",
+        "url": "https://www.techrepaircontent.com/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.techrepaircontent.com/articles/article-produit-en-rupture-de-stock-seo.html"
+      },
+      "inLanguage": "fr-FR",
+      "keywords": "produit en rupture de stock",
+      "articleSection": "E-commerce",
+      "wordCount": 2500,
+      "image": "https://www.techrepaircontent.com/articles/produit-en-rupture-de-stock-seo-cover.jpg"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Une rupture de stock fait-elle baisser le référencement d'une fiche produit ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pas forcément. Google peut traiter une fiche épuisée et pauvre en contenu comme une page vide et la retirer des résultats, mais si la fiche garde ses caractéristiques, sa documentation et des alternatives, elle reste utile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il mettre une page produit supprimée en 404 ou en 410 ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Les deux conviennent : Google traite toutes les erreurs 4xx de la même façon, sauf la 429, et retire de l'index les URL qui les renvoient. Le 410 exprime plus clairement une suppression définitive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Comment mettre un produit en rupture de stock sur Shopify ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Activez le suivi du stock sur le produit : un article est en rupture lorsque son stock suivi atteint zéro, et il ne peut plus être acheté par défaut. Pour accepter des précommandes, sélectionnez « Continuer à vendre en cas de rupture de stock » dans la section Stock de la fiche."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Faut-il rediriger un produit arrêté vers sa catégorie ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seulement s'il n'a pas de successeur direct et que la catégorie propose de vrais équivalents. Sinon, une page d'archive qui garde notices et compatibilités sert mieux les clients déjà équipés, et un 410 convient aux produits sans trafic ni liens."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.techrepaircontent.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.techrepaircontent.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Produit en rupture de stock",
+          "item": "https://www.techrepaircontent.com/articles/article-produit-en-rupture-de-stock-seo.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <div class="logo-box">TRD</div>
+    <div class="logo-text">TechRepair<span>Content</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="/">Accueil</a>
+    <a href="/services">Services</a>
+    <a href="/tarifs">Tarifs</a>
+    <a href="/secteurs">Secteurs</a>
+    <a href="/apropos">À propos</a>
+    <a href="/blog" class="active">Blog</a>
+    <div class="nav-tools">
+      <button class="btn-demo" type="button"><span class="star">★</span>Outils IA<span class="btn-demo-badge">Nouveau</span><span class="chevron">▾</span></button>
+      <div class="nav-tools-menu">
+        <a href="/agents-ia"><span class="ico">⚙️</span> Agents IA sur mesure</a>
+        <a href="/visibilite-ia"><span class="ico">💬</span> Visibilité dans les IA</a>
+        <a href="/calculateur-temps-perdu"><span class="ico">⏱️</span> Calculateur de temps perdu</a>
+        <a href="https://demo.techrepaircontent.com"><span class="ico">🤖</span> Démo avec Ted</a>
+        <a href="/audit-ia-gratuit"><span class="ico">🔍</span> Audit IA gratuit</a>
+      </div>
+    </div>
+    <button class="btn-nav" onclick="window.location='/devis'">Obtenir un devis</button>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/">Accueil</a>
+  <a href="/services">Services</a>
+  <a href="/tarifs">Tarifs</a>
+  <a href="/secteurs">Secteurs</a>
+  <a href="/apropos">À propos</a>
+  <a href="/blog" class="active">Blog</a>
+  <a href="https://demo.techrepaircontent.com" class="btn-demo-mobile"><span class="star">★</span>Démo avec Ted<span class="btn-demo-badge">Nouveau</span></a>
+  <a href="/audit-ia-gratuit" class="btn-demo-mobile"><span class="star">★</span>Audit IA gratuit</a>
+  <button class="btn-nav-mobile" onclick="window.location='/devis'">Obtenir un devis</button>
+</div>
+
+<div class="breadcrumb">
+  <a href="/">Accueil</a> / <a href="/blog">Blog</a> / <span style="color:var(--navy)">Produit en rupture de stock</span>
+</div>
+
+<div class="article-hero">
+  <span class="ah-badge" style="background:#FFF7ED;color:#C2410C">🛒 E-commerce Tech</span>
+  <h1>Produit en rupture de stock : garder, rediriger ou supprimer la fiche sans perdre le SEO</h1>
+  <div class="ah-meta">
+    <span>✍️ <a href="/apropos" rel="author" style="color:inherit;text-decoration:none">Gora Dieme</a></span>
+    <div class="ah-dot"></div>
+    <span>Publié le 25 décembre 2026</span>
+    <div class="ah-dot"></div>
+    <span>⏱ 12 min de lecture</span>
+  </div>
+  <div class="ah-cover"><img src="produit-en-rupture-de-stock-seo-cover.jpg" alt="Produit en rupture de stock : garder, rediriger ou supprimer la fiche" width="1200" height="630" loading="eager"/></div>
+</div>
+
+<div class="layout">
+  <main class="content">
+
+<p class="intro-lead">Un <strong>produit en rupture de stock</strong> est une référence qu'un site marchand ne peut plus expédier faute de marchandise disponible, soit pour quelques jours en attendant un réapprovisionnement, soit pour de bon lorsque le fabricant l'a retirée de sa gamme&nbsp;: on parle alors de produit arrêté. Le mot «&nbsp;rupture&nbsp;» vient du latin <em>rumpere</em>, «&nbsp;rompre&nbsp;»&nbsp;: c'est la chaîne entre l'offre et la demande qui casse. Pour le SEO (référencement naturel), la question tient en trois mots&nbsp;: garder, rediriger ou supprimer la fiche. Après les fêtes, les fins de série s'accumulent, et les soldes d'hiver 2027, portés exceptionnellement à cinq semaines par un arrêté du 22&nbsp;décembre 2026, courent du 6&nbsp;janvier au 9&nbsp;février dans la plupart des départements, ventes en ligne comprises.</p>
+
+    <p>Sur un catalogue d'électronique, d'informatique ou de matériel professionnel, des centaines de fiches peuvent passer à zéro en quelques semaines. Chaque décision prise au cas par cas, ou laissée au réglage par défaut du CMS (système de gestion de contenu), peut coûter des positions durement gagnées, des liens entrants et des produits refusés dans Google Shopping. La suite donne de quoi trancher vite et proprement&nbsp;: un diagnostic en une demi-journée, un arbre de décision en six situations, la méthode de mise en place, un modèle de bloc «&nbsp;produit indisponible&nbsp;» rédigé et les indicateurs qui prouvent que le catalogue a tenu.</p>
+
+    <div class="key-points">
+      <p class="bloc-titre">Points clés</p>
+      <ul>
+        <li><strong>Une rupture temporaire ne justifie ni suppression ni redirection&nbsp;:</strong> la fiche reste en ligne, avec une disponibilité exacte et des alternatives utiles.</li>
+        <li><strong>Le statut HTTP se choisit selon l'avenir du produit&nbsp;:</strong> 200 s'il revient ou reste utile, 301 vers un successeur réel, 404 ou 410 s'il n'a ni trafic, ni liens, ni équivalent.</li>
+        <li><strong>La disponibilité doit être identique partout&nbsp;:</strong> page, données structurées, tunnel de commande et flux Merchant Center, sous peine de refus des produits.</li>
+        <li><strong>Une règle écrite vaut mieux que mille arbitrages&nbsp;:</strong> des seuils de durée, des responsables et un modèle de texte décidés une fois, appliqués à chaque fin de série.</li>
+      </ul>
+    </div>
+
+    <div class="toc-box">
+      <p class="bloc-titre">📋 Sommaire</p>
+      <ol>
+        <li><a href="#ch1">Ce qu'une fiche épuisée mal gérée fait perdre</a></li>
+        <li><a href="#ch2">Combien de vos fiches sont concernées&nbsp;?</a></li>
+        <li><a href="#ch3">Produit en rupture de stock&nbsp;: garder, rediriger ou supprimer&nbsp;?</a></li>
+        <li><a href="#ch4">Mettre la règle en place en six étapes</a></li>
+        <li><a href="#ch5">Le bloc «&nbsp;produit indisponible&nbsp;», avant et après</a></li>
+        <li><a href="#ch6">Les réglages qui sabotent le catalogue</a></li>
+        <li><a href="#ch7">Vérifier que le catalogue a tenu</a></li>
+        <li><a href="#ch8">En interne ou avec un renfort&nbsp;?</a></li>
+      </ol>
+    </div>
+
+    <h2 id="ch1">1. Ce qu'une fiche épuisée mal gérée fait perdre</h2>
+
+    <p>Une fiche épuisée mal traitée fait perdre sur trois tableaux&nbsp;: la visibilité de la page, l'autorité de ses liens et la diffusion du produit dans Google Shopping. Chacun de ces effets découle d'un réglage précis, donc corrigeable.</p>
+
+    <h3>Le risque de la page vide</h3>
+
+    <p>Google appelle «&nbsp;soft 404&nbsp;» une page qui annonce au visiteur que le contenu n'existe pas tout en renvoyant un code 200, celui d'une page valide&nbsp;; ces pages sont exclues des résultats de recherche. En 2022, John Mueller, porte-parole de Google pour la recherche, expliquait qu'une fiche épuisée pouvait être traitée de la même façon, en précisant que ce n'était pas systématique et qu'une page riche en informations sur le produit pouvait rester pertinente&nbsp;; le reste du site, lui, n'est pas touché. Une <a href="/articles/article-fiche-produit-seo-produits-techniques.html">fiche produit technique</a> réduite à une photo, un prix barré et la mention «&nbsp;épuisé&nbsp;» ressemble justement à une page vide.</p>
+
+    <h3>Les liens et l'historique perdus</h3>
+
+    <p>À l'inverse, supprimer la page fait disparaître l'URL de l'index&nbsp;: d'après la documentation de Google (version de février 2026), une adresse déjà indexée qui renvoie un code 4xx en est retirée. Les liens placés vers cette fiche par des forums, des comparateurs ou des blogs ne mènent plus nulle part. Quand un produit de remplacement existe, une redirection lui transmettrait ce capital.</p>
+
+    <h3>Les refus dans Google Shopping</h3>
+
+    <p>Le troisième coût est commercial. Le centre d'aide de Google Merchant Center exige une disponibilité cohérente entre la page, les données structurées, le tunnel de commande et le flux de produits&nbsp;: un écart peut entraîner le refus du produit. Une fiche affichée «&nbsp;épuisée&nbsp;» mais déclarée <code>in_stock</code> dans le flux risque donc d'être désapprouvée.</p>
+
+    <div class="stat-row">
+      <div class="stat"><b>1&nbsp;730&nbsp;Md$</b><span>de pertes annuelles dues aux ruptures et aux surstocks dans le commerce mondial (IHL Group, septembre 2025)</span></div>
+      <div class="stat"><b>58,9&nbsp;%</b><span>des clients repartis sans acheter citent des rayons vides comme raison (IHL Group, données 2022, commerce en magasin)</span></div>
+      <div class="stat"><b>5&nbsp;semaines</b><span>de soldes d'hiver en 2027, du 6&nbsp;janvier au 9&nbsp;février en métropole pour la plupart des départements (economie.gouv.fr, décembre 2026)</span></div>
+    </div>
+
+    <h2 id="ch2">2. Combien de vos fiches sont concernées&nbsp;?</h2>
+
+    <p>Le diagnostic consiste à croiser trois listes&nbsp;: les références à stock nul, les URL qui reçoivent encore du trafic ou des liens, et les erreurs signalées par Google. Comptez une demi-journée avec un tableur, même pour plusieurs milliers de références.</p>
+
+    <ol>
+      <li><strong>Exporter le catalogue</strong> depuis le CMS ou l'ERP (progiciel de gestion intégré), avec la référence, l'URL, le stock, la date de dernière vente, la date de réassort annoncée par le fournisseur et le statut fabricant (actif ou arrêté).</li>
+      <li><strong>Ajouter le trafic organique</strong>&nbsp;: les clics et impressions de chaque page sur douze mois, tirés du rapport Performances de la Search Console.</li>
+      <li><strong>Ajouter les liens entrants</strong> de chaque URL et le nombre de liens internes qui y mènent, relevé par un robot d'exploration.</li>
+      <li><strong>Relever les alertes de Google</strong>&nbsp;: pages marquées «&nbsp;soft 404&nbsp;» ou introuvables dans le rapport d'indexation de la Search Console, produits refusés pour disponibilité incohérente dans Merchant Center.</li>
+    </ol>
+
+    <p>Le tri final range chaque fiche en trois groupes&nbsp;: les fiches à fort enjeu (clics, liens ou chiffre d'affaires notables), les fiches à enjeu moyen et les fiches sans enjeu. Ce classement complète <a href="/articles/article-audit-seo-e-commerce.html">un audit SEO e-commerce</a>, qui révèle souvent que les ruptures non traitées gonflent le nombre de pages faibles du catalogue. Les décisions délicates portent sur le premier groupe.</p>
+
+    <h2 id="ch3">3. Produit en rupture de stock&nbsp;: garder, rediriger ou supprimer&nbsp;?</h2>
+
+    <p>La bonne décision dépend de l'avenir du produit, pas de son stock du jour. Le tableau suivant couvre les six situations rencontrées sur un catalogue tech.</p>
+
+    <div class="table-wrap" style="overflow-x:auto;max-width:calc(100vw - 32px)">
+      <table>
+        <thead>
+          <tr><th>Situation</th><th>Statut HTTP</th><th>Contenu de la fiche</th><th>Données structurées et flux</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Rupture temporaire, date de retour connue</td><td>200</td><td>Date de retour, alerte e-mail, alternatives</td><td><code>BackOrder</code> et <code>backorder</code> avec date si la commande reste ouverte, sinon <code>OutOfStock</code></td></tr>
+          <tr><td>Rupture temporaire, date inconnue</td><td>200</td><td>Alerte e-mail, alternatives, caractéristiques complètes</td><td><code>OutOfStock</code> et <code>out_of_stock</code></td></tr>
+          <tr><td>Nouveau produit pas encore sorti</td><td>200</td><td>Date de sortie, conditions de précommande</td><td><code>PreOrder</code> et <code>preorder</code> avec date</td></tr>
+          <tr><td>Produit arrêté, successeur direct</td><td>301 vers le successeur</td><td>Mention de l'ancienne référence sur la nouvelle fiche</td><td>Ancien produit retiré du flux</td></tr>
+          <tr><td>Produit arrêté, page encore utile (notices, compatibilité, trafic)</td><td>200</td><td>Page d'archive&nbsp;: documentation, pièces, modèle conseillé</td><td><code>Discontinued</code>, produit retiré du flux</td></tr>
+          <tr><td>Produit arrêté, sans trafic, ni liens, ni équivalent</td><td>410 ou 404</td><td>Aucun&nbsp;; liens internes et sitemap nettoyés</td><td>Produit retiré du flux</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Les valeurs <code>BackOrder</code>, <code>Discontinued</code>, <code>OutOfStock</code> et <code>PreOrder</code> figurent dans la liste admise par Google pour la propriété <code>availability</code> des fiches marchandes&nbsp;; une seule valeur est autorisée par offre. Côté Merchant Center, les mentions <code>preorder</code> et <code>backorder</code> imposent l'attribut <code>availability_date</code>, et cette date doit aussi être visible sur la page.</p>
+
+    <div class="callout">
+      <p><strong>301 ou 302&nbsp;?</strong> La documentation de Google traite une redirection 301 comme un signal fort que la page cible doit être prise en compte, et une 302 comme un signal faible. Pour un produit remplacé définitivement, la 301 s'impose&nbsp;; une 302 ne se justifie que pour une substitution provisoire, et une rupture temporaire n'en demande aucune.</p>
+    </div>
+
+    <p>Quant au choix entre 404 et 410, il pèse peu&nbsp;: Google indique qu'il traite de la même manière toutes les erreurs 4xx, sauf la 429. Un 410 («&nbsp;supprimé&nbsp;») a seulement le mérite d'exprimer clairement une suppression définitive. Pour une variante épuisée (une couleur, une capacité), la fiche reste entière et seule l'option concernée est grisée.</p>
+
+    <h2 id="ch4">4. Mettre la règle en place en six étapes</h2>
+
+    <p>La mise en place tient en deux à trois jours de travail répartis entre le responsable e-commerce, la personne chargée du SEO et l'intégrateur du site.</p>
+
+    <ol>
+      <li><strong>Écrire la règle de gestion (deux heures, e-commerce et SEO).</strong> Les six situations du tableau, chacune avec son statut, son texte affiché et la personne qui décide.</li>
+      <li><strong>Fixer les seuils de bascule.</strong> Par exemple&nbsp;: une rupture sans date de retour au-delà de 90&nbsp;jours est requalifiée avec le fournisseur&nbsp;; un produit confirmé arrêté passe en page d'archive ou en redirection dans la semaine.</li>
+      <li><strong>Paramétrer le CMS (une journée, intégrateur).</strong> Désactiver le masquage automatique des produits épuisés et la suppression des fiches à stock nul. Sur Shopify, l'option «&nbsp;Continuer à vendre en cas de rupture de stock&nbsp;» ne s'active que si le suivi du stock est activé&nbsp;; elle sert aux précommandes et aux ventes avant arrivage, pas aux produits arrêtés.</li>
+      <li><strong>Brancher les données structurées sur le stock réel.</strong> La propriété <code>availability</code> doit être calculée à partir du stock et du statut fabricant, jamais écrite en dur dans le gabarit.</li>
+      <li><strong>Préparer la table de redirections</strong>, avec l'ancienne URL, la nouvelle URL, le motif et la date. Elle se met à jour à chaque fin de série et se teste avant mise en ligne.</li>
+      <li><strong>Synchroniser le flux Merchant Center</strong> au moins aussi souvent que le stock change, pour que la disponibilité du flux suive celle de la page.</li>
+    </ol>
+
+        <h2 id="ch5">5. Le bloc «&nbsp;produit indisponible&nbsp;», avant et après</h2>
+
+    <p>Le bloc affiché sur une fiche épuisée décide si le visiteur attend, se reporte sur un autre modèle ou part chez un concurrent. L'exemple ci-dessous, conçu pour cet article et sans lien avec une marque réelle, porte sur un produit fictif&nbsp;: un commutateur réseau 24&nbsp;ports vendu à des installateurs et à des services informatiques.</p>
+
+    <h3>Avant</h3>
+
+    <p><em>«&nbsp;Produit épuisé.&nbsp;»</em> Le bouton d'achat disparaît, les caractéristiques sont masquées, aucune date ni alternative n'est proposée.</p>
+
+    <h3>Après</h3>
+
+    <p><em>«&nbsp;Réapprovisionnement annoncé par le fabricant pour la semaine du 18&nbsp;janvier 2027. Recevez un e-mail dès le retour du produit en stock. Besoin d'un commutateur avant cette date&nbsp;? Le modèle 24&nbsp;ports de la gamme supérieure offre les mêmes ports et la même gestion à distance, avec une alimentation redondante en plus. Fiche technique, compatibilités et notice restent consultables ci-dessous.&nbsp;»</em></p>
+
+    <p>La version réécrite garde les caractéristiques, la documentation, une date vérifiable et un remplacement argumenté. Elle suit un principe central des <a href="/articles/article-redaction-fiches-produits-seo.html">fiches produits bien rédigées</a>&nbsp;: répondre à la question que se pose l'acheteur à cet instant précis.</p>
+
+    <div class="outil">
+      <h3>Liste de contrôle de la fiche épuisée</h3>
+      <ul class="checklist">
+        <li>Statut HTTP conforme à la règle de gestion (200, 301 ou 410).</li>
+        <li>Mention de disponibilité visible dès l'arrivée sur la page, sans défilement, avec une date si elle est connue.</li>
+        <li>Alerte de retour en stock par e-mail.</li>
+        <li>Deux produits de remplacement au plus, choisis pour leur compatibilité et non pour leur marge.</li>
+        <li>Caractéristiques, notices et questions-réponses conservées.</li>
+        <li>Valeur <code>availability</code> identique dans la page, les données structurées et le flux.</li>
+      </ul>
+    </div>
+
+    <h2 id="ch6">6. Les réglages qui sabotent le catalogue</h2>
+
+    <p>La plupart des pertes viennent de réglages appliqués en masse, sans distinction de cas. Six erreurs reviennent souvent.</p>
+
+    <ul>
+      <li><strong>Rediriger toutes les fiches arrêtées vers l'accueil.</strong> Le visiteur venu pour une référence précise repart aussitôt. Une redirection n'a de sens que vers un successeur ou, à défaut, vers <a href="/articles/article-texte-page-categorie-ecommerce.html">la page catégorie</a> qui contient de vrais équivalents.</li>
+      <li><strong>Supprimer les fiches en lot après les soldes</strong>, sans regarder leurs clics ni leurs liens&nbsp;: la décision la plus coûteuse.</li>
+      <li><strong>Passer des ruptures temporaires en <code>noindex</code>.</strong> La page sort de l'index et doit tout reconquérir au retour du produit.</li>
+      <li><strong>Laisser des liens internes et le sitemap pointer vers des 404</strong>, ce qui envoie robots et visiteurs vers des impasses.</li>
+      <li><strong>Écrire <code>InStock</code> en dur dans le gabarit des données structurées</strong>, d'où une incohérence avec la page et des refus dans Merchant Center.</li>
+      <li><strong>Déclarer tout le catalogue <code>out_of_stock</code> pendant une fermeture de fin d'année.</strong> Google recommande dans ce cas l'attribut <code>excluded_destination</code>, qui suspend la diffusion sans fausser la disponibilité.</li>
+    </ul>
+
+    <h2 id="ch7">7. Vérifier que le catalogue a tenu</h2>
+
+    <p>Le résultat se juge sur quatre à huit semaines, le temps que Google repasse sur les URL modifiées. Quatre indicateurs suffisent, relevés avant les soldes puis chaque semaine jusqu'à fin février.</p>
+
+    <div class="table-wrap" style="overflow-x:auto;max-width:calc(100vw - 32px)">
+      <table>
+        <thead>
+          <tr><th>Indicateur</th><th>Où le lire</th><th>Seuil visé</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pages en «&nbsp;soft 404&nbsp;» parmi les fiches produits</td><td>Search Console, indexation des pages</td><td>En baisse, puis nul</td></tr>
+          <tr><td>Clics conservés sur les URL redirigées</td><td>Search Console, clics de la nouvelle URL comparés à ceux de l'ancienne</td><td>Proches de leur niveau d'avant la redirection</td></tr>
+          <tr><td>Produits refusés pour disponibilité incohérente</td><td>Merchant Center, diagnostics</td><td>Zéro</td></tr>
+          <tr><td>Liens internes vers des pages en 404 ou 410</td><td>Robot d'exploration du site</td><td>Zéro</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Côté ventes, suivez aussi les inscriptions aux alertes de retour en stock et les clics sur les alternatives proposées.</p>
+
+    <h2 id="ch8">8. En interne ou avec un renfort&nbsp;?</h2>
+
+    <p>Une équipe e-commerce qui dispose d'un intégrateur et d'une personne formée au SEO peut appliquer seule cette méthode&nbsp;: les décisions sont simples une fois la règle écrite. Un renfort devient utile lorsque des centaines de fiches de remplacement ou d'archive sont à rédiger avant la fin des soldes.</p>
+
+    <p>Pour décider, trois critères comptent&nbsp;: le nombre de fiches à fort enjeu, le délai avant la prochaine vague de fins de série et la technicité des produits, qui exige de comprendre compatibilités et caractéristiques pour proposer une alternative crédible. Quand ces trois critères sont élevés, confier <a href="/service-fiches-produits">la rédaction des fiches de remplacement</a> à un spécialiste du contenu produit libère l'équipe pour le paramétrage et les redirections. Les sites marchands tech trouveront d'autres guides propres à leur activité sur la page <a href="/secteur-ecommerce">e-commerce tech</a>.</p>
+
+    <div class="conclusion-box">
+      <p><strong>À retenir&nbsp;:</strong> une fiche épuisée ne se supprime pas par réflexe. Elle reste en ligne tant que le produit peut revenir ou rendre service, se redirige vers un vrai successeur quand il existe et ne disparaît que si elle n'a ni trafic, ni liens, ni équivalent. Écrivez la règle avant les soldes du 6&nbsp;janvier, branchez la disponibilité sur le stock réel et suivez les quatre indicateurs jusqu'à fin février.</p>
+      <p>Envoyez la liste de vos références épuisées ou arrêtées&nbsp;: l'analyse gratuite classe les fiches à fort enjeu et indique, pour chacune, la décision et le texte à prévoir.</p>
+      <a href="/devis" class="final-cta">Faire classer mes fiches épuisées →</a>
+    </div>
+
+    <!-- lexique:debut -->
+    <div class="lexique" style="margin:40px 0 8px;padding:22px 26px 16px;background:#F4F7FC;border:1px solid #DCE5F3;border-radius:14px;font-size:15px;line-height:1.55;color:#33415C">
+      <p style="margin:0 0 12px;font-size:12px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:#1A56DB">Sigles utilisés dans cet article</p>
+      <dl style="margin:0;overflow:hidden">
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">CMS</dt><dd style="margin:0 0 7px 96px">système de gestion de contenu</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">ERP</dt><dd style="margin:0 0 7px 96px">progiciel de gestion intégré</dd>
+      <dt style="float:left;clear:left;min-width:86px;font-weight:800;color:#0B1633">SEO</dt><dd style="margin:0 0 7px 96px">référencement naturel</dd>
+      </dl>
+    </div>
+    <!-- lexique:fin -->
+    <h2 id="faq">Questions fréquentes</h2>
+
+    <div class="faq-item">
+      <h3>Une rupture de stock fait-elle baisser le référencement d'une fiche produit&nbsp;?</h3>
+      <p>Pas forcément. Google peut traiter une fiche épuisée et pauvre en contenu comme une page vide et la retirer des résultats, mais si la fiche garde ses caractéristiques, sa documentation et des alternatives, elle reste utile.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Faut-il mettre une page produit supprimée en 404 ou en 410&nbsp;?</h3>
+      <p>Les deux conviennent&nbsp;: Google traite toutes les erreurs 4xx de la même façon, sauf la 429, et retire de l'index les URL qui les renvoient. Le 410 exprime plus clairement une suppression définitive.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Comment mettre un produit en rupture de stock sur Shopify&nbsp;?</h3>
+      <p>Activez le suivi du stock sur le produit&nbsp;: un article est en rupture lorsque son stock suivi atteint zéro, et il ne peut plus être acheté par défaut. Pour accepter des précommandes, sélectionnez «&nbsp;Continuer à vendre en cas de rupture de stock&nbsp;» dans la section Stock de la fiche.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Faut-il rediriger un produit arrêté vers sa catégorie&nbsp;?</h3>
+      <p>Seulement s'il n'a pas de successeur direct et que la catégorie propose de vrais équivalents. Sinon, une page d'archive qui garde notices et compatibilités sert mieux les clients déjà équipés, et un 410 convient aux produits sans trafic ni liens.</p>
+    </div>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>Google Search Central, «&nbsp;How HTTP status codes affect Google's crawlers&nbsp;» (301 signal fort, 302 signal faible, erreurs 4xx traitées de la même manière sauf 429, URL indexées retirées de l'index), mise à jour le 4&nbsp;février 2026, <a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Google Search Central (version du 8&nbsp;décembre 2026), «&nbsp;Résoudre les problèmes d'exploration de la Recherche Google&nbsp;» (définition des soft 404, pages exclues de la recherche), <a href="https://developers.google.com/search/docs/advanced/crawling/soft-404-errors?hl=fr" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Google Search Central, «&nbsp;Merchant listing (Product, Offer) structured data&nbsp;» (valeurs admises pour <code>availability</code>, une seule valeur par offre), mise à jour le 8&nbsp;septembre 2026, <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Aide Google Merchant Center, «&nbsp;Availability [availability]&nbsp;» (valeurs, date obligatoire pour précommande et commande en attente, cohérence entre page, données structurées, tunnel et flux, <code>excluded_destination</code> en cas de fermeture), consultée le 25&nbsp;décembre 2026, <a href="https://support.google.com/merchants/answer/6324448?hl=en" target="_blank" rel="nofollow noopener">support.google.com</a></li>
+      <li>Matt G. Southern pour Search Engine Journal, «&nbsp;Google: Out Of Stock Products May Impact Search Visibility&nbsp;» (propos de John Mueller en séance de questions-réponses de Google Search Central), 4&nbsp;avril 2022, <a href="https://www.searchenginejournal.com/google-out-of-stock-products-may-impact-search-visibility/444500/" target="_blank" rel="nofollow noopener">searchenginejournal.com</a></li>
+      <li>IHL Group (Greg Buzek), «&nbsp;Retail Inventory Crisis Persists Despite $172 Billion in Improvements&nbsp;» (1&nbsp;730&nbsp;milliards de dollars par an de pertes dues aux ruptures et aux surstocks), 10&nbsp;septembre 2025, <a href="https://www.ihlservices.com/news/analyst-corner/2025/09/retail-inventory-crisis-persists-despite-172-billion-in-improvements" target="_blank" rel="nofollow noopener">ihlservices.com</a></li>
+      <li>IHL Group, «&nbsp;True Cost of Out-of-Stocks &amp; Overstocks: Can Retailers Handle the Truth?&nbsp;» (raisons de départ sans achat en magasin&nbsp;: rayons vides 58,9&nbsp;%, données 2022), étude publiée par Zebra Technologies, <a href="https://www.zebra.com/content/dam/zebra_dam/en/reports/vision-study/ihl-out-of-stock-vision-study-en-us.pdf" target="_blank" rel="nofollow noopener">zebra.com</a></li>
+      <li>Ministère de l'Économie, «&nbsp;Les dates des soldes d'hiver en 2027&nbsp;» (du 6&nbsp;janvier au 9&nbsp;février 2027, période portée à cinq semaines par l'arrêté du 22&nbsp;décembre 2026, dates nationales pour la vente en ligne), 23&nbsp;décembre 2026, <a href="https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027" target="_blank" rel="nofollow noopener">economie.gouv.fr</a></li>
+      <li>Centre d'aide Shopify, «&nbsp;Vendre des produits en rupture de stock&nbsp;» (option réservée aux produits dont le stock est suivi&nbsp;; définition de la rupture), consulté le 25&nbsp;décembre 2026, <a href="https://help.shopify.com/fr/manual/products/inventory/setup/selling-when-out-of-stock" target="_blank" rel="nofollow noopener">help.shopify.com</a></li>
+    </ol>
+
+  <!-- maillage:debut -->
+<section class="maillage" aria-label="Articles liés">
+<style>
+.maillage{margin:44px 0 8px;padding-top:28px;border-top:1px solid #e2e8f0;font-family:inherit}
+.maillage h2{font-size:20px!important;font-weight:800;color:#0F1B3D;margin:0 0 16px!important}
+.mi-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.mi-carte{display:flex;flex-direction:column;gap:8px;border:1px solid #e2e8f0;border-radius:14px;padding:16px 18px;background:#fff;text-decoration:none!important;transition:border-color .2s,box-shadow .2s,transform .2s}
+.mi-carte:hover{border-color:#1A56DB;box-shadow:0 8px 24px rgba(26,86,219,.10);transform:translateY(-2px)}
+.mi-cat{font-size:10.5px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:#1342b0}
+.mi-titre{font-size:14.5px;font-weight:700;line-height:1.4;color:#0F1B3D}
+.mi-lire{margin-top:auto;font-size:12px;color:#64748b}
+</style>
+<h2>À lire aussi</h2>
+<div class="mi-grille"><a class="mi-carte" href="/articles/article-fiche-produit-seo-produits-techniques.html"><span class="mi-cat">E-commerce</span><span class="mi-titre">Fiche produit SEO : optimiser vos produits techniques sans recopier le fabricant</span><span class="mi-lire">Lire l'article · 12 min</span></a><a class="mi-carte" href="/articles/article-redaction-fiches-produits-seo.html"><span class="mi-cat">E-commerce</span><span class="mi-titre">Rédaction de fiches produits SEO : brief, budget et contrôle d&#x27;un catalogue</span><span class="mi-lire">Lire l'article · 12 min</span></a><a class="mi-carte" href="/articles/article-audit-seo-e-commerce.html"><span class="mi-cat">E-commerce</span><span class="mi-titre">Audit SEO e-commerce : la méthode pour trouver ce qui bride votre catalogue</span><span class="mi-lire">Lire l'article · 12 min</span></a></div>
+</section>
+<!-- maillage:fin -->
+</main>
+
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h3>Sommaire</h3>
+      <div class="mini-toc">
+        <a href="#ch1">1. Les pertes</a>
+        <a href="#ch2">2. Diagnostic</a>
+        <a href="#ch3">3. Six situations</a>
+        <a href="#ch4">4. Six étapes</a>
+        <a href="#ch5">5. Avant / après</a>
+        <a href="#ch6">6. Erreurs</a>
+        <a href="#ch7">7. Indicateurs</a>
+        <a href="#ch8">8. Renfort</a>
+        <a href="#faq">FAQ</a>
+        <a href="#sources">Sources</a>
+      </div>
+    </div>
+    <div class="sidebar-card">
+      <div class="author-card">
+        <div class="author-avatar">GD</div>
+        <div>
+          <div class="author-name"><a href="/apropos" rel="author" style="color:inherit;text-decoration:none">Gora Dieme</a></div>
+          <div class="author-role">Fondateur · SEO tech B2B</div>
+        </div>
+      </div>
+    </div>
+    <div class="sidebar-card guide-card">
+      <h3>Vos produits cités par les IA</h3>
+      <p>Livre blanc gratuit : le guide B2B pour que ChatGPT, Perplexity et Gemini citent vos pages de référence.</p>
+      <a href="/livres-blancs/visibilite-ia-b2b-guide.html" class="guide-btn">Télécharger le livre blanc</a>
+    </div>
+  </aside>
+</div>
+
+<div class="nl-band">
+  <div class="nl-band-inner">
+    <h2>📩 La newsletter SEO Tech B2B</h2>
+    <p>Chaque semaine, une stratégie actionnable et une opportunité SEO dans votre secteur.</p>
+    <div class="nl-band-form">
+      <input type="email" class="nl-band-input" id="nlBandEmail" placeholder="votre@email.com"/>
+      <button class="nl-band-btn" id="nlBandBtn" type="button">S'abonner →</button>
+    </div>
+    <p id="nlBandMsg" style="display:none;font-size:12px;color:#fff;margin-top:8px"></p>
+    <p class="nl-band-note">✓ Gratuit · ✓ Sans spam · ✓ Désabonnement en 1 clic</p>
+  </div>
+</div>
+
+<div class="cta-band">
+  <div class="cta-inner">
+    <div>
+      <h2>Du contenu qui performe, pas qui remplit des pages</h2>
+      <p>Vous voulez une stratégie de contenu sur mesure pour votre secteur tech B2B ? Parlons-en.</p>
+      <div class="cta-btns">
+        <button class="btn-white" onclick="window.location='/devis'">Obtenir un devis gratuit →</button>
+        <button class="btn-ghost-cta" onclick="window.location='/services'">Voir nos services →</button>
+      </div>
+    </div>
+    <div class="cta-checks">
+      <div class="cta-check"><span class="cta-ci">✓</span> Réponse sous 24h</div>
+      <div class="cta-check"><span class="cta-ci">✓</span> Audit SEO gratuit</div>
+      <div class="cta-check"><span class="cta-ci">✓</span> Sans engagement</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo"><div class="logo-box">TRD</div><div class="logo-text" style="color:#fff">TechRepair<span>Content</span></div></div>
+      <p>Rédaction SEO & technique pour entreprises SaaS, Tech et E-commerce.</p>
+    </div>
+    <div><h4>Navigation</h4><ul class="flinks"><li><a href="/">Accueil</a></li><li><a href="/apropos">À propos</a></li><li><a href="/services">Services</a></li><li><a href="/tarifs">Tarifs</a></li><li><a href="/secteurs">Secteurs</a></li><li><a href="/blog">Blog</a></li><li><a href="/livres-blancs/">Livres blancs</a></li></ul></div>
+    <div><h4>Ressources</h4><ul class="flinks"><li><a href="/agents-ia">Agents IA</a></li><li><a href="/visibilite-ia">Visibilité dans les IA</a></li><li><a href="/faq">FAQ</a></li><li><a href="/confidentialite">Confidentialité</a></li><li><a href="/mentions-legales">Mentions légales</a></li></ul></div>
+    <div>
+      <h4><a href="/devis" style="color:inherit;text-decoration:none" title="Nous contacter">Contact</a></h4>
+      <ul class="flinks"><li><a href="mailto:contact@techrepaircontent.com">contact@techrepaircontent.com</a></li><li><a href="/devis">Réponse sous 24h</a></li></ul>
+      <div class="fsocial"><a class="fsoc" href="https://www.linkedin.com/in/techrepair-content" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a class="fsoc" href="mailto:contact@techrepaircontent.com" aria-label="Email">✉</a></div><a class="ffollow" href="https://www.linkedin.com/company/techrepaircontent/" target="_blank" rel="noopener" aria-label="Suivre TechRepair Content sur LinkedIn"><span class="ffollow-in">in</span>Suivre sur LinkedIn</a>
+    </div>
+    <div><h4>Basé en France</h4><div style="font-size:22px">🇫🇷</div></div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 TechRepair Content. Tous droits réservés.</span>
+    <span>Fait avec ❤️ en France</span>
+  </div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobileMenu.classList.toggle('open');
+});
+mobileMenu.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  });
+});
+
+const BREVO_FORM_ACTION = 'https://a41ce724.sibforms.com/serve/MUIFAEGqDW1rbNTL0uU5ym6Ux5qJ7TJpdETsCjqRumOCnr-gRU8IGKx8Ic-JLjScrVVWrJVx_YXawDF8ao6y5hYLPvy7h8UJCk3gg9gTHcTaNAWQzbjwLnHO6DPk_HzPb7XY28rHy9JtEMuP-euST6RZutJ_bWOfqZFEtI-UUs9G4HA-O5V8JPwb3jLz0jhwuISuUqZ3Iok5IEyYHg==';
+
+function subscribeToNewsletter(emailInput, msgEl, btnEl) {
+  const email = emailInput.value.trim();
+  const isValidEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+  msgEl.style.display = 'block';
+  if (!isValidEmail) {
+    msgEl.style.color = '#dc2626';
+    msgEl.textContent = "Merci d'entrer une adresse email valide.";
+    return;
+  }
+  const formData = new FormData();
+  formData.append('EMAIL', email);
+  formData.append('email_address_check', '');
+  formData.append('locale', 'fr');
+  formData.append('html_type', 'simple');
+  fetch(BREVO_FORM_ACTION, { method: 'POST', mode: 'no-cors', body: formData }).catch(() => {});
+  msgEl.style.color = '#10b981';
+  msgEl.textContent = 'Merci ! Vérifiez votre boîte mail pour confirmer.';
+  btnEl.textContent = 'Inscription envoyée ✓';
+  btnEl.disabled = true;
+}
+
+const nlBandBtn = document.getElementById('nlBandBtn');
+nlBandBtn.addEventListener('click', () => {
+  subscribeToNewsletter(document.getElementById('nlBandEmail'), document.getElementById('nlBandMsg'), nlBandBtn);
+});
+</script>
+</body>
+</html>

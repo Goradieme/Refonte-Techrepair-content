@@ -1,0 +1,209 @@
+    <p class="intro-lead">Un <strong>produit en rupture de stock</strong> est une référence qu'un site marchand ne peut plus expédier faute de marchandise disponible, soit pour quelques jours en attendant un réapprovisionnement, soit pour de bon lorsque le fabricant l'a retirée de sa gamme&nbsp;: on parle alors de produit arrêté. Le mot «&nbsp;rupture&nbsp;» vient du latin <em>rumpere</em>, «&nbsp;rompre&nbsp;»&nbsp;: c'est la chaîne entre l'offre et la demande qui casse. Pour le SEO (référencement naturel), la question tient en trois mots&nbsp;: garder, rediriger ou supprimer la fiche. Après les fêtes, les fins de série s'accumulent, et les soldes d'hiver 2027, portés exceptionnellement à cinq semaines par un arrêté du 22&nbsp;décembre 2026, courent du 6&nbsp;janvier au 9&nbsp;février dans la plupart des départements, ventes en ligne comprises.</p>
+
+    <p>Sur un catalogue d'électronique, d'informatique ou de matériel professionnel, des centaines de fiches peuvent passer à zéro en quelques semaines. Chaque décision prise au cas par cas, ou laissée au réglage par défaut du CMS (système de gestion de contenu), peut coûter des positions durement gagnées, des liens entrants et des produits refusés dans Google Shopping. La suite donne de quoi trancher vite et proprement&nbsp;: un diagnostic en une demi-journée, un arbre de décision en six situations, la méthode de mise en place, un modèle de bloc «&nbsp;produit indisponible&nbsp;» rédigé et les indicateurs qui prouvent que le catalogue a tenu.</p>
+
+    <div class="key-points">
+      <p class="bloc-titre">Points clés</p>
+      <ul>
+        <li><strong>Une rupture temporaire ne justifie ni suppression ni redirection&nbsp;:</strong> la fiche reste en ligne, avec une disponibilité exacte et des alternatives utiles.</li>
+        <li><strong>Le statut HTTP se choisit selon l'avenir du produit&nbsp;:</strong> 200 s'il revient ou reste utile, 301 vers un successeur réel, 404 ou 410 s'il n'a ni trafic, ni liens, ni équivalent.</li>
+        <li><strong>La disponibilité doit être identique partout&nbsp;:</strong> page, données structurées, tunnel de commande et flux Merchant Center, sous peine de refus des produits.</li>
+        <li><strong>Une règle écrite vaut mieux que mille arbitrages&nbsp;:</strong> des seuils de durée, des responsables et un modèle de texte décidés une fois, appliqués à chaque fin de série.</li>
+      </ul>
+    </div>
+
+    <div class="toc-box">
+      <p class="bloc-titre">📋 Sommaire</p>
+      <ol>
+        <li><a href="#ch1">Ce qu'une fiche épuisée mal gérée fait perdre</a></li>
+        <li><a href="#ch2">Combien de vos fiches sont concernées&nbsp;?</a></li>
+        <li><a href="#ch3">Produit en rupture de stock&nbsp;: garder, rediriger ou supprimer&nbsp;?</a></li>
+        <li><a href="#ch4">Mettre la règle en place en six étapes</a></li>
+        <li><a href="#ch5">Le bloc «&nbsp;produit indisponible&nbsp;», avant et après</a></li>
+        <li><a href="#ch6">Les réglages qui sabotent le catalogue</a></li>
+        <li><a href="#ch7">Vérifier que le catalogue a tenu</a></li>
+        <li><a href="#ch8">En interne ou avec un renfort&nbsp;?</a></li>
+      </ol>
+    </div>
+
+    <h2 id="ch1">1. Ce qu'une fiche épuisée mal gérée fait perdre</h2>
+
+    <p>Une fiche épuisée mal traitée fait perdre sur trois tableaux&nbsp;: la visibilité de la page, l'autorité de ses liens et la diffusion du produit dans Google Shopping. Chacun de ces effets découle d'un réglage précis, donc corrigeable.</p>
+
+    <h3>Le risque de la page vide</h3>
+
+    <p>Google appelle «&nbsp;soft 404&nbsp;» une page qui annonce au visiteur que le contenu n'existe pas tout en renvoyant un code 200, celui d'une page valide&nbsp;; ces pages sont exclues des résultats de recherche. En 2022, John Mueller, porte-parole de Google pour la recherche, expliquait qu'une fiche épuisée pouvait être traitée de la même façon, en précisant que ce n'était pas systématique et qu'une page riche en informations sur le produit pouvait rester pertinente&nbsp;; le reste du site, lui, n'est pas touché. Une <a href="/articles/article-fiche-produit-seo-produits-techniques.html">fiche produit technique</a> réduite à une photo, un prix barré et la mention «&nbsp;épuisé&nbsp;» ressemble justement à une page vide.</p>
+
+    <h3>Les liens et l'historique perdus</h3>
+
+    <p>À l'inverse, supprimer la page fait disparaître l'URL de l'index&nbsp;: d'après la documentation de Google (version de février 2026), une adresse déjà indexée qui renvoie un code 4xx en est retirée. Les liens placés vers cette fiche par des forums, des comparateurs ou des blogs ne mènent plus nulle part. Quand un produit de remplacement existe, une redirection lui transmettrait ce capital.</p>
+
+    <h3>Les refus dans Google Shopping</h3>
+
+    <p>Le troisième coût est commercial. Le centre d'aide de Google Merchant Center exige une disponibilité cohérente entre la page, les données structurées, le tunnel de commande et le flux de produits&nbsp;: un écart peut entraîner le refus du produit. Une fiche affichée «&nbsp;épuisée&nbsp;» mais déclarée <code>in_stock</code> dans le flux risque donc d'être désapprouvée.</p>
+
+    <div class="stat-row">
+      <div class="stat"><b>1&nbsp;730&nbsp;Md$</b><span>de pertes annuelles dues aux ruptures et aux surstocks dans le commerce mondial (IHL Group, septembre 2025)</span></div>
+      <div class="stat"><b>58,9&nbsp;%</b><span>des clients repartis sans acheter citent des rayons vides comme raison (IHL Group, données 2022, commerce en magasin)</span></div>
+      <div class="stat"><b>5&nbsp;semaines</b><span>de soldes d'hiver en 2027, du 6&nbsp;janvier au 9&nbsp;février en métropole pour la plupart des départements (economie.gouv.fr, décembre 2026)</span></div>
+    </div>
+
+    <h2 id="ch2">2. Combien de vos fiches sont concernées&nbsp;?</h2>
+
+    <p>Le diagnostic consiste à croiser trois listes&nbsp;: les références à stock nul, les URL qui reçoivent encore du trafic ou des liens, et les erreurs signalées par Google. Comptez une demi-journée avec un tableur, même pour plusieurs milliers de références.</p>
+
+    <ol>
+      <li><strong>Exporter le catalogue</strong> depuis le CMS ou l'ERP (progiciel de gestion intégré), avec la référence, l'URL, le stock, la date de dernière vente, la date de réassort annoncée par le fournisseur et le statut fabricant (actif ou arrêté).</li>
+      <li><strong>Ajouter le trafic organique</strong>&nbsp;: les clics et impressions de chaque page sur douze mois, tirés du rapport Performances de la Search Console.</li>
+      <li><strong>Ajouter les liens entrants</strong> de chaque URL et le nombre de liens internes qui y mènent, relevé par un robot d'exploration.</li>
+      <li><strong>Relever les alertes de Google</strong>&nbsp;: pages marquées «&nbsp;soft 404&nbsp;» ou introuvables dans le rapport d'indexation de la Search Console, produits refusés pour disponibilité incohérente dans Merchant Center.</li>
+    </ol>
+
+    <p>Le tri final range chaque fiche en trois groupes&nbsp;: les fiches à fort enjeu (clics, liens ou chiffre d'affaires notables), les fiches à enjeu moyen et les fiches sans enjeu. Ce classement complète <a href="/articles/article-audit-seo-e-commerce.html">un audit SEO e-commerce</a>, qui révèle souvent que les ruptures non traitées gonflent le nombre de pages faibles du catalogue. Les décisions délicates portent sur le premier groupe.</p>
+
+    <h2 id="ch3">3. Produit en rupture de stock&nbsp;: garder, rediriger ou supprimer&nbsp;?</h2>
+
+    <p>La bonne décision dépend de l'avenir du produit, pas de son stock du jour. Le tableau suivant couvre les six situations rencontrées sur un catalogue tech.</p>
+
+    <div class="table-wrap" style="overflow-x:auto;max-width:calc(100vw - 32px)">
+      <table>
+        <thead>
+          <tr><th>Situation</th><th>Statut HTTP</th><th>Contenu de la fiche</th><th>Données structurées et flux</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Rupture temporaire, date de retour connue</td><td>200</td><td>Date de retour, alerte e-mail, alternatives</td><td><code>BackOrder</code> et <code>backorder</code> avec date si la commande reste ouverte, sinon <code>OutOfStock</code></td></tr>
+          <tr><td>Rupture temporaire, date inconnue</td><td>200</td><td>Alerte e-mail, alternatives, caractéristiques complètes</td><td><code>OutOfStock</code> et <code>out_of_stock</code></td></tr>
+          <tr><td>Nouveau produit pas encore sorti</td><td>200</td><td>Date de sortie, conditions de précommande</td><td><code>PreOrder</code> et <code>preorder</code> avec date</td></tr>
+          <tr><td>Produit arrêté, successeur direct</td><td>301 vers le successeur</td><td>Mention de l'ancienne référence sur la nouvelle fiche</td><td>Ancien produit retiré du flux</td></tr>
+          <tr><td>Produit arrêté, page encore utile (notices, compatibilité, trafic)</td><td>200</td><td>Page d'archive&nbsp;: documentation, pièces, modèle conseillé</td><td><code>Discontinued</code>, produit retiré du flux</td></tr>
+          <tr><td>Produit arrêté, sans trafic, ni liens, ni équivalent</td><td>410 ou 404</td><td>Aucun&nbsp;; liens internes et sitemap nettoyés</td><td>Produit retiré du flux</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Les valeurs <code>BackOrder</code>, <code>Discontinued</code>, <code>OutOfStock</code> et <code>PreOrder</code> figurent dans la liste admise par Google pour la propriété <code>availability</code> des fiches marchandes&nbsp;; une seule valeur est autorisée par offre. Côté Merchant Center, les mentions <code>preorder</code> et <code>backorder</code> imposent l'attribut <code>availability_date</code>, et cette date doit aussi être visible sur la page.</p>
+
+    <div class="callout">
+      <p><strong>301 ou 302&nbsp;?</strong> La documentation de Google traite une redirection 301 comme un signal fort que la page cible doit être prise en compte, et une 302 comme un signal faible. Pour un produit remplacé définitivement, la 301 s'impose&nbsp;; une 302 ne se justifie que pour une substitution provisoire, et une rupture temporaire n'en demande aucune.</p>
+    </div>
+
+    <p>Quant au choix entre 404 et 410, il pèse peu&nbsp;: Google indique qu'il traite de la même manière toutes les erreurs 4xx, sauf la 429. Un 410 («&nbsp;supprimé&nbsp;») a seulement le mérite d'exprimer clairement une suppression définitive. Pour une variante épuisée (une couleur, une capacité), la fiche reste entière et seule l'option concernée est grisée.</p>
+
+    <h2 id="ch4">4. Mettre la règle en place en six étapes</h2>
+
+    <p>La mise en place tient en deux à trois jours de travail répartis entre le responsable e-commerce, la personne chargée du SEO et l'intégrateur du site.</p>
+
+    <ol>
+      <li><strong>Écrire la règle de gestion (deux heures, e-commerce et SEO).</strong> Les six situations du tableau, chacune avec son statut, son texte affiché et la personne qui décide.</li>
+      <li><strong>Fixer les seuils de bascule.</strong> Par exemple&nbsp;: une rupture sans date de retour au-delà de 90&nbsp;jours est requalifiée avec le fournisseur&nbsp;; un produit confirmé arrêté passe en page d'archive ou en redirection dans la semaine.</li>
+      <li><strong>Paramétrer le CMS (une journée, intégrateur).</strong> Désactiver le masquage automatique des produits épuisés et la suppression des fiches à stock nul. Sur Shopify, l'option «&nbsp;Continuer à vendre en cas de rupture de stock&nbsp;» ne s'active que si le suivi du stock est activé&nbsp;; elle sert aux précommandes et aux ventes avant arrivage, pas aux produits arrêtés.</li>
+      <li><strong>Brancher les données structurées sur le stock réel.</strong> La propriété <code>availability</code> doit être calculée à partir du stock et du statut fabricant, jamais écrite en dur dans le gabarit.</li>
+      <li><strong>Préparer la table de redirections</strong>, avec l'ancienne URL, la nouvelle URL, le motif et la date. Elle se met à jour à chaque fin de série et se teste avant mise en ligne.</li>
+      <li><strong>Synchroniser le flux Merchant Center</strong> au moins aussi souvent que le stock change, pour que la disponibilité du flux suive celle de la page.</li>
+    </ol>
+
+        <h2 id="ch5">5. Le bloc «&nbsp;produit indisponible&nbsp;», avant et après</h2>
+
+    <p>Le bloc affiché sur une fiche épuisée décide si le visiteur attend, se reporte sur un autre modèle ou part chez un concurrent. L'exemple ci-dessous, conçu pour cet article et sans lien avec une marque réelle, porte sur un produit fictif&nbsp;: un commutateur réseau 24&nbsp;ports vendu à des installateurs et à des services informatiques.</p>
+
+    <h3>Avant</h3>
+
+    <p><em>«&nbsp;Produit épuisé.&nbsp;»</em> Le bouton d'achat disparaît, les caractéristiques sont masquées, aucune date ni alternative n'est proposée.</p>
+
+    <h3>Après</h3>
+
+    <p><em>«&nbsp;Réapprovisionnement annoncé par le fabricant pour la semaine du 18&nbsp;janvier 2027. Recevez un e-mail dès le retour du produit en stock. Besoin d'un commutateur avant cette date&nbsp;? Le modèle 24&nbsp;ports de la gamme supérieure offre les mêmes ports et la même gestion à distance, avec une alimentation redondante en plus. Fiche technique, compatibilités et notice restent consultables ci-dessous.&nbsp;»</em></p>
+
+    <p>La version réécrite garde les caractéristiques, la documentation, une date vérifiable et un remplacement argumenté. Elle suit un principe central des <a href="/articles/article-redaction-fiches-produits-seo.html">fiches produits bien rédigées</a>&nbsp;: répondre à la question que se pose l'acheteur à cet instant précis.</p>
+
+    <div class="outil">
+      <h3>Liste de contrôle de la fiche épuisée</h3>
+      <ul class="checklist">
+        <li>Statut HTTP conforme à la règle de gestion (200, 301 ou 410).</li>
+        <li>Mention de disponibilité visible dès l'arrivée sur la page, sans défilement, avec une date si elle est connue.</li>
+        <li>Alerte de retour en stock par e-mail.</li>
+        <li>Deux produits de remplacement au plus, choisis pour leur compatibilité et non pour leur marge.</li>
+        <li>Caractéristiques, notices et questions-réponses conservées.</li>
+        <li>Valeur <code>availability</code> identique dans la page, les données structurées et le flux.</li>
+      </ul>
+    </div>
+
+    <h2 id="ch6">6. Les réglages qui sabotent le catalogue</h2>
+
+    <p>La plupart des pertes viennent de réglages appliqués en masse, sans distinction de cas. Six erreurs reviennent souvent.</p>
+
+    <ul>
+      <li><strong>Rediriger toutes les fiches arrêtées vers l'accueil.</strong> Le visiteur venu pour une référence précise repart aussitôt. Une redirection n'a de sens que vers un successeur ou, à défaut, vers <a href="/articles/article-texte-page-categorie-ecommerce.html">la page catégorie</a> qui contient de vrais équivalents.</li>
+      <li><strong>Supprimer les fiches en lot après les soldes</strong>, sans regarder leurs clics ni leurs liens&nbsp;: la décision la plus coûteuse.</li>
+      <li><strong>Passer des ruptures temporaires en <code>noindex</code>.</strong> La page sort de l'index et doit tout reconquérir au retour du produit.</li>
+      <li><strong>Laisser des liens internes et le sitemap pointer vers des 404</strong>, ce qui envoie robots et visiteurs vers des impasses.</li>
+      <li><strong>Écrire <code>InStock</code> en dur dans le gabarit des données structurées</strong>, d'où une incohérence avec la page et des refus dans Merchant Center.</li>
+      <li><strong>Déclarer tout le catalogue <code>out_of_stock</code> pendant une fermeture de fin d'année.</strong> Google recommande dans ce cas l'attribut <code>excluded_destination</code>, qui suspend la diffusion sans fausser la disponibilité.</li>
+    </ul>
+
+    <h2 id="ch7">7. Vérifier que le catalogue a tenu</h2>
+
+    <p>Le résultat se juge sur quatre à huit semaines, le temps que Google repasse sur les URL modifiées. Quatre indicateurs suffisent, relevés avant les soldes puis chaque semaine jusqu'à fin février.</p>
+
+    <div class="table-wrap" style="overflow-x:auto;max-width:calc(100vw - 32px)">
+      <table>
+        <thead>
+          <tr><th>Indicateur</th><th>Où le lire</th><th>Seuil visé</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pages en «&nbsp;soft 404&nbsp;» parmi les fiches produits</td><td>Search Console, indexation des pages</td><td>En baisse, puis nul</td></tr>
+          <tr><td>Clics conservés sur les URL redirigées</td><td>Search Console, clics de la nouvelle URL comparés à ceux de l'ancienne</td><td>Proches de leur niveau d'avant la redirection</td></tr>
+          <tr><td>Produits refusés pour disponibilité incohérente</td><td>Merchant Center, diagnostics</td><td>Zéro</td></tr>
+          <tr><td>Liens internes vers des pages en 404 ou 410</td><td>Robot d'exploration du site</td><td>Zéro</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Côté ventes, suivez aussi les inscriptions aux alertes de retour en stock et les clics sur les alternatives proposées.</p>
+
+    <h2 id="ch8">8. En interne ou avec un renfort&nbsp;?</h2>
+
+    <p>Une équipe e-commerce qui dispose d'un intégrateur et d'une personne formée au SEO peut appliquer seule cette méthode&nbsp;: les décisions sont simples une fois la règle écrite. Un renfort devient utile lorsque des centaines de fiches de remplacement ou d'archive sont à rédiger avant la fin des soldes.</p>
+
+    <p>Pour décider, trois critères comptent&nbsp;: le nombre de fiches à fort enjeu, le délai avant la prochaine vague de fins de série et la technicité des produits, qui exige de comprendre compatibilités et caractéristiques pour proposer une alternative crédible. Quand ces trois critères sont élevés, confier <a href="/service-fiches-produits">la rédaction des fiches de remplacement</a> à un spécialiste du contenu produit libère l'équipe pour le paramétrage et les redirections. Les sites marchands tech trouveront d'autres guides propres à leur activité sur la page <a href="/secteur-ecommerce">e-commerce tech</a>.</p>
+
+    <div class="conclusion-box">
+      <p><strong>À retenir&nbsp;:</strong> une fiche épuisée ne se supprime pas par réflexe. Elle reste en ligne tant que le produit peut revenir ou rendre service, se redirige vers un vrai successeur quand il existe et ne disparaît que si elle n'a ni trafic, ni liens, ni équivalent. Écrivez la règle avant les soldes du 6&nbsp;janvier, branchez la disponibilité sur le stock réel et suivez les quatre indicateurs jusqu'à fin février.</p>
+      <p>Envoyez la liste de vos références épuisées ou arrêtées&nbsp;: l'analyse gratuite classe les fiches à fort enjeu et indique, pour chacune, la décision et le texte à prévoir.</p>
+      <a href="/devis" class="final-cta">Faire classer mes fiches épuisées →</a>
+    </div>
+
+    <h2 id="faq">Questions fréquentes</h2>
+
+    <div class="faq-item">
+      <h3>Une rupture de stock fait-elle baisser le référencement d'une fiche produit&nbsp;?</h3>
+      <p>Pas forcément. Google peut traiter une fiche épuisée et pauvre en contenu comme une page vide et la retirer des résultats, mais si la fiche garde ses caractéristiques, sa documentation et des alternatives, elle reste utile.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Faut-il mettre une page produit supprimée en 404 ou en 410&nbsp;?</h3>
+      <p>Les deux conviennent&nbsp;: Google traite toutes les erreurs 4xx de la même façon, sauf la 429, et retire de l'index les URL qui les renvoient. Le 410 exprime plus clairement une suppression définitive.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Comment mettre un produit en rupture de stock sur Shopify&nbsp;?</h3>
+      <p>Activez le suivi du stock sur le produit&nbsp;: un article est en rupture lorsque son stock suivi atteint zéro, et il ne peut plus être acheté par défaut. Pour accepter des précommandes, sélectionnez «&nbsp;Continuer à vendre en cas de rupture de stock&nbsp;» dans la section Stock de la fiche.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Faut-il rediriger un produit arrêté vers sa catégorie&nbsp;?</h3>
+      <p>Seulement s'il n'a pas de successeur direct et que la catégorie propose de vrais équivalents. Sinon, une page d'archive qui garde notices et compatibilités sert mieux les clients déjà équipés, et un 410 convient aux produits sans trafic ni liens.</p>
+    </div>
+
+    <h2 id="sources">Sources</h2>
+    <ol class="sources">
+      <li>Google Search Central, «&nbsp;How HTTP status codes affect Google's crawlers&nbsp;» (301 signal fort, 302 signal faible, erreurs 4xx traitées de la même manière sauf 429, URL indexées retirées de l'index), mise à jour le 4&nbsp;février 2026, <a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Google Search Central (version du 8&nbsp;décembre 2026), «&nbsp;Résoudre les problèmes d'exploration de la Recherche Google&nbsp;» (définition des soft 404, pages exclues de la recherche), <a href="https://developers.google.com/search/docs/advanced/crawling/soft-404-errors?hl=fr" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Google Search Central, «&nbsp;Merchant listing (Product, Offer) structured data&nbsp;» (valeurs admises pour <code>availability</code>, une seule valeur par offre), mise à jour le 8&nbsp;septembre 2026, <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing" target="_blank" rel="nofollow noopener">developers.google.com</a></li>
+      <li>Aide Google Merchant Center, «&nbsp;Availability [availability]&nbsp;» (valeurs, date obligatoire pour précommande et commande en attente, cohérence entre page, données structurées, tunnel et flux, <code>excluded_destination</code> en cas de fermeture), consultée le 25&nbsp;décembre 2026, <a href="https://support.google.com/merchants/answer/6324448?hl=en" target="_blank" rel="nofollow noopener">support.google.com</a></li>
+      <li>Matt G. Southern pour Search Engine Journal, «&nbsp;Google: Out Of Stock Products May Impact Search Visibility&nbsp;» (propos de John Mueller en séance de questions-réponses de Google Search Central), 4&nbsp;avril 2022, <a href="https://www.searchenginejournal.com/google-out-of-stock-products-may-impact-search-visibility/444500/" target="_blank" rel="nofollow noopener">searchenginejournal.com</a></li>
+      <li>IHL Group (Greg Buzek), «&nbsp;Retail Inventory Crisis Persists Despite $172 Billion in Improvements&nbsp;» (1&nbsp;730&nbsp;milliards de dollars par an de pertes dues aux ruptures et aux surstocks), 10&nbsp;septembre 2025, <a href="https://www.ihlservices.com/news/analyst-corner/2025/09/retail-inventory-crisis-persists-despite-172-billion-in-improvements" target="_blank" rel="nofollow noopener">ihlservices.com</a></li>
+      <li>IHL Group, «&nbsp;True Cost of Out-of-Stocks &amp; Overstocks: Can Retailers Handle the Truth?&nbsp;» (raisons de départ sans achat en magasin&nbsp;: rayons vides 58,9&nbsp;%, données 2022), étude publiée par Zebra Technologies, <a href="https://www.zebra.com/content/dam/zebra_dam/en/reports/vision-study/ihl-out-of-stock-vision-study-en-us.pdf" target="_blank" rel="nofollow noopener">zebra.com</a></li>
+      <li>Ministère de l'Économie, «&nbsp;Les dates des soldes d'hiver en 2027&nbsp;» (du 6&nbsp;janvier au 9&nbsp;février 2027, période portée à cinq semaines par l'arrêté du 22&nbsp;décembre 2026, dates nationales pour la vente en ligne), 23&nbsp;décembre 2026, <a href="https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/les-dates-des-soldes-dhiver-en-2027" target="_blank" rel="nofollow noopener">economie.gouv.fr</a></li>
+      <li>Centre d'aide Shopify, «&nbsp;Vendre des produits en rupture de stock&nbsp;» (option réservée aux produits dont le stock est suivi&nbsp;; définition de la rupture), consulté le 25&nbsp;décembre 2026, <a href="https://help.shopify.com/fr/manual/products/inventory/setup/selling-when-out-of-stock" target="_blank" rel="nofollow noopener">help.shopify.com</a></li>
+    </ol>
