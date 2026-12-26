@@ -105,7 +105,7 @@
     etapes: ['Relisez le constat ci-dessus et identifiez l’élément de la page concerné.', 'Corrigez-le sur cette page, puis sur les modèles de pages qui la produisent.', 'Relancez l’audit pour vérifier la correction.'],
     code: null };
 
-  function sansHtml(s) { var d = document.createElement('div'); d.innerHTML = String(s == null ? '' : s); return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function sansHtml(s) { var d = document.createElement('div'); d.innerHTML = String(s == null ? '' : s).replace(/<(?!\/?(?:a|b|br|code|em|i|li|p|small|span|strong|sub|sup|ul)\b)/gi, '&lt;'); /* « Balise <title> » reste du texte */ return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
   function fiche(check) {
     var t = sansHtml(check.label) + ' ' + sansHtml(check.detail);
     for (var i = 0; i < FICHES.length; i++) if (FICHES[i].motif.test(sansHtml(check.label))) return FICHES[i];
@@ -244,7 +244,7 @@
         bloc.push({ text: [{ text: 'Ce que l’analyse a relevé sur votre page  ', bold: true, color: C.nuit }, { text: x.c.detail || x.c.label }], fontSize: 9.5, color: C.texte, lineHeight: 1.35, margin: [0, 0, 0, 6] });
         bloc.push({ text: [{ text: 'Pourquoi c’est important  ', bold: true, color: C.nuit }, { text: f.pourquoi }], fontSize: 9.5, color: C.texte, lineHeight: 1.35, margin: [0, 0, 0, 6] });
         bloc.push({ text: 'Comment corriger (à transmettre à la personne qui gère votre site si besoin)', bold: true, color: C.nuit, fontSize: 9.5, margin: [0, 0, 0, 3] });
-        bloc.push({ ol: f.etapes, fontSize: 9.5, color: C.texte, lineHeight: 1.35, markerColor: C.bleu, margin: [0, 0, 0, f.code ? 8 : 0] });
+        bloc.push({ ol: f.etapes.slice(), /* copie : pdfmake modifie la liste, ce qui faisait échouer le rapport suivant */ fontSize: 9.5, color: C.texte, lineHeight: 1.35, markerColor: C.bleu, margin: [0, 0, 0, f.code ? 8 : 0] });
         if (f.code) bloc.push({ unbreakable: true, stack: [encadre([{ text: f.code, font: 'Mono', fontSize: 7.6, color: '#E2E8F0', lineHeight: 1.3, preserveLeadingSpaces: true }], C.nuit, null, [12, 10, 12, 10])] });
         contenu.push({ margin: [0, 0, 0, 14], stack: [encadre(bloc, '#fff', C.bord)] });
       });
