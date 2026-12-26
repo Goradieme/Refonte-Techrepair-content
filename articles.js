@@ -906,7 +906,7 @@ const ARTICLES = [
   },
   {
     titre:    "Baromètre RH : publier une étude annuelle qui attire liens, presse et DRH",
-    extrait:  "Un éditeur de logiciel RH qui publie des chiffres inédits obtient des liens, des reprises et des rendez-vous. Test en cinq questions, méthode en huit étapes sur douze semaines, questionnaire type en seize questions, marge d'erreur et fiche de méthode à copier.",
+    extrait:  "Un éditeur de logiciel RH qui publie des chiffres inédits peut obtenir des liens, des reprises et des rendez-vous. Test en cinq questions, méthode en huit étapes sur douze semaines, questionnaire type en seize questions, marge d'erreur et fiche de méthode à copier.",
     auteur:   "Gora Dieme",
     date:     "2026-12-26",
     categorie:"rh",
