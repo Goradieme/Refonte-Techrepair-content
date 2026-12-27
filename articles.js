@@ -917,4 +917,17 @@ const ARTICLES = [
     motCle:   "baromètre RH",
     metaDesc: "Baromètre RH : diagnostic en cinq questions, méthode en huit étapes sur douze semaines, questionnaire type, calcul d'échantillon et indicateurs de retombées."
   },
+  {
+    titre:    "SEO plateforme agréée : être choisie par les PME avant septembre 2027",
+    extrait:  "Les PME doivent émettre leurs factures électroniques le 1er septembre 2027 et choisissent leur plateforme agréée sur Google. Carte des requêtes réelles, diagnostic en six questions, cinq pages à publier dans l'ordre et gabarit de page preuve.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-27",
+    categorie:"fintech",
+    lecture:  "12 min",
+    lien:     "articles/article-seo-plateforme-agreee.html",
+    image:    "articles/seo-plateforme-agreee-cover.jpg",
+    slug:     "seo-plateforme-agreee",
+    motCle:   "SEO plateforme agréée",
+    metaDesc: "SEO plateforme agréée : les recherches réelles des PME, un diagnostic en six questions, cinq pages à publier avant septembre 2027 et un gabarit de page preuve."
+  },
 ];
