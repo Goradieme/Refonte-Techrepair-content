@@ -244,7 +244,10 @@
   "workflows",
   "ymyl",
   "zapier",
-  "zero-click"
+  "zero-click",
+  "tiime",
+  "pennylane",
+  "shine"
  ],
  "regles_desactivees": [
   "FRENCH_WHITESPACE",

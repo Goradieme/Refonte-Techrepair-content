@@ -468,6 +468,14 @@
     "ECW": {
       "developpe": "European Cyber Week",
       "cle": "european cyber week"
+    },
+    "LMNP": {
+      "developpe": "loueur en meublé non professionnel",
+      "cle": "loueurs? en meuble non professionnels?"
+    },
+    "SCI": {
+      "developpe": "société civile immobilière",
+      "cle": "societes? civiles? immobilieres?"
     }
   },
   "ignorer": [
@@ -581,7 +589,8 @@
     "CERT",
     "SRI",
     "SAP",
-    "ADP", "IHL",
+    "ADP",
+    "IHL",
     "ESET",
     "WAVE",
     "NVDA",
