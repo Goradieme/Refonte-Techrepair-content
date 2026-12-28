@@ -1,0 +1,39 @@
+{
+  "slug": "agent-ia-service-client-saas",
+  "categorie": "saas",
+  "date": "2026-12-28",
+  "titre": "Agent IA service client : automatiser le support de niveau 1 d'un SaaS sans perdre vos clients",
+  "titreSeo": "Agent IA service client SaaS : méthode, coût et modèle",
+  "h1": "Agent IA service client : automatiser le support de niveau 1 d'un SaaS sans perdre vos clients",
+  "filAriane": "Agent IA service client",
+  "motCle": "agent IA service client",
+  "metaDesc": "Agent IA service client pour un SaaS : trier 200 tickets, déployer en sept étapes, fiche de cadrage à copier, coût à la résolution et obligations de l'AI Act.",
+  "extrait": "Quelles demandes confier à un agent IA, comment le déployer en six semaines, quelles règles lui donner et comment prouver qu'il ne fait pas fuir les clients : la méthode pour le support de niveau 1 d'un éditeur SaaS, avec une fiche de cadrage prête à copier.",
+  "image": "articles/agent-ia-service-client-saas-cover.jpg",
+  "imageAlt": "Agent IA service client : automatiser le support de niveau 1 d'un éditeur SaaS",
+  "sommaireCourt": {
+    "ch1": "1. Le frein",
+    "ch2": "2. Le tri",
+    "ch3": "3. Chatbot ou agent",
+    "ch4": "4. Sept étapes",
+    "ch5": "5. Fiche de cadrage",
+    "ch6": "6. Écueils",
+    "ch7": "7. Indicateurs",
+    "ch8": "8. Coût",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Les agents IA au service du B2B",
+    "texte": "Livre blanc gratuit : les tâches marketing et commerciales qu'un agent IA peut prendre en charge, avec les garde-fous à prévoir.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "agents-ia",
+  "pagesLiees": [
+    "/agents-ia",
+    "/secteur-saas",
+    "/devis"
+  ],
+  "remplacer": true
+}

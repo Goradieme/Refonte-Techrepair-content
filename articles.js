@@ -930,4 +930,17 @@ const ARTICLES = [
     motCle:   "SEO plateforme agréée",
     metaDesc: "SEO plateforme agréée : les recherches réelles des PME, un diagnostic en six questions, cinq pages à publier avant septembre 2027 et un gabarit de page preuve."
   },
+  {
+    titre:    "Agent IA service client : automatiser le support de niveau 1 d'un SaaS sans perdre vos clients",
+    extrait:  "Quelles demandes confier à un agent IA, comment le déployer en six semaines, quelles règles lui donner et comment prouver qu'il ne fait pas fuir les clients : la méthode pour le support de niveau 1 d'un éditeur SaaS, avec une fiche de cadrage prête à copier.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-28",
+    categorie:"saas",
+    lecture:  "12 min",
+    lien:     "articles/article-agent-ia-service-client-saas.html",
+    image:    "articles/agent-ia-service-client-saas-cover.jpg",
+    slug:     "agent-ia-service-client-saas",
+    motCle:   "agent IA service client",
+    metaDesc: "Agent IA service client pour un SaaS : trier 200 tickets, déployer en sept étapes, fiche de cadrage à copier, coût à la résolution et obligations de l'AI Act."
+  },
 ];
