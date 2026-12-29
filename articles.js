@@ -943,4 +943,17 @@ const ARTICLES = [
     motCle:   "agent IA service client",
     metaDesc: "Agent IA service client pour un SaaS : trier 200 tickets, déployer en sept étapes, fiche de cadrage à copier, coût à la résolution et obligations de l'AI Act."
   },
+  {
+    titre:    "Visa de sécurité ANSSI : en faire une preuve que les RSSI trouvent et vérifient sur votre site",
+    extrait:  "Certification CSPN, EUCC ou qualification : comment présenter un visa de sécurité ANSSI sur le site d'un éditeur pour qu'il se classe sur les recherches des acheteurs et résiste à leur vérification, avec un gabarit de page prêt à copier.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-29",
+    categorie:"cyber",
+    lecture:  "12 min",
+    lien:     "articles/article-visa-securite-anssi-site-editeur.html",
+    image:    "articles/visa-securite-anssi-site-editeur-cover.jpg",
+    slug:     "visa-securite-anssi-site-editeur",
+    motCle:   "visa de sécurité ANSSI",
+    metaDesc: "Visa de sécurité ANSSI : certification ou qualification, mentions exactes, gabarit de page preuve et erreurs à éviter pour convaincre les RSSI qui vérifient."
+  },
 ];

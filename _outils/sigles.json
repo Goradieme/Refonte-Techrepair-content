@@ -476,6 +476,26 @@
     "SCI": {
       "developpe": "société civile immobilière",
       "cle": "societes? civiles? immobilieres?"
+    },
+    "CESTI": {
+      "developpe": "centre d'évaluation de la sécurité des technologies de l'information",
+      "cle": "centres? d.evaluation de la securite"
+    },
+    "CSPN": {
+      "developpe": "certification de sécurité de premier niveau",
+      "cle": "securite de premier niveau"
+    },
+    "EUCC": {
+      "developpe": "schéma européen de certification fondé sur les Critères Communs",
+      "cle": "schema europeen de certification"
+    },
+    "LPM": {
+      "developpe": "loi de programmation militaire",
+      "cle": "loi de programmation militaire"
+    },
+    "RGS": {
+      "developpe": "référentiel général de sécurité",
+      "cle": "referentiel general de securite"
     }
   },
   "ignorer": [
