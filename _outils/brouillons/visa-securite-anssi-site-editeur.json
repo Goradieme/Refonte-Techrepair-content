@@ -1,0 +1,39 @@
+{
+  "slug": "visa-securite-anssi-site-editeur",
+  "categorie": "cyber",
+  "date": "2026-12-29",
+  "titre": "Visa de sécurité ANSSI : en faire une preuve que les RSSI trouvent et vérifient sur votre site",
+  "titreSeo": "Visa de sécurité ANSSI : le valoriser sur votre site",
+  "h1": "Visa de sécurité ANSSI : en faire une preuve que les RSSI trouvent et vérifient sur votre site",
+  "filAriane": "Visa de sécurité ANSSI",
+  "motCle": "visa de sécurité ANSSI",
+  "metaDesc": "Visa de sécurité ANSSI : certification ou qualification, mentions exactes, gabarit de page preuve et erreurs à éviter pour convaincre les RSSI qui vérifient.",
+  "extrait": "Certification CSPN, EUCC ou qualification : comment présenter un visa de sécurité ANSSI sur le site d'un éditeur pour qu'il se classe sur les recherches des acheteurs et résiste à leur vérification, avec un gabarit de page prêt à copier.",
+  "image": "articles/visa-securite-anssi-site-editeur-cover.jpg",
+  "imageAlt": "Visa de sécurité ANSSI : la page preuve d'un éditeur de cybersécurité",
+  "sommaireCourt": {
+    "ch1": "1. La preuve invisible",
+    "ch2": "2. Certification ou qualification",
+    "ch3": "3. Le contrôle d'un RSSI",
+    "ch4": "4. Six étapes",
+    "ch5": "5. Gabarit",
+    "ch6": "6. Formulations à bannir",
+    "ch7": "7. Contenus associés",
+    "ch8": "8. Mesure",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Être cité par les IA en B2B",
+    "texte": "Livre blanc gratuit : comment une marque B2B devient une source que ChatGPT, Gemini et Perplexity citent.",
+    "lien": "/livres-blancs/visibilite-ia-b2b-guide.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "articles-seo",
+  "pagesLiees": [
+    "/service-articles-seo",
+    "/secteur-cybersecurite",
+    "/devis"
+  ],
+  "remplacer": true
+}
