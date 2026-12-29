@@ -9,7 +9,7 @@
   "motCle": "documentation API fintech",
   "metaDesc": "Documentation API fintech : diagnostic en deux heures, quatre types de pages, méthode en sept étapes et gabarit de guide pour faire choisir votre API.",
   "extrait": "Paiement, open banking, Banking-as-a-Service : un diagnostic en deux heures, une architecture en quatre types de pages, sept étapes pour ouvrir et réécrire le portail développeur, un gabarit de guide et les indicateurs qui relient la documentation aux contrats.",
-  "image": "articles/documentation-api-fintech-cover.jpg",
+  "image": "articles/documentation-api-fintech-cover-v2.jpg",
   "imageAlt": "Documentation API fintech : structurer un portail développeur visible sur Google",
   "sommaireCourt": {
     "ch1": "1. Le coût",
