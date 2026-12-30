@@ -956,4 +956,17 @@ const ARTICLES = [
     motCle:   "visa de sécurité ANSSI",
     metaDesc: "Visa de sécurité ANSSI : certification ou qualification, mentions exactes, gabarit de page preuve et erreurs à éviter pour convaincre les RSSI qui vérifient."
   },
+  {
+    titre:    "Validation conformité fintech : un circuit qui fait passer vos contenus sans bloquer le calendrier",
+    extrait:  "Vos contenus marketing attendent des semaines chez la conformité ? Matrice de risque en trois niveaux, bibliothèque d'allégations validées, grille de relecture et règles pour LinkedIn et les influenceurs.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-30",
+    categorie:"fintech",
+    lecture:  "12 min",
+    lien:     "articles/article-validation-conformite-contenus-fintech.html",
+    image:    "articles/validation-conformite-contenus-fintech-cover.jpg",
+    slug:     "validation-conformite-contenus-fintech",
+    motCle:   "validation conformité fintech",
+    metaDesc: "Validation conformité fintech : trois niveaux de risque, bibliothèque d'allégations, grille de relecture prête à copier et indicateurs pour publier plus vite."
+  },
 ];
