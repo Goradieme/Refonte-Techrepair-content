@@ -1,0 +1,39 @@
+{
+  "slug": "validation-conformite-contenus-fintech",
+  "categorie": "fintech",
+  "date": "2026-12-30",
+  "titre": "Validation conformité fintech : un circuit qui fait passer vos contenus sans bloquer le calendrier",
+  "titreSeo": "Validation conformité fintech : le circuit en 6 étapes",
+  "h1": "Validation conformité fintech : un circuit qui fait passer vos contenus sans bloquer le calendrier",
+  "filAriane": "Validation conformité fintech",
+  "motCle": "validation conformité fintech",
+  "metaDesc": "Validation conformité fintech : trois niveaux de risque, bibliothèque d'allégations, grille de relecture prête à copier et indicateurs pour publier plus vite.",
+  "extrait": "Vos contenus marketing attendent des semaines chez la conformité ? Matrice de risque en trois niveaux, bibliothèque d'allégations validées, grille de relecture et règles pour LinkedIn et les influenceurs.",
+  "image": "articles/validation-conformite-contenus-fintech-cover.jpg",
+  "imageAlt": "Validation conformité fintech : le circuit de relecture des contenus marketing",
+  "sommaireCourt": {
+    "ch1": "1. Le coût caché",
+    "ch2": "2. Contenus à valider",
+    "ch3": "3. Audit en une heure",
+    "ch4": "4. Six étapes",
+    "ch5": "5. Grille de relecture",
+    "ch6": "6. LinkedIn et influence",
+    "ch7": "7. Cinq habitudes",
+    "ch8": "8. Mesure et pilotage",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Agents IA pour le marketing B2B",
+    "texte": "Livre blanc gratuit : cas d'usage, coûts et mise en place d'agents IA dans une équipe marketing B2B.",
+    "lien": "/livres-blancs/agents-ia-marketing-b2b.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "strategie-ia",
+  "pagesLiees": [
+    "/service-strategie-ia",
+    "/secteur-fintech",
+    "/devis"
+  ],
+  "remplacer": true
+}
