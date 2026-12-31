@@ -969,4 +969,17 @@ const ARTICLES = [
     motCle:   "validation conformité fintech",
     metaDesc: "Validation conformité fintech : trois niveaux de risque, bibliothèque d'allégations, grille de relecture prête à copier et indicateurs pour publier plus vite."
   },
+  {
+    titre:    "Cluster SEO : structurer le blog d'un SaaS B2B pour qu'il se classe",
+    extrait:  "Vos articles se disputent les mêmes requêtes et aucun ne se classe ? Diagnostic dans la Search Console, méthode en six étapes, plan type de cluster et règles de maillage à copier.",
+    auteur:   "Gora Dieme",
+    date:     "2026-12-31",
+    categorie:"seo",
+    lecture:  "12 min",
+    lien:     "articles/article-cluster-thematique-saas-b2b.html",
+    image:    "articles/cluster-thematique-saas-b2b-cover.jpg",
+    slug:     "cluster-thematique-saas-b2b",
+    motCle:   "cluster SEO",
+    metaDesc: "Cluster SEO pour SaaS B2B : repérer la cannibalisation en une heure, méthode en six étapes, plan type de page pilier et règles de maillage interne."
+  },
 ];
