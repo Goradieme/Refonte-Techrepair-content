@@ -54,21 +54,30 @@
  },
  {
   "mois": "2027-01",
-  "statut": "a_faire",
-  "categorie": "saas",
-  "service": "articles-seo",
+  "statut": "publie",
+  "categorie": "seo",
+  "service": "strategie-ia",
   "couleur": "bleu",
-  "slug": "seo-saas-b2b-trafic-demos",
-  "titre": "SEO SaaS B2B : la méthode complète pour transformer le trafic en démos",
-  "motCle": "seo saas",
-  "probleme": "Le SEO d'un SaaS B2B amène des visites qui ne se transforment ni en essais ni en démos.",
+  "slug": "strategie-contenu-b2b-2027",
+  "titre": "Stratégie de contenu B2B 2027 : la méthode complète pour un plan annuel qui génère des rendez-vous",
+  "motCle": "stratégie de contenu B2B",
+  "probleme": "Les équipes marketing B2B abordent l'année sans stratégie écrite : le contenu attire du trafic mais ne fait pas entrer l'entreprise dans la liste courte des acheteurs.",
+  "date": "2027-01-01",
   "donneesMotCle": {
-   "volume": 50,
-   "sd": 29,
-   "cpc": 3.56,
-   "source": "Ubersuggest FR, 26/10/2026",
-   "associes": "consultant seo saas 110 (SD 17), marketing saas 110 (SD 12)"
-  }
+   "volume": 90,
+   "sd": 33,
+   "cpc": 17.18,
+   "source": "Ubersuggest FR, 01/01/2027",
+   "intention": "commerciale (CPC élevé)",
+   "associes": "stratégie de contenu 880 (SD 24, CPC 3,16), stratégie de contenu marketing 70 (SD 31), stratégie de contenu seo 70 (SD 29), stratégie de contenu exemple 30 (SD 9), comment mettre en place une stratégie de contenu 20 (SD 5), consultant stratégie de contenu 20 (SD 10)"
+  },
+  "questionsReelles": [
+   "qu'est-ce qu'une stratégie de contenu / c'est quoi une stratégie de contenu (Google Suggest)",
+   "comment créer une stratégie de contenu (Google Suggest)",
+   "comment mettre en place une stratégie de contenu (Ubersuggest, 20 recherches)",
+   "exemple de stratégie de contenu (Google Suggest, Ubersuggest)",
+   "pourquoi avoir une stratégie de contenu (Google Suggest)"
+  ]
  },
  {
   "mois": "2027-02",
@@ -108,5 +117,24 @@
    "cpc": 4.48,
    "source": "Ubersuggest FR, 26/10/2026"
   }
+ },
+ {
+  "mois": "2027-05",
+  "statut": "a_faire",
+  "categorie": "saas",
+  "service": "articles-seo",
+  "couleur": "bleu",
+  "slug": "seo-saas-b2b-trafic-demos",
+  "titre": "SEO SaaS B2B : la méthode complète pour transformer le trafic en démos",
+  "motCle": "seo saas",
+  "probleme": "Le SEO d'un SaaS B2B amène des visites qui ne se transforment ni en essais ni en démos.",
+  "donneesMotCle": {
+   "volume": 50,
+   "sd": 29,
+   "cpc": 3.56,
+   "source": "Ubersuggest FR, 26/10/2026",
+   "associes": "consultant seo saas 110 (SD 17), marketing saas 110 (SD 12)"
+  },
+  "note": "Reporté le 01/01/2027 : trop proche de l'article strategie-seo-saas (même intention) et service articles-seo déjà utilisé le 31/12/2026 ; à différencier avant production."
  }
 ]
