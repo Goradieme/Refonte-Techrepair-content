@@ -25,10 +25,10 @@
     "sources": "Sources"
   },
   "ctaLateral": {
-    "titre": "Plus de contenus, une seule voix",
-    "texte": "Charte éditoriale traduite en briefs et en consignes pour l'IA, puis chaque contenu relu à la main avant livraison.",
-    "lien": "/service-strategie-ia",
-    "bouton": "Voir la stratégie de contenu IA"
+    "titre": "Stratégie de contenu B2B : le plan 2027",
+    "texte": "Livre blanc gratuit : diagnostic en dix jours, sept décisions et plan annuel type pour un contenu qui génère des rendez-vous.",
+    "lien": "/livres-blancs/strategie-contenu-b2b-2027.html",
+    "bouton": "Télécharger le livre blanc"
   },
   "remplacer": true
 }
