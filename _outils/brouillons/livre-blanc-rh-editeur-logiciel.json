@@ -1,0 +1,40 @@
+{
+  "slug": "livre-blanc-rh-editeur-logiciel",
+  "categorie": "rh",
+  "date": "2027-01-02",
+  "titre": "Livre blanc RH : le sujet, le plan et la diffusion qui attirent des DRH",
+  "titreSeo": "Livre blanc RH : sujet, plan type et diffusion (2027)",
+  "h1": "Livre blanc RH : le sujet, le plan et la diffusion qui attirent des DRH",
+  "filAriane": "Livre blanc RH",
+  "motCle": "livre blanc RH",
+  "metaDesc": "Livre blanc RH d'éditeur de logiciel : test des 50 derniers contacts, sujets liés aux échéances 2027, plan type en huit parties et formulaire qui trie.",
+  "extrait": "Votre livre blanc attire des étudiants plutôt que des DRH ? Test des cinquante derniers contacts, sujets reliés aux échéances de 2027, plan type en huit parties pour le DRH, le DAF et le DSI, réglages du formulaire.",
+  "image": "articles/livre-blanc-rh-editeur-logiciel-cover.jpg",
+  "imageAlt": "Livre blanc RH : le document d'un éditeur de logiciel RH destiné aux DRH",
+  "sommaireCourt": {
+    "ch1": "1. Des étudiants",
+    "ch2": "2. Le test",
+    "ch3": "3. Le sujet",
+    "ch4": "4. Sept étapes",
+    "ch5": "5. Plan type",
+    "ch6": "6. Formulaire",
+    "ch7": "7. Quatre défauts",
+    "ch8": "8. Résultats",
+    "ch9": "9. Interne ou externe",
+    "faq": "FAQ",
+    "sources": "Sources"
+  },
+  "ctaLateral": {
+    "titre": "Stratégie de contenu B2B : le plan 2027",
+    "texte": "Livre blanc gratuit : diagnostic en dix jours, sept décisions et plan annuel type pour un contenu qui génère des rendez-vous.",
+    "lien": "/livres-blancs/strategie-contenu-b2b-2027.html",
+    "bouton": "Télécharger le livre blanc"
+  },
+  "service": "livres-blancs",
+  "pagesLiees": [
+    "/service-livres-blancs",
+    "/secteur-rh-tech",
+    "/devis"
+  ],
+  "remplacer": true
+}

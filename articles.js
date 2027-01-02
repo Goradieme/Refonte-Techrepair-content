@@ -982,4 +982,17 @@ const ARTICLES = [
     motCle:   "cluster SEO",
     metaDesc: "Cluster SEO pour SaaS B2B : repérer la cannibalisation en une heure, méthode en six étapes, plan type de page pilier et règles de maillage interne."
   },
+  {
+    titre:    "Livre blanc RH : le sujet, le plan et la diffusion qui attirent des DRH",
+    extrait:  "Votre livre blanc attire des étudiants plutôt que des DRH ? Test des cinquante derniers contacts, sujets reliés aux échéances de 2027, plan type en huit parties pour le DRH, le DAF et le DSI, réglages du formulaire.",
+    auteur:   "Gora Dieme",
+    date:     "2027-01-02",
+    categorie:"rh",
+    lecture:  "12 min",
+    lien:     "articles/article-livre-blanc-rh-editeur-logiciel.html",
+    image:    "articles/livre-blanc-rh-editeur-logiciel-cover.jpg",
+    slug:     "livre-blanc-rh-editeur-logiciel",
+    motCle:   "livre blanc RH",
+    metaDesc: "Livre blanc RH d'éditeur de logiciel : test des 50 derniers contacts, sujets liés aux échéances 2027, plan type en huit parties et formulaire qui trie."
+  },
 ];
